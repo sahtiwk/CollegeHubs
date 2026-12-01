@@ -1,0 +1,39 @@
+/* Color identifies destinations; labels and layout carry the same meaning. */
+:root{--campus-ink:#24586a;--campus-surface:#edf5f8;--practice-ink:#285c45;--practice-surface:#edf5ef;--schedule-ink:#805517;--schedule-surface:#fcf5e7}
+.workspace-home{gap:36px}
+.workspace-home .workspace-welcome{padding:28px 30px;background:#eaf2f4;border:1px solid #c6dce1;border-radius:10px}
+.app-theme .workspace-home .workspace-welcome{color:#183c49}
+.app-theme .workspace-home .workspace-welcome p:last-child{color:#3d6270}
+.app-theme .workspace-home .workspace-welcome .eyebrow{color:#24586a}
+.workspace-home .workspace-welcome h1{font-size:clamp(28px,3.8vw,48px);line-height:1.12}
+.workspace-welcome .workspace-terminal{color:var(--campus-ink);opacity:.7}
+.workspace-shortcuts a:nth-child(1){background:var(--campus-surface);border-color:#c6dce1;color:var(--campus-ink)}
+.workspace-shortcuts a:nth-child(2){background:var(--schedule-surface);border-color:#e4d2ae;color:var(--schedule-ink)}
+.workspace-shortcuts a:nth-child(3){background:var(--practice-surface);border-color:#c6dccb;color:var(--practice-ink)}
+.workspace-shortcuts a svg{color:inherit}
+.workspace-home .subject-grid{border:0;gap:14px}
+.workspace-home .subject-grid li{border:1px solid #c9dce3;border-top:3px solid #39758a;background:#f4f9fb;border-radius:7px;padding:20px}
+.workspace-home .subject-grid li:nth-child(3n+2){background:#f1f6f1;border-color:#cfdfd0;border-top-color:#527958}
+.workspace-home .subject-grid li:nth-child(3n){background:#fcf7ec;border-color:#e7dbc1;border-top-color:#aa7d32}
+.workspace-home .subject-grid li .subject-icon{color:var(--campus-ink)}
+.workspace-home .subject-grid li:nth-child(3n+2) .subject-icon{color:var(--practice-ink)}
+.workspace-home .subject-grid li:nth-child(3n) .subject-icon{color:var(--schedule-ink)}
+.workspace-home .subject-grid h3{font-size:18px}
+.workspace-home .subject-grid a:first-child{color:inherit}
+.workspace-home .section-heading h2{font-size:24px}
+.channel-toggle{margin-top:16px}
+.workspace-disclosure{border:1px solid #e4d2ae;border-radius:8px;background:var(--panel);overflow:hidden}
+.workspace-disclosure>summary{padding:22px 24px;min-height:88px;display:flex;gap:16px;align-items:center;cursor:pointer;list-style:none;color:var(--schedule-ink);background:var(--schedule-surface)}
+.workspace-disclosure>summary:after{content:'+';margin-left:auto;font-size:26px}.workspace-disclosure[open]>summary:after{content:'−'}
+.workspace-disclosure>summary>span{display:grid;gap:5px}.workspace-disclosure summary strong{font-size:21px;font-weight:600}.workspace-disclosure summary span span{font-size:14px;color:var(--ink-muted)}
+.workspace-disclosure>.schedule-layout,.workspace-disclosure>.stack{padding:24px}.workspace-disclosure[open]>summary{border-bottom:1px solid var(--hairline)}
+.workspace-home .workspace-feed{max-width:none}.workspace-feed .workspace-disclosure{border-color:#c6dce1}.workspace-feed .workspace-disclosure>summary{background:var(--campus-surface);color:var(--campus-ink)}
+.workspace-home .module-tone-learn{background:#edf5ef;border-top:3px solid #527958!important}
+.workspace-home .module-tone-arcade{background:#fcf5e7;border-top:3px solid #aa7d32!important}
+.workspace-home .module-tone-interview{background:#edf5f8;border-top:3px solid #39758a!important}
+.workspace-home .aura-card{background:#fff5e9}
+.profile-college{padding:12px 16px;background:var(--campus-surface);color:var(--campus-ink);border-radius:5px;font-size:14px}
+.username-available{color:#16603d}.profile-form #username-status{font-size:13px;margin-top:-8px}.profile-form label>.muted{font-weight:400;font-size:12px}
+.profile-optional{border-block:1px solid var(--hairline);padding:4px 0}.profile-optional>div{padding:12px 0}
+.first-steps-disclosure{border-block:1px solid var(--hairline);padding:8px 0}.first-steps-disclosure>summary{cursor:pointer;min-height:44px;align-content:center;font-weight:600;font-size:14px}.first-steps-disclosure>.first-steps{border-top:0;padding-top:16px}
+@media(max-width:720px){.workspace-home .workspace-welcome{padding:22px}.workspace-disclosure>summary{padding:18px}.workspace-disclosure>.schedule-layout,.workspace-disclosure>.stack{padding:16px}.workspace-shortcuts a{min-height:52px}}

@@ -1,0 +1,102 @@
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: brand · nav: account header · signature: focused account task · states: loading, empty, error, success · axes: light/grotesk-sans/chromatic-yellow · posture: restrained · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V4 · weakest: S, kept college verification and saved-work context explicit instead of generic account copy */
+/* Hallmark · dismissed 23 · The acid fill is limited to the 36px account mark and task buttons; form and page surfaces use bone tokens. */
+/* Hallmark · dismissed 70 · Email ownership confirmed is conditional on server identity emailVerified; verification request and consume both post to real endpoints. */
+html[data-design="workbench"] .account-brand-symbol { display: inline-grid; place-items: center; width: 36px; height: 36px; background: var(--color-accent); color: var(--color-accent-ink); border-radius: var(--radius-control); font-size: var(--text-lg); font-weight: 700; letter-spacing: -.06em; flex-shrink: 0; }
+html[data-design="workbench"] :is(.auth-page,.identity-page) .wordmark { display: inline-flex; align-items: center; gap: var(--space-sm); font-family: var(--font-body); font-size: var(--text-lg); font-weight: 650; letter-spacing: -.03em; text-decoration: none; }
+html[data-design="workbench"] .auth-page.account-workbench { width: 100%; max-width: 1280px; min-height: 100dvh; margin-inline: auto; display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); padding: 0; background: var(--color-paper); }
+html[data-design="workbench"] .account-workbench .auth-intro { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; padding: var(--space-xl); background: var(--color-graphite); color: var(--color-graphite-ink); border: 0; border-radius: 0; }
+html[data-design="workbench"] .account-workbench .auth-intro .wordmark { color: var(--color-graphite-ink); margin: 0; }
+html[data-design="workbench"] .account-intro-copy { display: grid; gap: var(--space-lg); margin-block: var(--space-3xl); }
+html[data-design="workbench"] .account-workbench .auth-intro h1 { max-width: 12ch; font-size: 48px; line-height: 1.08; color: var(--color-graphite-ink); font-weight: 550; text-wrap: balance; }
+html[data-design="workbench"] .account-workbench .auth-intro p { max-width: 45ch; font-size: var(--text-md); color: var(--color-graphite-muted); }
+html[data-design="workbench"] .account-workbench .account-intro-note { border-top: 1px solid var(--color-graphite-rule); padding-top: var(--space-lg); }
+html[data-design="workbench"] .account-workbench .auth-panel { align-self: center; padding: var(--space-2xl); background: var(--color-paper); color: var(--color-ink); border: 0; }
+html[data-design="workbench"] .account-workbench .auth-panel>.stack { max-width: 420px; margin-inline: auto; gap: var(--space-lg); }
+html[data-design="workbench"] .account-workbench .auth-panel h2 { font-size: var(--text-2xl); font-weight: 600; line-height: 1.15; }
+html[data-design="workbench"] .account-workbench .auth-panel>div>p { font-size: var(--text-sm); }
+html[data-design="workbench"] .account-workbench .auth-panel form { gap: var(--space-lg); }
+html[data-design="workbench"] .account-workbench .account-privacy { padding-top: var(--space-md); border-top: 1px solid var(--color-rule); }
+html[data-design="workbench"] .account-workbench .account-eligibility { color: var(--color-muted); }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) :is(input,textarea) { border: 1px solid var(--color-field-edge); background: var(--color-paper); color: var(--color-ink); border-radius: var(--radius-control); min-height: 48px; padding: var(--space-sm); box-shadow: none; font-family: var(--font-body); }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) :is(input,textarea):hover { background: var(--color-paper-2); }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) :is(input,textarea):focus-visible { outline: 2px solid var(--color-focus); outline-offset: -3px; }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) label { font-size: var(--text-sm); font-weight: 550; }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) :is(.primary,.ui-button--primary) { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: var(--space-sm) var(--space-lg); background: var(--color-accent); color: var(--color-accent-ink); border: 1px solid var(--color-accent); border-radius: var(--radius-control); font-weight: 650; box-shadow: none; text-decoration: none; }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) :is(.primary,.ui-button--primary):hover:not(:disabled) { background: var(--color-accent-hover); border-color: var(--color-accent-hover); filter: none; }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) :is(button,a):focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+html[data-design="workbench"] .auth-intro a:focus-visible { outline-color: var(--color-accent); }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) button:active:not(:disabled) { transform: translateY(1px); }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) button:disabled { cursor: not-allowed; opacity: .55; transform: none; }
+html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) [aria-busy="true"] { cursor: progress; }
+html[data-design="workbench"] .identity-page { max-width: 1040px; padding: var(--space-lg) var(--space-xl) var(--space-2xl); }
+html[data-design="workbench"] .identity-page>header { padding-bottom: var(--space-lg); border-color: var(--color-rule); }
+html[data-design="workbench"] .identity-heading { padding-block: var(--space-2xl) var(--space-xl); }
+html[data-design="workbench"] .identity-heading h1 { color: var(--color-ink); font-size: 36px; line-height: 1.15; margin: 0 0 var(--space-md); font-weight: 550; }
+html[data-design="workbench"] .identity-heading p { max-width: 52ch; color: var(--color-muted); }
+html[data-design="workbench"] .identity-steps { margin: 0; gap: var(--space-lg); padding-bottom: var(--space-xl); border-bottom: 1px solid var(--color-rule); }
+html[data-design="workbench"] .identity-steps li { flex: 1; font-size: var(--text-sm); color: var(--color-muted); }
+html[data-design="workbench"] .identity-steps li span { width: 32px; min-width: 32px; height: 32px; border-radius: var(--radius-control); border: 1px solid var(--color-field-edge); background: var(--color-paper); color: var(--color-ink); }
+html[data-design="workbench"] .identity-steps [aria-current="step"] { color: var(--color-ink); font-weight: 600; }
+html[data-design="workbench"] .identity-steps [aria-current="step"] span { background: var(--color-graphite); border-color: var(--color-graphite); color: var(--color-accent); }
+html[data-design="workbench"] .identity-steps .complete span { background: var(--color-success-surface); border-color: var(--color-success); color: var(--color-success); font-size: 10px; }
+html[data-design="workbench"] .identity-flow { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: var(--space-2xl); margin-top: var(--space-xl); }
+html[data-design="workbench"] .verification-focus.ui-card { padding: 0 !important; border: 0 !important; background: var(--color-transparent); border-radius: 0; box-shadow: none; gap: var(--space-lg); }
+html[data-design="workbench"] .verification-focus h2 { font-size: var(--text-xl); color: var(--color-ink); font-weight: 600; }
+html[data-design="workbench"] .verification-focus>p { font-size: var(--text-sm); color: var(--color-muted); }
+html[data-design="workbench"] .verification-address { background: var(--color-paper-2); color: var(--color-ink); border: 0; border-left: 2px solid var(--color-field-edge); padding: var(--space-md); border-radius: 0; gap: var(--space-xs); }
+html[data-design="workbench"] .verification-address span { color: var(--color-muted); font-size: var(--text-sm); }
+html[data-design="workbench"] .verification-address strong { font-size: var(--text-md); font-weight: 600; }
+html[data-design="workbench"] .verification-change { border-color: var(--color-rule); gap: var(--space-lg); }
+html[data-design="workbench"] .verification-change .ui-button--secondary { border: 0; border-radius: var(--radius-control); padding-inline: 0; color: var(--color-ink); background: var(--color-transparent); text-decoration: underline; text-underline-offset: 4px; font-weight: 500; }
+html[data-design="workbench"] .identity-help { border-left: 1px solid var(--color-rule); padding: 0 0 0 var(--space-xl); gap: var(--space-md); }
+html[data-design="workbench"] .identity-help h2 { font-size: var(--text-md); font-weight: 600; color: var(--color-ink); }
+html[data-design="workbench"] .identity-help p { font-size: var(--text-sm); color: var(--color-muted); line-height: 1.65; }
+html[data-design="workbench"] .identity-help details { border-color: var(--color-rule); }
+html[data-design="workbench"] .identity-help summary { font-size: var(--text-sm); font-weight: 500; }
+html[data-design="workbench"] .identity-page .ui-status { border-radius: var(--radius-control); padding: var(--space-md); font-size: var(--text-sm); }
+html[data-design="workbench"] .identity-page .ui-status--success { background: var(--color-success-surface); color: var(--color-success); border-color: var(--color-success); }
+html[data-design="workbench"] .identity-page .ui-status--error { background: var(--color-error-surface); color: var(--color-error); border-color: var(--color-error); }
+html[data-design="workbench"] .identity-page .ui-status--warning { background: var(--color-warning-surface); color: var(--color-warning); border-color: var(--color-warning); }
+html[data-design="workbench"] .recovery-card { max-width: 440px; padding: 0; margin: var(--space-2xl) auto; border: 0; border-radius: 0; background: var(--color-transparent); gap: var(--space-lg); }
+html[data-design="workbench"] .recovery-card h1 { font-size: 32px; color: var(--color-ink); line-height: 1.15; font-weight: 550; }
+html[data-design="workbench"] .recovery-card>p { font-size: var(--text-sm); }
+html[data-design="workbench"] .recovery-success { background: var(--color-success-surface); color: var(--color-success); border-radius: var(--radius-control); padding: var(--space-md); }
+html[data-design="workbench"] .profile-form { gap: var(--space-lg); }
+html[data-design="workbench"] .profile-form>p:first-child { font-size: var(--text-sm); max-width: 50ch; }
+html[data-design="workbench"] .profile-college { display: grid; gap: var(--space-2xs); padding: 0 0 var(--space-lg); background: var(--color-transparent); color: var(--color-ink); border-bottom: 1px solid var(--color-rule); border-radius: 0; font-size: var(--text-sm); }
+html[data-design="workbench"] .profile-college span { color: var(--color-muted); }
+html[data-design="workbench"] .profile-college strong { font-weight: 550; }
+html[data-design="workbench"] .profile-form #username-status { margin-top: calc(-1 * var(--space-md)); min-height: 20px; font-size: var(--text-sm); }
+html[data-design="workbench"] .username-available { color: var(--color-success); }
+html[data-design="workbench"] .profile-optional { border-color: var(--color-rule); }
+html[data-design="workbench"] .profile-optional summary { font-weight: 500; font-size: var(--text-sm); }
+@media (max-width: 960px) {
+  html[data-design="workbench"] .account-workbench .auth-panel { padding: var(--space-xl); }
+  html[data-design="workbench"] .account-workbench .auth-intro h1 { font-size: 40px; }
+  html[data-design="workbench"] .identity-flow { gap: var(--space-xl); }
+}
+@media (max-width: 720px) {
+  html[data-design="workbench"] .auth-page.account-workbench { grid-template-columns: minmax(0, 1fr); }
+  html[data-design="workbench"] .account-workbench .auth-intro { padding: var(--space-lg); gap: var(--space-xl); }
+  html[data-design="workbench"] .account-intro-copy { margin: 0; gap: var(--space-md); }
+  html[data-design="workbench"] .account-workbench .auth-intro h1 { max-width: 18ch; font-size: 28px; }
+  html[data-design="workbench"] .account-workbench .auth-intro p { max-width: 45ch; font-size: var(--text-sm); }
+  html[data-design="workbench"] .account-workbench .account-intro-note { display: none; }
+  html[data-design="workbench"] .account-workbench .auth-panel { padding: var(--space-xl) var(--space-lg); }
+  html[data-design="workbench"] .account-workbench .auth-panel>.stack { max-width: 440px; }
+  html[data-design="workbench"] .account-workbench .auth-panel h2 { font-size: var(--text-xl); }
+  html[data-design="workbench"] .identity-page { padding: var(--space-lg) var(--space-md) var(--space-xl); }
+  html[data-design="workbench"] .identity-page>header .wordmark { font-size: var(--text-md); }
+  html[data-design="workbench"] .identity-heading { padding-block: var(--space-xl) var(--space-lg); }
+  html[data-design="workbench"] .identity-heading h1 { font-size: 28px; }
+  html[data-design="workbench"] .identity-steps { gap: var(--space-md); padding-bottom: var(--space-lg); }
+  html[data-design="workbench"] .identity-steps li { font-size: 12px; gap: var(--space-xs); }
+  html[data-design="workbench"] .identity-flow { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); margin-top: var(--space-lg); }
+  html[data-design="workbench"] .identity-help { border-left: 0; border-top: 1px solid var(--color-rule); padding: var(--space-lg) 0 0; }
+  html[data-design="workbench"] .recovery-card { margin-block: var(--space-xl); }
+  html[data-design="workbench"] .recovery-card h1 { font-size: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-design="workbench"] :is(.auth-page,.identity-page,.profile-form) :is(button,a,input,textarea) { transition: none; }
+}

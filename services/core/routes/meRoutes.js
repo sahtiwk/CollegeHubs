@@ -7,6 +7,13 @@ const { tryAssignMembership } = require('../services/hubProvisioning');
 const { userDto } = require('../utils/userDto');
 const { bodyObject, profileFields, respondError } = require('../utils/validation');
 router.use(authenticate);
+router.get('/username-availability', async (req, res) => {
+  try {
+    const username = require('../utils/validation').usernameValue(req.query.username);
+    const taken = await User.exists({ username, _id: { $ne: req.user._id } });
+    res.json({ username, available: !taken });
+  } catch (err) { respondError(res, err, 'Unable to check username'); }
+});
 router.post('/email-change', async (req,res) => {
   try {
     const body=bodyObject(req.body);

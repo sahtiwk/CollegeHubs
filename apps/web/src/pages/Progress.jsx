@@ -16,8 +16,8 @@ function Badges() {
     return () => controller.abort();
   },[attempt]);
   return <section className="stack"><div className="section-heading"><div><h2>Your achievements</h2></div><button disabled={state.loading} onClick={()=>setAttempt(value=>value+1)}>Refresh badges</button></div><p>Badges recognise verified activity. They add no Aura points. Earlier eligible records can earn a badge without changing their original rewards.</p>
-    {state.loading && <p role="status">Checking achievements...</p>}{state.error && <p role="alert">{state.error}</p>}
-    <ul className="achievement-grid">{state.items.map(badge=><li className={'card achievement '+(badge.earned?'earned':'')} key={badge.id}><span className="eyebrow">{badge.earned?'EARNED':'NOT YET EARNED'}</span><h3>{badge.name}</h3><p>{badge.description}</p>{badge.earnedAt && <small>Qualified {new Date(badge.earnedAt).toLocaleDateString()}</small>}</li>)}</ul>
+    {state.loading && <p role="status">Checking achievements…</p>}{state.error && <p role="alert">{state.error}</p>}
+    <ul className="achievement-grid">{state.items.map(badge=><li className={'card achievement '+(badge.earned?'earned':'')} key={badge.id}><span className="achievement-state">{badge.earned?'Earned':'Not yet earned'}</span><h3>{badge.name}</h3><p>{badge.description}</p>{badge.earnedAt && <small>Qualified {new Date(badge.earnedAt).toLocaleDateString()}</small>}</li>)}</ul>
   </section>;
 }
 function History() {
@@ -33,11 +33,11 @@ function History() {
   return <section className="card stack"><div className="section-heading"><h2>Your reward history</h2><button disabled={busy} onClick={()=>load()}>Refresh history</button></div><p className="muted">Newest recorded receipts first. Zero-point and partial awards remain visible; duplicate deliveries are omitted. Unscored historical contributions and pending completions are explained in Your Aura above.</p>
     {error && <p role="alert">{error} <button disabled={busy} onClick={()=>load(cursor)}>Retry history</button></p>}
     {items.length>0 && <AuraTicker receipts={items} title="Recorded rewards" />}
-    {busy && <p role="status">Loading reward history...</p>}{loaded && !busy && !error && !items.length && <p>No reward receipts yet. Your first scored activity will appear here.</p>}
+    {busy && <p role="status">Loading reward history…</p>}{loaded && !busy && !error && !items.length && <p>No reward receipts yet. Your first scored activity will appear here.</p>}
     {cursor && <button disabled={busy} onClick={()=>load(cursor)}>Older rewards</button>}
   </section>;
 }
 export default function Progress() {
   const {user}=useAuth();
-  return <section className="stack progress-page" key={user._id+':'+user.hubId}><div><h1>Your progress</h1><p>Follow your contributions, understand your rewards, and find your next milestone.</p></div><AuraCard /><LearnProgressCard /><Badges /><ExternalProgress /><History /><Link to="/dashboard#workspace-progress">Return to learning and practice</Link></section>;
+  return <section className="stack progress-page" key={user._id+':'+user.hubId}><div><h1>Your progress</h1><p>Follow your contributions, understand your rewards, and find your next milestone.</p></div><AuraCard /><LearnProgressCard /><details className="progress-disclosure"><summary>Achievements</summary><Badges /></details><details className="progress-disclosure"><summary>External coding profiles</summary><ExternalProgress /></details><details className="progress-disclosure"><summary>Reward history</summary><History /></details><Link to="/dashboard#workspace-progress">Return to learning and practice</Link></section>;
 }

@@ -56,7 +56,7 @@ function createApp({ connection = mongoose.connection, auraRules = null } = {}) 
   });
   app.use('/api', (req, res, next) => {
     const sessions = require('./services/coreSessionService');
-    if (sessions.enabled() && ['POST', 'PUT', 'PATCH', 'DELETE'].includes(req.method) && (/^\/(auth\/(login|register|verification)|google\/(auth|link)|me(?:\/|$))/.test(req.path))) {
+    if (sessions.enabled() && ['POST', 'PUT', 'PATCH', 'DELETE'].includes(req.method) && (/^\/(auth\/(login|register|verification|forgot-password|reset-password)|google\/(auth|link)|me(?:\/|$))/.test(req.path))) {
       try { sessions.origin(req); } catch (err) { return res.status(403).json({ code: err.code, error: err.message }); }
     }
     next();

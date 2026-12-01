@@ -12,9 +12,9 @@ export default function ModuleNavigation({ onNavigate = () => {} }) {
     return () => { active = false; };
   }, []);
   return <nav className="module-navigation" aria-label="Learning modules">
-    <p className="eyebrow">Explore</p>
+    <p>Personal practice</p>
     {modules.map(item => enabled.includes(item.module) ?
-      <NavLink key={item.module} to={'/' + item.module} onClick={onNavigate}>{item.label}<span aria-hidden="true">&#8599;</span></NavLink> :
+      <NavLink key={item.module} to={'/' + item.module} onClick={onNavigate}>{item.label}</NavLink> :
       <span className="module-unavailable" key={item.module}>{item.label}<small>Unavailable</small></span>)}
   </nav>;
 }

@@ -5,3 +5,8 @@
 @import './styles/components.css';
 @import './styles/taste-motion.css';
 @import './styles/product.css';
+@import './styles/clarity.css';
+@import './styles/workbench.css';
+@import './styles/workbench-account.css';
+@import './styles/workbench-features.css';
+@import './styles/workbench-public.css';

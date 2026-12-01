@@ -20,14 +20,14 @@ function Conversation({ channelId, user }) {
     return () => abort.abort();
   }, [filter, channelId, user.hubId]);
   function search(event) { event.preventDefault(); setFilter(query.trim() ? { q: query.trim() } : null); }
-  return <section className="stack channel-conversation"><Link to="/dashboard">Back to campus</Link><div><p className="eyebrow">YOUR SUBJECT / YOUR CONVERSATION</p><h1>{channel.title || 'Subject conversation'}</h1><p className="muted">Ask a question. Share an approach. Make something click.</p></div>
+  return <section className="stack channel-conversation"><Link to="/dashboard">Back to campus</Link><div><h1>{channel.title || 'Subject conversation'}</h1><p className="muted">Ask a question. Share an approach. Make something click.</p></div>
     <p className="muted" role="status">{channel.live ? 'Live updates connected' : 'Live connection unavailable. Saved history checks every 15 seconds; sends use a separate connection.'}</p>
     {channel.error && <p role="alert">{channel.error} <button onClick={channel.retry}>Retry history</button></p>}
     <Link className="study-entry" to={"/channels/" + channelId + "/study"}>Open study rooms <span>Work through a challenge with your peers</span></Link>
     <details className="channel-calendar"><summary>Subject calendar</summary><AcademicCalendar channelId={channelId} /></details>
     <MessageComposer send={channel.send} disabled={channel.loading || !!channel.error} />
     <form className="channel-search" onSubmit={search}><label>Search saved messages<input value={query} maxLength={120} onChange={event => setQuery(event.target.value)} placeholder="Literal text, code, title or URL" /></label><button disabled={loading}>Search</button>{filter && <button type="button" onClick={() => { setFilter(null); setQuery(''); }}>Back to live messages</button>}</form>
-    {loading || channel.loading ? <p role="status">Loading messages...</p> : null}
+    {loading || channel.loading ? <p role="status">Loading messages…</p> : null}
     {error && <p role="alert">{error} <button onClick={() => setFilter({ ...filter })}>Retry search</button></p>}
     {visibleType !== 'all' && !loading && !channel.loading && (filter ? page?.items || [] : channel.items).length > 0 && !(filter ? page?.items || [] : channel.items).some(item => item.type === visibleType) && <p role="status">No {visibleType} messages on this page. Choose another type or load older messages.</p>}
     {filter && <p className="muted">Saved history view. New messages appear when you search again or return to live messages.</p>}

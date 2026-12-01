@@ -21,7 +21,7 @@ export default function HubShell() {
   useEffect(() => {
     if (!hash) return;
     let frame, attempts = 0;
-    const reveal = () => { const target = document.getElementById(hash.slice(1)); if (target) { target.scrollIntoView(); target.setAttribute('tabindex','-1'); target.focus({preventScroll:true}); } else if (attempts++ < 60) frame = requestAnimationFrame(reveal); };
+    const reveal = () => { const target = document.getElementById(hash.slice(1)); if (target) { const disclosure = target.querySelector('details.workspace-disclosure'); if (disclosure) disclosure.open = true; target.scrollIntoView(); target.setAttribute('tabindex','-1'); target.focus({preventScroll:true}); } else if (attempts++ < 60) frame = requestAnimationFrame(reveal); };
     reveal(); return () => cancelAnimationFrame(frame);
   }, [pathname, hash]);
   return <>

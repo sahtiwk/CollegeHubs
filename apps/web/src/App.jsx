@@ -16,6 +16,7 @@ const Progress = lazy(() => import('./pages/Progress'));
 const Contests = lazy(() => import('./pages/Contests'));
 const Login = lazy(() => import('./pages/Login'));
 const Register = lazy(() => import('./pages/Register'));
+const PasswordRecovery = lazy(() => import('./pages/PasswordRecovery'));
 const VerifyEmail = lazy(() => import('./pages/VerifyEmail'));
 const AboutPage = lazy(() => import('./pages/Aboutpage'));
 import { LearnRoute, ArcadeRoute, InterviewRoute } from './app/routes';
@@ -36,6 +37,7 @@ export default function App() {
   return <AuthProvider><PageBoundary resetKey={pathname}><Suspense fallback={<main className="status-page" role="status">Opening your page…</main>}><Routes>
     <Route path="/" element={<Landing />} />
     <Route path="/login" element={<Login />} /><Route path="/register" element={<Register />} />
+    <Route path="/forgot-password" element={<PasswordRecovery />} /><Route path="/reset-password" element={<PasswordRecovery reset />} />
     <Route path="/verify-email" element={<VerifyEmail />} /><Route path="/about" element={<AboutPage />} />
     <Route element={<MembershipGate />}><Route element={<Workspace />}><Route element={<HubShell />}>
       <Route path="/study-rooms/:id" element={<StudyRoom />} /><Route path="/channels/:id/study" element={<StudyLobby />} />

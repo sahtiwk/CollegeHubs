@@ -27,12 +27,12 @@ export default function SessionCheck() {
     return () => { active = false; clearTimeout(timer); abort.abort(); };
   }, [user._id, user.hubId, user.membershipVersion, attempt]);
   return <div className="learn-page stack">
-    <header className="learn-heading"><p className="eyebrow">Learn / integration preview</p><h1>A little curiosity.<br />A clear next step.</h1><p>Explore a connected roadmap, right here in your college Hub.</p></header>
+    <header className="learn-heading"><h1>A little curiosity.<br />A clear next step.</h1><p>Explore a connected roadmap, right here in your college Hub.</p></header>
     <div className="learn-preview-note"><strong>Synthetic learning preview</strong><p>This sample proves the shared experience. Course progress, quizzes and rewards arrive in a later phase.</p></div>
-    {error ? <section className="panel stack" role="alert"><h2>Let's reconnect.</h2><p>{error}</p><button className="primary" onClick={() => { clearModuleSession(); retry(value => value + 1); }}>Reconnect Learn</button><p className="muted">You can continue using your feed and college navigation.</p></section> : !data ? <section className="panel" role="status">{message}</section> : <>
-      <section className="learn-session" aria-label="Learn identity"><span className="learn-ready">Connected</span><span>@{data.session.username} · {data.session.college}</span><span className="muted">Your college session is shared.</span></section>
+    {error ? <section className="panel stack" role="alert"><h2>Let’s reconnect.</h2><p>{error}</p><button className="primary" onClick={() => { clearModuleSession(); retry(value => value + 1); }}>Reconnect Learn</button><p className="muted">You can continue using your feed and college navigation.</p></section> : !data ? <section className="panel" role="status">{message}</section> : <>
+      <section className="learn-session" aria-label="Learn identity"><span className="learn-ready">Connected</span><span>@{data.session.username} / {data.session.college}</span><span className="muted">Your college session is shared.</span></section>
       <RoadmapView graphData={data.graph} onNodeClick={select} />
-      {selected && <section className="panel stack" role="status"><h2>{selected.label}</h2><p>{selected.description}</p><p className="muted">Preview only — selecting a topic does not update progress or award Aura.</p><button onClick={() => select(null)}>Close topic details</button></section>}
+      {selected && <section className="panel stack" role="status"><h2>{selected.label}</h2><p>{selected.description}</p><p className="muted">Preview only. selecting a topic does not update progress or award Aura.</p><button onClick={() => select(null)}>Close topic details</button></section>}
     </>}
   </div>;
 }

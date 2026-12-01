@@ -5,6 +5,19 @@ const { userDto } = require('../utils/userDto');
 const { bodyObject, text, emailAddress, passwordValue, respondError, badInput } = require('../utils/validation');
 const { tryAssignMembership } = require('../services/hubProvisioning');
 const router = express.Router();
+router.post('/forgot-password', async (req, res) => {
+  try {
+    await require('../services/passwordRecovery').request(emailAddress(bodyObject(req.body).email));
+    res.status(202).json({ message: 'If this address has a password account, you will receive a reset link. Check your inbox and spam folder.', retryAfterSeconds: 60 });
+  } catch (err) { res.status(err.status || 503).json({ error: err.status ? err.message : 'Password recovery is temporarily unavailable.' }); }
+});
+router.post('/reset-password', async (req, res) => {
+  try {
+    const body = bodyObject(req.body);
+    await require('../services/passwordRecovery').consume({ challengeId: body.challengeId, token: body.token, password: passwordValue(body.password, true) });
+    res.json({ message: 'Password updated. Sign in with your new password.' });
+  } catch (err) { res.status(err.status || 503).json({ error: err.status ? err.message : 'Password recovery is temporarily unavailable.' }); }
+});
 router.get('/capabilities', (_req,res)=>res.json({google:require('../services/googleIdentity').capability(),mail:require('../services/verificationMail').capability()}));
 
 router.post('/register', async (req, res) => {

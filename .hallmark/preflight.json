@@ -1,0 +1,20 @@
+{
+  "scanned": "2026-11-18",
+  "findings": {
+    "fonts": "Funnel Sans, Funnel Display, DM Mono (apps/web/public/collegehubs-type.css:1)",
+    "palette": "Previously rust and grey, then colored dashboard panels (apps/web/src/styles/tokens.css:1)",
+    "motion": "CSS transitions and opt-in decorative shader",
+    "framework": "React 18 and Vite 7 (apps/web/package.json:1)",
+    "product": "College community, timed Study, Learn, Arcade, Interview, progress and schedules (README.md:20)"
+  },
+  "preserve": [
+    "Routes, handlers, account changes, tenant boundaries, saved work, college identity"
+  ],
+  "introduce": [
+    "Owner-selected graphite, bone and acid palette",
+    "Task-first home",
+    "Unified navigation and forms",
+    "Progressive disclosure",
+    "Workbench product preview"
+  ]
+}

@@ -90,7 +90,7 @@ export function logout(reason = '') {
     } catch { /* Independent module cookies expire within 15 minutes. */ }
   });
 }
-const publicRoute = config => ['/auth/login', '/auth/register', '/google/auth', '/auth/capabilities'].includes(config.url);
+const publicRoute = config => ['/auth/login', '/auth/register', '/auth/forgot-password', '/auth/reset-password', '/google/auth', '/auth/capabilities'].includes(config.url);
 api.interceptors.request.use(async config => {
   if (!publicRoute(config)) {
     const before = getSessionKey(), run = generation;

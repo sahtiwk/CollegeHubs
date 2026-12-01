@@ -40,6 +40,10 @@ function profileFields(body, onboarding = false) {
     leetcodeUsername: ['leetcodeHandle', 100], githubUsername: ['githubHandle', 100] });
   const result = {};
   for (const [key, value] of Object.entries(body)) {
+    if (key === 'username') {
+      result.username = usernameValue(value);
+      continue;
+    }
     if (!Object.hasOwn(fields, key)) throw badInput(`Field ${key} cannot be updated`);
     const [target, max] = fields[key];
     result[target] = text(value, key, max);
@@ -56,4 +60,9 @@ function respondError(res, err, fallback) {
   return res.status(500).json({ error: fallback });
 }
 
-module.exports = { bodyObject, text, emailAddress, passwordValue, profileFields, respondError, badInput };
+function usernameValue(value) {
+  const username = text(value, 'Username', 50, true).toLowerCase();
+  if (!/^[a-z0-9_.-]{3,50}$/.test(username)) throw badInput('Username must be 3–50 letters, numbers, dots, underscores or hyphens.');
+  return username;
+}
+module.exports = { bodyObject, text, emailAddress, passwordValue, usernameValue, profileFields, respondError, badInput };

@@ -1,0 +1,38 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: #f3f2e9; --color-paper-2: #eae9df; --color-paper-3: #e0dfd3;
+  --color-ink: #282b26; --color-ink-2: #41473b; --color-muted: #5d6355;
+  --color-rule: #d3d4c6; --color-field-edge: #7b806f;
+  --color-accent: #d8ee54; --color-accent-hover: #e5f78a; --color-accent-ink: #282b26; --color-focus: #61771b;
+  --color-graphite: #252922; --color-graphite-raised: #33392f;
+  --color-graphite-ink: #f0f0df; --color-graphite-muted: #b9c0ac; --color-graphite-rule: #474e40;
+  --color-success: #335e36; --color-success-surface: #e5eddf;
+  --color-error: #9d392c; --color-error-surface: #f4e4d9;
+  --color-warning: #7b541e; --color-warning-surface: #f0e8cc;
+  --color-info: #405d59; --color-info-surface: #e3ebe4;
+  --color-code-keyword: #e2df9b; --color-code-string: #b6cf9b; --color-code-number: #e4bc99; --color-code-comment: #aab29b;
+  --color-backdrop: #25292299; --color-transparent: transparent;
+  --font-display: "Funnel Sans", ui-sans-serif, system-ui, sans-serif; --font-body: "Funnel Sans", ui-sans-serif, system-ui, sans-serif; --font-outlier: "DM Mono", ui-monospace, monospace;
+  --radius-card: 4px; --radius-pill: 999px; --rule-hair: 1px; --shadow-card: none;
+  --tracking-display: -0.02em;
+  --canvas: var(--color-paper); --panel: var(--color-paper); --panel-subtle: var(--color-paper-2);
+  --background: var(--color-paper); --surface: var(--color-paper); --surface-raised: var(--color-paper-2);
+  --ink: var(--color-ink); --text: var(--color-ink); --ink-muted: var(--color-muted); --text-muted: var(--color-muted);
+  --line: var(--color-rule); --hairline: var(--color-rule); --border: var(--color-field-edge);
+  --primary: var(--color-ink); --primary-hover: var(--color-ink-2); --accent: var(--color-ink); --on-primary: var(--color-paper);
+  --font-sans: var(--font-body); --font-mono: var(--font-outlier); --font-editorial: var(--font-display);
+  --positive: var(--color-success); --positive-surface: var(--color-success-surface); --success: var(--color-success);
+  --negative: var(--color-error); --negative-surface: var(--color-error-surface); --error: var(--color-error);
+  --caution: var(--color-warning); --caution-surface: var(--color-warning-surface); --warning: var(--color-warning);
+  --info: var(--color-info); --info-surface: var(--color-info-surface);
+  --focus: var(--color-focus); --focus-on-dark: var(--color-accent);
+  --hero-surface: var(--color-graphite); --hero-ink: var(--color-graphite-ink); --hero-muted: var(--color-graphite-muted);
+  --brand-bright: var(--color-accent); --radius-control: 4px; --radius-card: 8px;
+}

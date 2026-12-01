@@ -3,6 +3,8 @@ const Throttle = require('../models/AuthThrottle');
 function authRateLimit({ now = Date.now, maxBuckets = 10000 } = {}) {
   const buckets = new Map();
   const rules = [
+    [/^\/auth\/forgot-password$/, 'recovery', 20, 900000],
+    [/^\/auth\/reset-password$/, 'reset', 30, 900000],
     [/^\/auth\/login$/, 'login', 120, 600000],
     [/^\/auth\/register$/, 'register', 60, 3600000],
     [/^\/google\/(auth|link(?:\/start)?)$/, 'google', 60, 600000],
@@ -32,7 +34,7 @@ function authRateLimit({ now = Date.now, maxBuckets = 10000 } = {}) {
       try { account = require('../config/auth').verifyToken(/^Bearer (\S+)$/i.exec(req.get('authorization') || '')?.[1]).sub; }
       catch { return next(); } // The route rejects invalid access; no anonymous account lookup.
     }
-    if (group !== 'login' && !account) return next();
+    if (group !== 'login' && group !== 'recovery' && !account) return next();
     // Fixed-window persisted account budget, identical for existing and unknown emails.
     const email = typeof req.body?.email === 'string' ? req.body.email.trim().toLowerCase().slice(0, 254) : '';
     const period = 900000, start = Math.floor(time / period) * period;
@@ -41,7 +43,7 @@ function authRateLimit({ now = Date.now, maxBuckets = 10000 } = {}) {
       let row;
       try { row = await Throttle.findOneAndUpdate({ _id: id }, { $inc: { count: 1 }, $setOnInsert: { expiresAt: new Date(start + period) } }, { upsert: true, new: true }); }
       catch (error) { if (error.code !== 11000) throw error; row = await Throttle.findOneAndUpdate({ _id: id }, { $inc: { count: 1 } }, { new: true }); }
-      if (!row || row.count > 20) return deny(res, Math.ceil((start + period - time) / 1000));
+      if (!row || row.count > (group === 'recovery' ? 3 : 20)) return deny(res, Math.ceil((start + period - time) / 1000));
       next();
     } catch { res.status(503).json({ code: 'AUTH_LIMIT_UNAVAILABLE', error: 'Sign-in is temporarily unavailable.', retryable: true }); }
   };

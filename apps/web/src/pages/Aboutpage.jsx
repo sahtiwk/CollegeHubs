@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import '../styles/workbench-features.css';
 
 const features = [
   ['College community', 'College-scoped feeds, channels, code and resource sharing, answer threads and college rankings.'],
@@ -13,17 +14,6 @@ const features = [
 
 export default function AboutPage() {
   return <main className="release-about">
-    <style>{`
-      .release-about { max-width: 1000px; margin: auto; padding: 32px 20px; color: var(--text); }
-      .release-about h1, .release-about h2 { color: var(--text); }
-      .release-about h1 { font-family: var(--font-sans); font-size: clamp(30px, 6vw, 48px); }
-      .release-about p { line-height: 1.7; }
-      .release-about a { color: var(--accent); text-decoration: underline; }
-      .release-about a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
-      .release-about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin: 24px 0; }
-      .release-about article, .release-about aside { padding: 20px; background: var(--surface-raised); border: 1px solid var(--hairline); border-radius: var(--radius-card); }
-      .release-about article h2 { font-size: 20px; margin-top: 0; }
-    `}</style>
     <Link to="/">Back to CollegeHubs</Link>
     <h1>About CollegeHubs</h1>
     <p>CollegeHubs brings community, Study Rooms, Arcade, Interview practice and Learn into one shared app.</p>
@@ -35,7 +25,7 @@ export default function AboutPage() {
       <p>Hub membership requires verified email ownership and an exact configured college domain. Mail and Google sign-in availability depend on deployment configuration. College branding does not imply official college endorsement.</p>
       <p>Save Study drafts and Interview answers before leaving. Acknowledged saves are retained on the server; supported unsent drafts can be recovered in the same tab for 24 hours. Progress summaries may be temporarily unavailable while services wake up. Learn-based Interview topics are optional practice suggestions, not a calibrated assessment.</p>
     </aside>
-    <h2>Source acknowledgements</h2>
+    <h2>Source credits</h2>
     <p>Built from SocialStream, Digital Arcade, AI Interviewer and MargaAI source integrations. Original SocialStream credits include Shaik Safiullah Sahil Hussain and Anugu Samhith Reddy; AI Interviewer credits Aftab Alam and Contributors. Source notices and adaptation records are retained in the repository. Linked readings retain their publishers’ attribution.</p>
   </main>;
 }

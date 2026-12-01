@@ -30,6 +30,17 @@ test('missing configuration and unsafe origins disable delivery',async()=>{
   await assert.rejects(mail.deliver(request,{fetcher:()=>assert.fail('must not contact provider')}),/Mail unavailable/);
  }
 });
+test('password recovery sends the reset route and does not require a signed-in account', async () => {
+ configure();
+ await mail.deliver({...request,purpose:'password-reset'}, {fetcher:async (_url,options)=>{
+  const body=JSON.parse(options.body);
+  assert.equal(body.subject,'Reset your CollegeHubs password');
+  assert.match(body.textContent,/\/reset-password#challengeId=/);
+  assert.doesNotMatch(body.textContent,/while signed in/);
+  assert.equal(body.headers.IdempotencyKey,`collegehubs-password-reset-${request.challengeId}`);
+  return {status:201};
+ }});
+});
 test('provider errors and network failures are generic and never retried',async()=>{
  configure();
  for(const status of [200,400,401,429,500]) {
