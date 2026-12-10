@@ -1,0 +1,16 @@
+{
+  "transactionLifetimeLimitSeconds": 60,
+  "ok": 1,
+  "$clusterTime": {
+    "clusterTime": {
+      "$timestamp": "7717340435957415954"
+    },
+    "signature": {
+      "hash": "AAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+      "keyId": 0
+    }
+  },
+  "operationTime": {
+    "$timestamp": "7717340435957415951"
+  }
+}

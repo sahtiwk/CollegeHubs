@@ -1,0 +1,21 @@
+{
+  "jobId": "047-C-READ",
+  "pairId": "deadline-8--2000-2",
+  "arm": "C-READ",
+  "type": "deadline",
+  "repeat": 2,
+  "peers": 8,
+  "rooms": 1,
+  "offsetMs": -2000,
+  "order": [
+    3,
+    6,
+    5,
+    0,
+    1,
+    7,
+    2,
+    4
+  ],
+  "pilot": false
+}

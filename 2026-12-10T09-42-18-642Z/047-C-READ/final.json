@@ -1,0 +1,69 @@
+{
+  "observedMonoMs": 6181.2406,
+  "rooms": [
+    {
+      "roomId": "6b1a7512b4a85427e53d49af",
+      "status": "review",
+      "closeCount": 1,
+      "endAt": "2026-12-10T09:47:02.594Z",
+      "solutions": [
+        {
+          "userId": "6b1a7512b4a85427e53d4998",
+          "revision": 2,
+          "sourceHash": "95a95211d66a4249ee7c4e5de7db001fcf3df77b26362139608792985fb532b0",
+          "storedHash": "95a95211d66a4249ee7c4e5de7db001fcf3df77b26362139608792985fb532b0",
+          "sealed": true
+        },
+        {
+          "userId": "6b1a7512b4a85427e53d499a",
+          "revision": 2,
+          "sourceHash": "c2f09fa66dad710e71299173733f30ef3729422eb3801d26cd9e8462fed22138",
+          "storedHash": "c2f09fa66dad710e71299173733f30ef3729422eb3801d26cd9e8462fed22138",
+          "sealed": true
+        },
+        {
+          "userId": "6b1a7512b4a85427e53d499c",
+          "revision": 2,
+          "sourceHash": "559fbe8b5388f106054998781ef35662c0f2ccc1d8bfc030dcf6b6dfb2294949",
+          "storedHash": "559fbe8b5388f106054998781ef35662c0f2ccc1d8bfc030dcf6b6dfb2294949",
+          "sealed": true
+        },
+        {
+          "userId": "6b1a7512b4a85427e53d499e",
+          "revision": 2,
+          "sourceHash": "ff51b8b55c48cbe6b49eb6edd36fb0b3d5a5dce84eb8e5bf115beeca109bac1f",
+          "storedHash": "ff51b8b55c48cbe6b49eb6edd36fb0b3d5a5dce84eb8e5bf115beeca109bac1f",
+          "sealed": true
+        },
+        {
+          "userId": "6b1a7512b4a85427e53d49a0",
+          "revision": 2,
+          "sourceHash": "bc79debbf145355aa173e64324b8ded9be9aab3ef74e1ec9b2c7bfd9d3fa3c7a",
+          "storedHash": "bc79debbf145355aa173e64324b8ded9be9aab3ef74e1ec9b2c7bfd9d3fa3c7a",
+          "sealed": true
+        },
+        {
+          "userId": "6b1a7512b4a85427e53d49a2",
+          "revision": 2,
+          "sourceHash": "0f3b11ba141a8635f0eadf8a59b9afdc2afcad3abd84723b45ea9d9083d500c1",
+          "storedHash": "0f3b11ba141a8635f0eadf8a59b9afdc2afcad3abd84723b45ea9d9083d500c1",
+          "sealed": true
+        },
+        {
+          "userId": "6b1a7512b4a85427e53d49a4",
+          "revision": 2,
+          "sourceHash": "833fc82b214e926125561289f780c20f8cc38270c00df43e8baaf4658419b546",
+          "storedHash": "833fc82b214e926125561289f780c20f8cc38270c00df43e8baaf4658419b546",
+          "sealed": true
+        },
+        {
+          "userId": "6b1a7512b4a85427e53d49a6",
+          "revision": 2,
+          "sourceHash": "4afc589abdc5b0efefb45989cee924e9e5cbc1ce5f4965a6273195ea4c1029ae",
+          "storedHash": "4afc589abdc5b0efefb45989cee924e9e5cbc1ce5f4965a6273195ea4c1029ae",
+          "sealed": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5575 @@
+[
+  {
+    "operationId": "save-6",
+    "kind": "invoked",
+    "monoMs": 5198.2901
+  },
+  {
+    "operationId": "save-3",
+    "kind": "invoked",
+    "monoMs": 5198.4004
+  },
+  {
+    "operationId": "save-5",
+    "kind": "invoked",
+    "monoMs": 5198.4191
+  },
+  {
+    "operationId": "save-7",
+    "kind": "invoked",
+    "monoMs": 5198.4326
+  },
+  {
+    "operationId": "save-4",
+    "kind": "invoked",
+    "monoMs": 5198.4464
+  },
+  {
+    "operationId": "save-1",
+    "kind": "invoked",
+    "monoMs": 5198.4607
+  },
+  {
+    "operationId": "save-2",
+    "kind": "invoked",
+    "monoMs": 5198.4718
+  },
+  {
+    "operationId": "save-0",
+    "kind": "invoked",
+    "monoMs": 5198.4846
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5202.1379,
+    "name": "find",
+    "requestId": 604,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5202.2498,
+    "name": "find",
+    "requestId": 605,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 604,
+    "monoMs": 5203.9645,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5204.612,
+    "name": "find",
+    "requestId": 608,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 605,
+    "monoMs": 5205.6556,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5206.0989,
+    "name": "find",
+    "requestId": 609,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5206.9209,
+    "name": "find",
+    "requestId": 610,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 608,
+    "monoMs": 5207.7641,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5208.0543,
+    "name": "find",
+    "requestId": 611,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 609,
+    "monoMs": 5208.7458,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5209.1956,
+    "name": "find",
+    "requestId": 612,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 610,
+    "monoMs": 5210.4735,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5210.9304,
+    "name": "find",
+    "requestId": 613,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 612,
+    "monoMs": 5211.8166,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5212.1491,
+    "name": "find",
+    "requestId": 614,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 613,
+    "monoMs": 5212.6878,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5212.8929,
+    "name": "find",
+    "requestId": 615,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5213.482,
+    "name": "find",
+    "requestId": 616,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 611,
+    "monoMs": 5214.895,
+    "durationMs": 7
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5215.3784,
+    "name": "find",
+    "requestId": 618,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 614,
+    "monoMs": 5216.6782,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5217.1045,
+    "name": "find",
+    "requestId": 619,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 616,
+    "monoMs": 5217.8403,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5218.2512,
+    "name": "find",
+    "requestId": 620,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 618,
+    "monoMs": 5218.9206,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5219.0258,
+    "name": "find",
+    "requestId": 621,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 620,
+    "monoMs": 5219.4503,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5219.7069,
+    "name": "find",
+    "requestId": 622,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 615,
+    "monoMs": 5220.2693,
+    "durationMs": 8
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5220.5119,
+    "name": "find",
+    "requestId": 623,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5221.5262,
+    "name": "find",
+    "requestId": 625,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 619,
+    "monoMs": 5222.5641,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5222.7169,
+    "name": "find",
+    "requestId": 626,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 621,
+    "monoMs": 5223.2604,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5223.3741,
+    "name": "find",
+    "requestId": 627,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 625,
+    "monoMs": 5223.8415,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5224.2709,
+    "name": "find",
+    "requestId": 628,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 628,
+    "monoMs": 5225.0661,
+    "durationMs": 0
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5225.2197,
+    "name": "find",
+    "requestId": 629,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 622,
+    "monoMs": 5225.7677,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5226.0761,
+    "name": "find",
+    "requestId": 630,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 623,
+    "monoMs": 5226.6355,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5226.7154,
+    "name": "find",
+    "requestId": 631,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5227.2118,
+    "name": "find",
+    "requestId": 632,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 626,
+    "monoMs": 5229.2783,
+    "durationMs": 7
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5229.835,
+    "name": "find",
+    "requestId": 634,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 627,
+    "monoMs": 5230.1235,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5230.6028,
+    "name": "find",
+    "requestId": 635,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 632,
+    "monoMs": 5230.9137,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5231.4929,
+    "name": "find",
+    "requestId": 636,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 629,
+    "monoMs": 5231.774,
+    "durationMs": 7
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5232.2687,
+    "name": "find",
+    "requestId": 637,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 630,
+    "monoMs": 5232.4827,
+    "durationMs": 7
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5232.7927,
+    "name": "find",
+    "requestId": 638,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 631,
+    "monoMs": 5233.0729,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5233.4635,
+    "name": "find",
+    "requestId": 639,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5234.6815,
+    "name": "find",
+    "requestId": 641,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 634,
+    "monoMs": 5235.1884,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5235.7462,
+    "name": "find",
+    "requestId": 642,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 635,
+    "monoMs": 5236.0393,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5236.5375,
+    "name": "find",
+    "requestId": 643,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 636,
+    "monoMs": 5236.7973,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5237.2096,
+    "name": "find",
+    "requestId": 644,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 637,
+    "monoMs": 5237.4371,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5237.8429,
+    "name": "find",
+    "requestId": 645,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 638,
+    "monoMs": 5238.0711,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-4",
+    "kind": "save_attempt",
+    "monoMs": 5238.2895
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5238.5633,
+    "name": "find",
+    "requestId": 646,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 639,
+    "monoMs": 5238.8512,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5239.4156,
+    "name": "find",
+    "requestId": 647,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5240.0493,
+    "name": "find",
+    "requestId": 648,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 641,
+    "monoMs": 5240.2961,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5240.7823,
+    "name": "find",
+    "requestId": 649,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 642,
+    "monoMs": 5241.0363,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5241.4336,
+    "name": "find",
+    "requestId": 650,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 643,
+    "monoMs": 5241.6881,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "save_attempt",
+    "monoMs": 5241.8301
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5242.0883,
+    "name": "find",
+    "requestId": 651,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 644,
+    "monoMs": 5242.3367,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5242.6896,
+    "name": "find",
+    "requestId": 652,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 645,
+    "monoMs": 5242.9495,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5243.2887,
+    "name": "find",
+    "requestId": 653,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 646,
+    "monoMs": 5243.5151,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5244.1509,
+    "name": "findAndModify",
+    "requestId": 654,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 647,
+    "monoMs": 5244.4075,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5244.65,
+    "name": "find",
+    "requestId": 655,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 648,
+    "monoMs": 5244.8521,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5245.1751,
+    "name": "find",
+    "requestId": 656,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 649,
+    "monoMs": 5245.3755,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5245.7912,
+    "name": "find",
+    "requestId": 657,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 650,
+    "monoMs": 5246.2626,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-1",
+    "kind": "save_attempt",
+    "monoMs": 5246.5286
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5246.8443,
+    "name": "find",
+    "requestId": 658,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 651,
+    "monoMs": 5247.2146,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5247.7565,
+    "name": "findAndModify",
+    "requestId": 659,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 652,
+    "monoMs": 5248.0071,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5248.3899,
+    "name": "find",
+    "requestId": 660,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 653,
+    "monoMs": 5248.6256,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5249.0386,
+    "name": "find",
+    "requestId": 661,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 654,
+    "monoMs": 5249.3123,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-4",
+    "kind": "deadline_check",
+    "monoMs": 5249.622,
+    "passed": true
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5250.0198,
+    "name": "update",
+    "requestId": 662,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 655,
+    "monoMs": 5250.2987,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-7",
+    "kind": "save_attempt",
+    "monoMs": 5250.4546
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5250.7195,
+    "name": "find",
+    "requestId": 663,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 656,
+    "monoMs": 5251.1131,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5251.2621
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5251.868,
+    "name": "find",
+    "requestId": 664,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 657,
+    "monoMs": 5252.1689,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5252.575,
+    "name": "find",
+    "requestId": 665,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 658,
+    "monoMs": 5252.8264,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5253.3459,
+    "name": "findAndModify",
+    "requestId": 666,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 659,
+    "monoMs": 5253.6085,
+    "durationMs": 6,
+    "code": 112
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5253.8241,
+    "name": "abortTransaction",
+    "requestId": 667,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 660,
+    "monoMs": 5253.9887,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5254.1479
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5254.4235,
+    "name": "find",
+    "requestId": 668,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 661,
+    "monoMs": 5254.7081,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-2",
+    "kind": "save_attempt",
+    "monoMs": 5254.8495
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5255.1182,
+    "name": "find",
+    "requestId": 669,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 662,
+    "monoMs": 5255.3608,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5255.8034,
+    "name": "findAndModify",
+    "requestId": 670,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 663,
+    "monoMs": 5256.0573,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5256.5955,
+    "name": "findAndModify",
+    "requestId": 671,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 664,
+    "monoMs": 5256.8544,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5257.5294,
+    "name": "findAndModify",
+    "requestId": 672,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 665,
+    "monoMs": 5257.8865,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-0",
+    "kind": "save_attempt",
+    "monoMs": 5258.081
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5258.5777,
+    "name": "find",
+    "requestId": 673,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 666,
+    "monoMs": 5258.8974,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5259.1119,
+    "name": "abortTransaction",
+    "requestId": 674,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 668,
+    "monoMs": 5259.3353,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5259.8315,
+    "name": "findAndModify",
+    "requestId": 675,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 669,
+    "monoMs": 5260.1232,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5260.8511,
+    "name": "findAndModify",
+    "requestId": 676,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 670,
+    "monoMs": 5261.1575,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-4",
+    "kind": "deadline_check",
+    "monoMs": 5261.353,
+    "passed": true
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5261.4228,
+    "name": "commitTransaction",
+    "requestId": 677,
+    "collection": null
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 671,
+    "monoMs": 5261.7356,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5261.9086,
+    "name": "abortTransaction",
+    "requestId": 678,
+    "collection": null
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 667,
+    "monoMs": 5262.12,
+    "durationMs": 8,
+    "code": 251
+  },
+  {
+    "operationId": "save-3",
+    "kind": "save_attempt",
+    "monoMs": 5262.2239
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5262.5064,
+    "name": "find",
+    "requestId": 679,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 672,
+    "monoMs": 5262.8455,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5263.1734,
+    "name": "abortTransaction",
+    "requestId": 680,
+    "collection": null
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 673,
+    "monoMs": 5263.4498,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5264.1295,
+    "name": "findAndModify",
+    "requestId": 681,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 675,
+    "monoMs": 5264.5464,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5264.7917,
+    "name": "abortTransaction",
+    "requestId": 682,
+    "collection": null
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 676,
+    "monoMs": 5265.2075,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5265.4877,
+    "name": "abortTransaction",
+    "requestId": 683,
+    "collection": null
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 674,
+    "monoMs": 5265.7347,
+    "durationMs": 7,
+    "code": 251
+  },
+  {
+    "operationId": "save-1",
+    "kind": "save_attempt",
+    "monoMs": 5265.8174
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5266.0551,
+    "name": "find",
+    "requestId": 684,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 679,
+    "monoMs": 5266.2335,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5266.7188,
+    "name": "findAndModify",
+    "requestId": 685,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 677,
+    "monoMs": 5266.9624,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-4",
+    "kind": "save_complete",
+    "monoMs": 5267.0465
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5267.472,
+    "name": "find",
+    "requestId": 686,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 678,
+    "monoMs": 5267.7713,
+    "durationMs": 6,
+    "code": 251
+  },
+  {
+    "operationId": "save-7",
+    "kind": "save_attempt",
+    "monoMs": 5267.8732
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5268.1473,
+    "name": "find",
+    "requestId": 687,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 680,
+    "monoMs": 5268.4189,
+    "durationMs": 6,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5268.507
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5268.753,
+    "name": "find",
+    "requestId": 688,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 681,
+    "monoMs": 5269.1008,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5269.3106,
+    "name": "abortTransaction",
+    "requestId": 689,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 682,
+    "monoMs": 5269.5493,
+    "durationMs": 5,
+    "code": 251
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5269.6402
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5270.0343,
+    "name": "find",
+    "requestId": 690,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 684,
+    "monoMs": 5270.3831,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5271.1653,
+    "name": "findAndModify",
+    "requestId": 691,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 683,
+    "monoMs": 5271.4218,
+    "durationMs": 6,
+    "code": 251
+  },
+  {
+    "operationId": "save-2",
+    "kind": "save_attempt",
+    "monoMs": 5271.5034
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5271.7289,
+    "name": "find",
+    "requestId": 692,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 685,
+    "monoMs": 5271.9143,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "deadline_check",
+    "monoMs": 5272.0739,
+    "passed": true
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5272.257,
+    "name": "update",
+    "requestId": 693,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 686,
+    "monoMs": 5272.4352,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5273.4334,
+    "name": "find",
+    "requestId": 694,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 687,
+    "monoMs": 5273.7563,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5274.1078,
+    "name": "findAndModify",
+    "requestId": 695,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 688,
+    "monoMs": 5274.2615,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5274.5996,
+    "name": "findAndModify",
+    "requestId": 696,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 690,
+    "monoMs": 5274.8464,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5275.3756,
+    "name": "findAndModify",
+    "requestId": 697,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 689,
+    "monoMs": 5275.6862,
+    "durationMs": 6,
+    "code": 251
+  },
+  {
+    "operationId": "save-0",
+    "kind": "save_attempt",
+    "monoMs": 5275.8037
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5276.1421,
+    "name": "find",
+    "requestId": 698,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 691,
+    "monoMs": 5276.4854,
+    "durationMs": 6,
+    "code": 112
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5276.8977,
+    "name": "abortTransaction",
+    "requestId": 699,
+    "collection": null
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 692,
+    "monoMs": 5277.2024,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5278.1309,
+    "name": "findAndModify",
+    "requestId": 700,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 693,
+    "monoMs": 5278.3269,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5278.5647,
+    "name": "findAndModify",
+    "requestId": 701,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 694,
+    "monoMs": 5278.7191,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5279.2229,
+    "name": "find",
+    "requestId": 702,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 695,
+    "monoMs": 5279.5356,
+    "durationMs": 6,
+    "code": 112
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5279.7437,
+    "name": "abortTransaction",
+    "requestId": 703,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 696,
+    "monoMs": 5279.9538,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5280.1101,
+    "name": "abortTransaction",
+    "requestId": 704,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 697,
+    "monoMs": 5280.2876,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5280.4667,
+    "name": "abortTransaction",
+    "requestId": 705,
+    "collection": null
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 698,
+    "monoMs": 5280.6658,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5281.2942,
+    "name": "findAndModify",
+    "requestId": 706,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 700,
+    "monoMs": 5281.6421,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5281.8588,
+    "name": "abortTransaction",
+    "requestId": 707,
+    "collection": null
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 701,
+    "monoMs": 5282.1682,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-3",
+    "kind": "deadline_check",
+    "monoMs": 5282.6271,
+    "passed": true
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5282.733,
+    "name": "commitTransaction",
+    "requestId": 708,
+    "collection": null
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 702,
+    "monoMs": 5282.9772,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5283.3198,
+    "name": "find",
+    "requestId": 709,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 699,
+    "monoMs": 5283.4995,
+    "durationMs": 7,
+    "code": 251
+  },
+  {
+    "operationId": "save-1",
+    "kind": "save_attempt",
+    "monoMs": 5283.573
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5283.7936,
+    "name": "find",
+    "requestId": 710,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 703,
+    "monoMs": 5283.9697,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-7",
+    "kind": "save_attempt",
+    "monoMs": 5284.0178
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5284.1489,
+    "name": "find",
+    "requestId": 711,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 705,
+    "monoMs": 5284.281,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5284.3151
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5284.4548,
+    "name": "find",
+    "requestId": 712,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 704,
+    "monoMs": 5284.6083,
+    "durationMs": 5,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5284.6486
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5284.7671,
+    "name": "find",
+    "requestId": 713,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 706,
+    "monoMs": 5284.9048,
+    "durationMs": 3,
+    "code": 112
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5285.0224,
+    "name": "abortTransaction",
+    "requestId": 714,
+    "collection": null
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 707,
+    "monoMs": 5285.1666,
+    "durationMs": 3,
+    "code": 251
+  },
+  {
+    "operationId": "save-2",
+    "kind": "save_attempt",
+    "monoMs": 5285.2056
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5285.3389,
+    "name": "find",
+    "requestId": 715,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 709,
+    "monoMs": 5285.4775,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5285.7578,
+    "name": "find",
+    "requestId": 716,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 710,
+    "monoMs": 5285.9003,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5286.2746,
+    "name": "findAndModify",
+    "requestId": 717,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 711,
+    "monoMs": 5286.4345,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5286.8679,
+    "name": "findAndModify",
+    "requestId": 718,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 712,
+    "monoMs": 5287.1196,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5287.6545,
+    "name": "findAndModify",
+    "requestId": 719,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 708,
+    "monoMs": 5287.8497,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "save_complete",
+    "monoMs": 5287.8853
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5288.1126,
+    "name": "find",
+    "requestId": 720,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 713,
+    "monoMs": 5288.2546,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5288.5428,
+    "name": "findAndModify",
+    "requestId": 721,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 715,
+    "monoMs": 5288.7604,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5289.2173,
+    "name": "findAndModify",
+    "requestId": 722,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 714,
+    "monoMs": 5289.5072,
+    "durationMs": 5,
+    "code": 251
+  },
+  {
+    "operationId": "save-0",
+    "kind": "save_attempt",
+    "monoMs": 5289.5923
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5289.9253,
+    "name": "find",
+    "requestId": 723,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 716,
+    "monoMs": 5290.1888,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-4",
+    "kind": "close_call",
+    "monoMs": 5290.3539
+  },
+  {
+    "operationId": "save-4",
+    "kind": "close_attempt",
+    "monoMs": 5290.4504
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5290.795,
+    "name": "findAndModify",
+    "requestId": 724,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 717,
+    "monoMs": 5291.0744,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-1",
+    "kind": "deadline_check",
+    "monoMs": 5291.3112,
+    "passed": true
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5291.5975,
+    "name": "update",
+    "requestId": 725,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 718,
+    "monoMs": 5291.7867,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5291.8851,
+    "name": "abortTransaction",
+    "requestId": 726,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 719,
+    "monoMs": 5292.0051,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5292.0889,
+    "name": "abortTransaction",
+    "requestId": 727,
+    "collection": null
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 720,
+    "monoMs": 5292.2167,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5292.7838,
+    "name": "find",
+    "requestId": 728,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 721,
+    "monoMs": 5292.9343,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5293.0207,
+    "name": "abortTransaction",
+    "requestId": 729,
+    "collection": null
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 722,
+    "monoMs": 5293.1529,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5293.3555,
+    "name": "abortTransaction",
+    "requestId": 730,
+    "collection": null
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 723,
+    "monoMs": 5293.5262,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5294.1872,
+    "name": "findAndModify",
+    "requestId": 731,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 724,
+    "monoMs": 5294.4322,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5294.5591,
+    "name": "commitTransaction",
+    "requestId": 732,
+    "collection": null
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 725,
+    "monoMs": 5294.7802,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5295.2576,
+    "name": "findAndModify",
+    "requestId": 733,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 726,
+    "monoMs": 5295.5773,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-7",
+    "kind": "save_attempt",
+    "monoMs": 5295.6719
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5295.9597,
+    "name": "find",
+    "requestId": 734,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 728,
+    "monoMs": 5296.2288,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5296.8127,
+    "name": "find",
+    "requestId": 735,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 727,
+    "monoMs": 5297.0141,
+    "durationMs": 5,
+    "code": 251
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5297.0777
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5297.2302,
+    "name": "find",
+    "requestId": 736,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 731,
+    "monoMs": 5297.3842,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5297.4945,
+    "name": "abortTransaction",
+    "requestId": 737,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 729,
+    "monoMs": 5297.6228,
+    "durationMs": 5,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5297.6668
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5297.7862,
+    "name": "find",
+    "requestId": 738,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 730,
+    "monoMs": 5297.9197,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-2",
+    "kind": "save_attempt",
+    "monoMs": 5297.9576
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5298.0662,
+    "name": "find",
+    "requestId": 739,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 732,
+    "monoMs": 5298.1691,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5298.3387,
+    "name": "aggregate",
+    "requestId": 740,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 733,
+    "monoMs": 5298.4639,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-1",
+    "kind": "deadline_check",
+    "monoMs": 5298.65,
+    "passed": true
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5298.6913,
+    "name": "commitTransaction",
+    "requestId": 741,
+    "collection": null
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 734,
+    "monoMs": 5298.8044,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5299.1242,
+    "name": "findAndModify",
+    "requestId": 742,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 735,
+    "monoMs": 5299.2576,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5299.5377,
+    "name": "find",
+    "requestId": 743,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 736,
+    "monoMs": 5299.7413,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5300.0902,
+    "name": "findAndModify",
+    "requestId": 744,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 738,
+    "monoMs": 5300.2483,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5300.5947,
+    "name": "findAndModify",
+    "requestId": 745,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 737,
+    "monoMs": 5300.8117,
+    "durationMs": 3,
+    "code": 251
+  },
+  {
+    "operationId": "save-0",
+    "kind": "save_attempt",
+    "monoMs": 5300.895
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5301.1846,
+    "name": "find",
+    "requestId": 746,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 739,
+    "monoMs": 5301.6267,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5302.3171,
+    "name": "findAndModify",
+    "requestId": 747,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "aggregate",
+    "requestId": 740,
+    "monoMs": 5302.6161,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5302.8184,
+    "name": "find",
+    "requestId": 748,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 741,
+    "monoMs": 5302.9266,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-1",
+    "kind": "save_complete",
+    "monoMs": 5302.9654
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5303.1931,
+    "name": "find",
+    "requestId": 749,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 742,
+    "monoMs": 5303.4283,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5303.5759,
+    "name": "abortTransaction",
+    "requestId": 750,
+    "collection": null
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 743,
+    "monoMs": 5304.4958,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5304.9385,
+    "name": "find",
+    "requestId": 751,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 744,
+    "monoMs": 5305.2518,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5305.4241,
+    "name": "abortTransaction",
+    "requestId": 752,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 745,
+    "monoMs": 5305.6583,
+    "durationMs": 5,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5305.8078,
+    "name": "abortTransaction",
+    "requestId": 753,
+    "collection": null
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 746,
+    "monoMs": 5305.9441,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5306.3722,
+    "name": "findAndModify",
+    "requestId": 754,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 747,
+    "monoMs": 5306.5658,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5306.7568,
+    "name": "abortTransaction",
+    "requestId": 755,
+    "collection": null
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 748,
+    "monoMs": 5306.9953,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5307.684,
+    "name": "find",
+    "requestId": 756,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 749,
+    "monoMs": 5308.0182,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5309.4445,
+    "name": "find",
+    "requestId": 757,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 751,
+    "monoMs": 5309.7696,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "close_call",
+    "monoMs": 5309.8882
+  },
+  {
+    "operationId": "save-3",
+    "kind": "close_attempt",
+    "monoMs": 5309.9394
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5310.3746,
+    "name": "findAndModify",
+    "requestId": 758,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 750,
+    "monoMs": 5310.6979,
+    "durationMs": 7,
+    "code": 251
+  },
+  {
+    "operationId": "save-7",
+    "kind": "save_attempt",
+    "monoMs": 5310.774
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5311.0564,
+    "name": "find",
+    "requestId": 759,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 752,
+    "monoMs": 5311.3035,
+    "durationMs": 6,
+    "code": 251
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5311.3656
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5311.6625,
+    "name": "find",
+    "requestId": 760,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 753,
+    "monoMs": 5311.8613,
+    "durationMs": 6,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5311.8943
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5311.9971,
+    "name": "find",
+    "requestId": 761,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 754,
+    "monoMs": 5312.132,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-0",
+    "kind": "deadline_check",
+    "monoMs": 5312.3072,
+    "passed": true
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5312.482,
+    "name": "update",
+    "requestId": 762,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 756,
+    "monoMs": 5312.6499,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5312.9263,
+    "name": "find",
+    "requestId": 763,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 755,
+    "monoMs": 5313.0965,
+    "durationMs": 6,
+    "code": 251
+  },
+  {
+    "operationId": "save-2",
+    "kind": "save_attempt",
+    "monoMs": 5313.1452
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5313.3514,
+    "name": "find",
+    "requestId": 764,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 757,
+    "monoMs": 5313.5015,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5313.9796,
+    "name": "find",
+    "requestId": 765,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 758,
+    "monoMs": 5314.2036,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5314.3656,
+    "name": "commitTransaction",
+    "requestId": 766,
+    "collection": null
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 759,
+    "monoMs": 5314.5821,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5315.0443,
+    "name": "findAndModify",
+    "requestId": 767,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 760,
+    "monoMs": 5315.1909,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5315.4598,
+    "name": "findAndModify",
+    "requestId": 768,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 761,
+    "monoMs": 5315.5859,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5315.8258,
+    "name": "findAndModify",
+    "requestId": 769,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 762,
+    "monoMs": 5315.9617,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5316.1451,
+    "name": "findAndModify",
+    "requestId": 770,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 763,
+    "monoMs": 5316.278,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_started",
+    "monoMs": 5316.424,
+    "name": "commitTransaction",
+    "requestId": 771,
+    "collection": null
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 764,
+    "monoMs": 5316.5416,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5316.8864,
+    "name": "findAndModify",
+    "requestId": 772,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 765,
+    "monoMs": 5317.0733,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5317.3804,
+    "name": "find",
+    "requestId": 773,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 767,
+    "monoMs": 5317.8162,
+    "durationMs": 3,
+    "code": 112
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5318.0577,
+    "name": "abortTransaction",
+    "requestId": 774,
+    "collection": null
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 766,
+    "monoMs": 5318.2841,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5318.5749,
+    "name": "aggregate",
+    "requestId": 775,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 768,
+    "monoMs": 5318.8826,
+    "durationMs": 3,
+    "code": 112
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5319.1287,
+    "name": "abortTransaction",
+    "requestId": 776,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 769,
+    "monoMs": 5319.4763,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5319.6378,
+    "name": "abortTransaction",
+    "requestId": 777,
+    "collection": null
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 770,
+    "monoMs": 5319.9067,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-0",
+    "kind": "deadline_check",
+    "monoMs": 5320.1293,
+    "passed": true
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5320.208,
+    "name": "commitTransaction",
+    "requestId": 778,
+    "collection": null
+  },
+  {
+    "operationId": "save-4",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 771,
+    "monoMs": 5320.3616,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-4",
+    "kind": "returned",
+    "monoMs": 5320.497,
+    "ok": true
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 772,
+    "monoMs": 5320.625,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5320.7538,
+    "name": "abortTransaction",
+    "requestId": 779,
+    "collection": null
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 773,
+    "monoMs": 5320.9473,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5321.2985,
+    "name": "find",
+    "requestId": 780,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 774,
+    "monoMs": 5321.4909,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-7",
+    "kind": "save_attempt",
+    "monoMs": 5321.5451
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5321.7477,
+    "name": "find",
+    "requestId": 781,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "aggregate",
+    "requestId": 775,
+    "monoMs": 5321.9249,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5322.1525,
+    "name": "find",
+    "requestId": 782,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 777,
+    "monoMs": 5322.3349,
+    "durationMs": 3,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5322.3843
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5322.5765,
+    "name": "find",
+    "requestId": 783,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 776,
+    "monoMs": 5322.7564,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5322.8011
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5322.9459,
+    "name": "find",
+    "requestId": 784,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 780,
+    "monoMs": 5323.0943,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-1",
+    "kind": "close_call",
+    "monoMs": 5323.1728
+  },
+  {
+    "operationId": "save-1",
+    "kind": "close_attempt",
+    "monoMs": 5323.2059
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5323.4851,
+    "name": "findAndModify",
+    "requestId": 785,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 778,
+    "monoMs": 5323.6553,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-0",
+    "kind": "save_complete",
+    "monoMs": 5323.7022
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5324.081,
+    "name": "find",
+    "requestId": 786,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 779,
+    "monoMs": 5324.2974,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-2",
+    "kind": "save_attempt",
+    "monoMs": 5324.3516
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5324.5283,
+    "name": "find",
+    "requestId": 787,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 781,
+    "monoMs": 5324.6978,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5325.1143,
+    "name": "findAndModify",
+    "requestId": 788,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 782,
+    "monoMs": 5325.3033,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5325.6165,
+    "name": "find",
+    "requestId": 789,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 783,
+    "monoMs": 5325.7748,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5326.1118,
+    "name": "findAndModify",
+    "requestId": 790,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 784,
+    "monoMs": 5326.2706,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5326.602,
+    "name": "findAndModify",
+    "requestId": 791,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 785,
+    "monoMs": 5326.7546,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5326.8413,
+    "name": "commitTransaction",
+    "requestId": 792,
+    "collection": null
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 786,
+    "monoMs": 5326.9889,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5327.7722,
+    "name": "find",
+    "requestId": 793,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 787,
+    "monoMs": 5327.9708,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5328.3803,
+    "name": "findAndModify",
+    "requestId": 794,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 788,
+    "monoMs": 5328.6114,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-7",
+    "kind": "deadline_check",
+    "monoMs": 5328.797,
+    "passed": true
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5329.03,
+    "name": "update",
+    "requestId": 795,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 789,
+    "monoMs": 5329.2523,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5329.5591,
+    "name": "find",
+    "requestId": 796,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 790,
+    "monoMs": 5329.7928,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5329.9529,
+    "name": "abortTransaction",
+    "requestId": 797,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 791,
+    "monoMs": 5330.1651,
+    "durationMs": 3,
+    "code": 112
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5330.3031,
+    "name": "abortTransaction",
+    "requestId": 798,
+    "collection": null
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 792,
+    "monoMs": 5330.4553,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5330.7682,
+    "name": "aggregate",
+    "requestId": 799,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 793,
+    "monoMs": 5331.0163,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5331.6385,
+    "name": "find",
+    "requestId": 800,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 794,
+    "monoMs": 5331.9115,
+    "durationMs": 3,
+    "code": 112
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5332.0733,
+    "name": "abortTransaction",
+    "requestId": 801,
+    "collection": null
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 795,
+    "monoMs": 5332.248,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5332.6372,
+    "name": "findAndModify",
+    "requestId": 802,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 796,
+    "monoMs": 5332.8699,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_started",
+    "monoMs": 5333.1306,
+    "name": "commitTransaction",
+    "requestId": 803,
+    "collection": null
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "aggregate",
+    "requestId": 799,
+    "monoMs": 5333.3658,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5333.727,
+    "name": "find",
+    "requestId": 804,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 800,
+    "monoMs": 5333.9364,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5334.3355,
+    "name": "find",
+    "requestId": 805,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 798,
+    "monoMs": 5334.5823,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5334.6604
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5334.8738,
+    "name": "find",
+    "requestId": 806,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 797,
+    "monoMs": 5335.1021,
+    "durationMs": 5,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5335.1921
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5335.3899,
+    "name": "find",
+    "requestId": 807,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 801,
+    "monoMs": 5335.6278,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-2",
+    "kind": "save_attempt",
+    "monoMs": 5335.6927
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5335.9003,
+    "name": "find",
+    "requestId": 808,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 802,
+    "monoMs": 5336.1476,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "deadline_check",
+    "monoMs": 5336.4255,
+    "passed": true
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5336.5088,
+    "name": "commitTransaction",
+    "requestId": 809,
+    "collection": null
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 804,
+    "monoMs": 5336.763,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5337.2247,
+    "name": "find",
+    "requestId": 810,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-3",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 803,
+    "monoMs": 5337.4432,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-3",
+    "kind": "returned",
+    "monoMs": 5337.5752,
+    "ok": true
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 805,
+    "monoMs": 5337.7027,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5338.0817,
+    "name": "find",
+    "requestId": 811,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 806,
+    "monoMs": 5338.2968,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5338.8517,
+    "name": "findAndModify",
+    "requestId": 812,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 807,
+    "monoMs": 5339.126,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5339.6744,
+    "name": "findAndModify",
+    "requestId": 813,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 808,
+    "monoMs": 5339.9751,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5340.4455,
+    "name": "findAndModify",
+    "requestId": 814,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 810,
+    "monoMs": 5340.6959,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5341.1082,
+    "name": "find",
+    "requestId": 815,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 809,
+    "monoMs": 5341.3144,
+    "durationMs": 5
+  },
+  {
+    "operationId": "save-7",
+    "kind": "save_complete",
+    "monoMs": 5341.3738
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5341.7603,
+    "name": "find",
+    "requestId": 816,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 811,
+    "monoMs": 5342.1106,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-0",
+    "kind": "close_call",
+    "monoMs": 5342.2343
+  },
+  {
+    "operationId": "save-0",
+    "kind": "close_attempt",
+    "monoMs": 5342.287
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5342.6807,
+    "name": "findAndModify",
+    "requestId": 817,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 812,
+    "monoMs": 5343.0382,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5343.2293,
+    "name": "abortTransaction",
+    "requestId": 818,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 813,
+    "monoMs": 5343.4852,
+    "durationMs": 4,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5343.6464,
+    "name": "abortTransaction",
+    "requestId": 819,
+    "collection": null
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 814,
+    "monoMs": 5343.9158,
+    "durationMs": 3,
+    "code": 112
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5344.1878,
+    "name": "abortTransaction",
+    "requestId": 820,
+    "collection": null
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 815,
+    "monoMs": 5344.4003,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_started",
+    "monoMs": 5344.6425,
+    "name": "commitTransaction",
+    "requestId": 821,
+    "collection": null
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 816,
+    "monoMs": 5344.8651,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5345.9786,
+    "name": "find",
+    "requestId": 822,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 817,
+    "monoMs": 5346.2281,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5346.4711,
+    "name": "commitTransaction",
+    "requestId": 823,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 818,
+    "monoMs": 5346.7617,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5346.8207
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5347.03,
+    "name": "find",
+    "requestId": 824,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 820,
+    "monoMs": 5347.1987,
+    "durationMs": 3,
+    "code": 251
+  },
+  {
+    "operationId": "save-2",
+    "kind": "save_attempt",
+    "monoMs": 5347.2428
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5347.3921,
+    "name": "find",
+    "requestId": 825,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-1",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 821,
+    "monoMs": 5347.5242,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-1",
+    "kind": "returned",
+    "monoMs": 5347.6346,
+    "ok": true
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 819,
+    "monoMs": 5347.7504,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5347.8112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5348.0419,
+    "name": "find",
+    "requestId": 826,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 822,
+    "monoMs": 5348.4941,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5349.3996,
+    "name": "find",
+    "requestId": 827,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 825,
+    "monoMs": 5349.7378,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5350.5005,
+    "name": "findAndModify",
+    "requestId": 828,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 824,
+    "monoMs": 5350.7951,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5351.3406,
+    "name": "findAndModify",
+    "requestId": 829,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 826,
+    "monoMs": 5351.5792,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5352.0619,
+    "name": "findAndModify",
+    "requestId": 830,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 823,
+    "monoMs": 5352.2828,
+    "durationMs": 6
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5352.5366,
+    "name": "aggregate",
+    "requestId": 831,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 827,
+    "monoMs": 5352.7905,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5353.1568,
+    "name": "find",
+    "requestId": 832,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 828,
+    "monoMs": 5353.393,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "deadline_check",
+    "monoMs": 5353.6325,
+    "passed": true
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5353.9142,
+    "name": "update",
+    "requestId": 833,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 829,
+    "monoMs": 5354.2303,
+    "durationMs": 2,
+    "code": 112
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5354.4115,
+    "name": "abortTransaction",
+    "requestId": 834,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 830,
+    "monoMs": 5354.6622,
+    "durationMs": 3,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5354.8075,
+    "name": "abortTransaction",
+    "requestId": 835,
+    "collection": null
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "aggregate",
+    "requestId": 831,
+    "monoMs": 5355.0072,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5355.3928,
+    "name": "find",
+    "requestId": 836,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 832,
+    "monoMs": 5355.878,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5356.3172,
+    "name": "find",
+    "requestId": 837,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 833,
+    "monoMs": 5356.5454,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5357.0383,
+    "name": "findAndModify",
+    "requestId": 838,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 836,
+    "monoMs": 5357.2828,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5357.7485,
+    "name": "find",
+    "requestId": 839,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 834,
+    "monoMs": 5358.0332,
+    "durationMs": 3,
+    "code": 251
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5358.1149
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5358.3567,
+    "name": "find",
+    "requestId": 840,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 835,
+    "monoMs": 5358.6592,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5358.7193
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5358.8599,
+    "name": "find",
+    "requestId": 841,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 837,
+    "monoMs": 5359.0153,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-7",
+    "kind": "close_call",
+    "monoMs": 5359.1133
+  },
+  {
+    "operationId": "save-7",
+    "kind": "close_attempt",
+    "monoMs": 5359.148
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5359.4246,
+    "name": "findAndModify",
+    "requestId": 842,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 838,
+    "monoMs": 5359.6499,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "deadline_check",
+    "monoMs": 5359.9831,
+    "passed": true
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5360.0708,
+    "name": "commitTransaction",
+    "requestId": 843,
+    "collection": null
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 839,
+    "monoMs": 5360.2904,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5360.663,
+    "name": "find",
+    "requestId": 844,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 840,
+    "monoMs": 5360.9041,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5361.4886,
+    "name": "findAndModify",
+    "requestId": 845,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 841,
+    "monoMs": 5361.8922,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5362.4171,
+    "name": "findAndModify",
+    "requestId": 846,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 842,
+    "monoMs": 5362.6599,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5362.7901,
+    "name": "commitTransaction",
+    "requestId": 847,
+    "collection": null
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 844,
+    "monoMs": 5362.985,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_started",
+    "monoMs": 5363.2115,
+    "name": "commitTransaction",
+    "requestId": 848,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 845,
+    "monoMs": 5363.4887,
+    "durationMs": 2,
+    "code": 112
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5363.6679,
+    "name": "abortTransaction",
+    "requestId": 849,
+    "collection": null
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 843,
+    "monoMs": 5363.8583,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-2",
+    "kind": "save_complete",
+    "monoMs": 5363.9202
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5364.34,
+    "name": "find",
+    "requestId": 850,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 846,
+    "monoMs": 5364.6207,
+    "durationMs": 2,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5364.7904,
+    "name": "abortTransaction",
+    "requestId": 851,
+    "collection": null
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 850,
+    "monoMs": 5364.9153,
+    "durationMs": 0
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5365.8604,
+    "name": "find",
+    "requestId": 852,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-0",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 848,
+    "monoMs": 5366.2379,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-0",
+    "kind": "returned",
+    "monoMs": 5366.3946,
+    "ok": true
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 849,
+    "monoMs": 5366.5744,
+    "durationMs": 3,
+    "code": 251
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_attempt",
+    "monoMs": 5366.668
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5366.9869,
+    "name": "find",
+    "requestId": 853,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 847,
+    "monoMs": 5367.224,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5367.5255,
+    "name": "aggregate",
+    "requestId": 854,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 851,
+    "monoMs": 5367.7926,
+    "durationMs": 3,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5367.8837
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5368.1336,
+    "name": "find",
+    "requestId": 855,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 852,
+    "monoMs": 5368.3992,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5369.0168,
+    "name": "find",
+    "requestId": 856,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 853,
+    "monoMs": 5369.2579,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5369.8757,
+    "name": "findAndModify",
+    "requestId": 857,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "aggregate",
+    "requestId": 854,
+    "monoMs": 5370.1502,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5370.4969,
+    "name": "find",
+    "requestId": 858,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 855,
+    "monoMs": 5370.7108,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5371.1925,
+    "name": "findAndModify",
+    "requestId": 859,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 856,
+    "monoMs": 5371.4179,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5371.8501,
+    "name": "find",
+    "requestId": 860,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 857,
+    "monoMs": 5372.0945,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-5",
+    "kind": "deadline_check",
+    "monoMs": 5372.5551,
+    "passed": true
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5372.9762,
+    "name": "update",
+    "requestId": 861,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 858,
+    "monoMs": 5373.2959,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5373.8368,
+    "name": "find",
+    "requestId": 862,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "findAndModify",
+    "requestId": 859,
+    "monoMs": 5374.1814,
+    "durationMs": 3,
+    "code": 112
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5374.3939,
+    "name": "abortTransaction",
+    "requestId": 863,
+    "collection": null
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 860,
+    "monoMs": 5374.6548,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5375.0915,
+    "name": "find",
+    "requestId": 864,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 861,
+    "monoMs": 5375.3156,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5375.7574,
+    "name": "findAndModify",
+    "requestId": 865,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 862,
+    "monoMs": 5376.0353,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5376.4908,
+    "name": "find",
+    "requestId": 866,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 864,
+    "monoMs": 5376.7382,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-2",
+    "kind": "close_call",
+    "monoMs": 5376.8405
+  },
+  {
+    "operationId": "save-2",
+    "kind": "close_attempt",
+    "monoMs": 5376.8915
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5377.2466,
+    "name": "findAndModify",
+    "requestId": 867,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 865,
+    "monoMs": 5377.5702,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-5",
+    "kind": "deadline_check",
+    "monoMs": 5377.8251,
+    "passed": true
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5377.9155,
+    "name": "commitTransaction",
+    "requestId": 868,
+    "collection": null
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 866,
+    "monoMs": 5378.2198,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_started",
+    "monoMs": 5378.458,
+    "name": "commitTransaction",
+    "requestId": 869,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_failed",
+    "name": "abortTransaction",
+    "requestId": 863,
+    "monoMs": 5378.7024,
+    "durationMs": 4,
+    "code": 251
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_attempt",
+    "monoMs": 5378.7669
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5378.9906,
+    "name": "find",
+    "requestId": 870,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 867,
+    "monoMs": 5379.1563,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5379.2397,
+    "name": "commitTransaction",
+    "requestId": 871,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 870,
+    "monoMs": 5379.7666,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5380.4169,
+    "name": "findAndModify",
+    "requestId": 872,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 868,
+    "monoMs": 5380.6797,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-5",
+    "kind": "save_complete",
+    "monoMs": 5380.7438
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5381.1593,
+    "name": "find",
+    "requestId": 873,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-7",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 869,
+    "monoMs": 5381.3934,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-7",
+    "kind": "returned",
+    "monoMs": 5381.5026,
+    "ok": true
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 871,
+    "monoMs": 5381.5796,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5381.8433,
+    "name": "aggregate",
+    "requestId": 874,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 872,
+    "monoMs": 5382.178,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "deadline_check",
+    "monoMs": 5382.4318,
+    "passed": true
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5382.7146,
+    "name": "update",
+    "requestId": 875,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 873,
+    "monoMs": 5382.951,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5383.8787,
+    "name": "find",
+    "requestId": 876,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "aggregate",
+    "requestId": 874,
+    "monoMs": 5384.1566,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5384.6784,
+    "name": "find",
+    "requestId": 877,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 875,
+    "monoMs": 5384.9771,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5385.487,
+    "name": "findAndModify",
+    "requestId": 878,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 876,
+    "monoMs": 5385.7967,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5386.6059,
+    "name": "find",
+    "requestId": 879,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 877,
+    "monoMs": 5386.8878,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5387.3613,
+    "name": "find",
+    "requestId": 880,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 878,
+    "monoMs": 5387.63,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-6",
+    "kind": "deadline_check",
+    "monoMs": 5387.8945,
+    "passed": true
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5387.9935,
+    "name": "commitTransaction",
+    "requestId": 881,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 879,
+    "monoMs": 5388.351,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5388.796,
+    "name": "find",
+    "requestId": 882,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 880,
+    "monoMs": 5389.0502,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5389.452,
+    "name": "find",
+    "requestId": 883,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 882,
+    "monoMs": 5389.722,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5390.134,
+    "name": "find",
+    "requestId": 884,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 883,
+    "monoMs": 5390.4903,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_started",
+    "monoMs": 5390.8082,
+    "name": "commitTransaction",
+    "requestId": 885,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 881,
+    "monoMs": 5391.0703,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-6",
+    "kind": "save_complete",
+    "monoMs": 5391.1385
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5391.729,
+    "name": "find",
+    "requestId": 886,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 884,
+    "monoMs": 5392.0282,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-5",
+    "kind": "close_call",
+    "monoMs": 5392.1563
+  },
+  {
+    "operationId": "save-5",
+    "kind": "close_attempt",
+    "monoMs": 5392.2584
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5392.6743,
+    "name": "findAndModify",
+    "requestId": 887,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 886,
+    "monoMs": 5393.0084,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5394.2248,
+    "name": "find",
+    "requestId": 888,
+    "collection": "hubs"
+  },
+  {
+    "operationId": "save-2",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 885,
+    "monoMs": 5394.4834,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-2",
+    "kind": "returned",
+    "monoMs": 5394.6014,
+    "ok": true
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 887,
+    "monoMs": 5395.9403,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5396.129,
+    "name": "commitTransaction",
+    "requestId": 889,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 888,
+    "monoMs": 5396.3984,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5397.0897,
+    "name": "find",
+    "requestId": 890,
+    "collection": "colleges"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 890,
+    "monoMs": 5397.9066,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5398.3521,
+    "name": "find",
+    "requestId": 891,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 891,
+    "monoMs": 5399.1021,
+    "durationMs": 0
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5399.5548,
+    "name": "find",
+    "requestId": 892,
+    "collection": "channels"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 889,
+    "monoMs": 5399.7894,
+    "durationMs": 4
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5400.0748,
+    "name": "aggregate",
+    "requestId": 893,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 892,
+    "monoMs": 5400.4334,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "close_call",
+    "monoMs": 5400.5301
+  },
+  {
+    "operationId": "save-6",
+    "kind": "close_attempt",
+    "monoMs": 5400.5728
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5400.9628,
+    "name": "findAndModify",
+    "requestId": 894,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "aggregate",
+    "requestId": 893,
+    "monoMs": 5401.2729,
+    "durationMs": 2
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5401.635,
+    "name": "find",
+    "requestId": 895,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 894,
+    "monoMs": 5401.8466,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5401.9676,
+    "name": "commitTransaction",
+    "requestId": 896,
+    "collection": null
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 895,
+    "monoMs": 5402.2755,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5402.8027,
+    "name": "find",
+    "requestId": 897,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 897,
+    "monoMs": 5403.7436,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5404.1727,
+    "name": "find",
+    "requestId": 898,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 896,
+    "monoMs": 5404.4304,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5404.7185,
+    "name": "aggregate",
+    "requestId": 899,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 898,
+    "monoMs": 5405.0931,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_started",
+    "monoMs": 5405.2912,
+    "name": "commitTransaction",
+    "requestId": 900,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "aggregate",
+    "requestId": 899,
+    "monoMs": 5405.8238,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5406.0967,
+    "name": "find",
+    "requestId": 901,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 901,
+    "monoMs": 5406.6214,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5406.9038,
+    "name": "find",
+    "requestId": 902,
+    "collection": "users"
+  },
+  {
+    "operationId": "save-5",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 900,
+    "monoMs": 5407.1098,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-5",
+    "kind": "returned",
+    "monoMs": 5407.2235,
+    "ok": true
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 902,
+    "monoMs": 5407.7173,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5408.083,
+    "name": "find",
+    "requestId": 903,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 903,
+    "monoMs": 5408.7926,
+    "durationMs": 1
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_started",
+    "monoMs": 5408.9255,
+    "name": "commitTransaction",
+    "requestId": 904,
+    "collection": null
+  },
+  {
+    "operationId": "save-6",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 904,
+    "monoMs": 5411.3574,
+    "durationMs": 3
+  },
+  {
+    "operationId": "save-6",
+    "kind": "returned",
+    "monoMs": 5411.4422,
+    "ok": true
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "invoked",
+    "monoMs": 5721.929
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "close_call",
+    "monoMs": 5722.0083
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "close_attempt",
+    "monoMs": 5722.1109
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5722.5624,
+    "name": "findAndModify",
+    "requestId": 905,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 905,
+    "monoMs": 5724.4506,
+    "durationMs": 2
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5725.2619,
+    "name": "find",
+    "requestId": 906,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "find",
+    "requestId": 906,
+    "monoMs": 5726.3599,
+    "durationMs": 2
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5728.2084,
+    "name": "update",
+    "requestId": 908,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 908,
+    "monoMs": 5729.0327,
+    "durationMs": 1
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5729.7843,
+    "name": "update",
+    "requestId": 910,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 910,
+    "monoMs": 5730.7626,
+    "durationMs": 1
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5731.4604,
+    "name": "update",
+    "requestId": 912,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 912,
+    "monoMs": 5732.4596,
+    "durationMs": 1
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5733.0553,
+    "name": "update",
+    "requestId": 914,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 914,
+    "monoMs": 5733.8256,
+    "durationMs": 1
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5734.4607,
+    "name": "update",
+    "requestId": 915,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 915,
+    "monoMs": 5735.1937,
+    "durationMs": 0
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5735.8365,
+    "name": "update",
+    "requestId": 916,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 916,
+    "monoMs": 5736.5457,
+    "durationMs": 1
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5737.1687,
+    "name": "update",
+    "requestId": 917,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 917,
+    "monoMs": 5738.0349,
+    "durationMs": 1
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5738.6239,
+    "name": "update",
+    "requestId": 918,
+    "collection": "studysolutions"
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "update",
+    "requestId": 918,
+    "monoMs": 5739.3158,
+    "durationMs": 1
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_started",
+    "monoMs": 5739.5711,
+    "name": "commitTransaction",
+    "requestId": 919,
+    "collection": null
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 919,
+    "monoMs": 5741.9849,
+    "durationMs": 2
+  },
+  {
+    "operationId": "explicit-close-1",
+    "kind": "returned",
+    "monoMs": 5742.0876,
+    "ok": true
+  },
+  {
+    "operationId": "explicit-close-2",
+    "kind": "invoked",
+    "monoMs": 5769.5542
+  },
+  {
+    "operationId": "explicit-close-2",
+    "kind": "close_call",
+    "monoMs": 5769.561
+  },
+  {
+    "operationId": "explicit-close-2",
+    "kind": "close_attempt",
+    "monoMs": 5769.6273
+  },
+  {
+    "operationId": "explicit-close-2",
+    "kind": "command_started",
+    "monoMs": 5770.1745,
+    "name": "findAndModify",
+    "requestId": 921,
+    "collection": "studyrooms"
+  },
+  {
+    "operationId": "explicit-close-2",
+    "kind": "command_succeeded",
+    "name": "findAndModify",
+    "requestId": 921,
+    "monoMs": 5771.4413,
+    "durationMs": 2
+  },
+  {
+    "operationId": "explicit-close-2",
+    "kind": "command_started",
+    "monoMs": 5771.6163,
+    "name": "commitTransaction",
+    "requestId": 923,
+    "collection": null
+  },
+  {
+    "operationId": "explicit-close-2",
+    "kind": "command_succeeded",
+    "name": "commitTransaction",
+    "requestId": 923,
+    "monoMs": 5774.5796,
+    "durationMs": 3
+  },
+  {
+    "operationId": "explicit-close-2",
+    "kind": "returned",
+    "monoMs": 5774.6662,
+    "ok": true
+  }
+]

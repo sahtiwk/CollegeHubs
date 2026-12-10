@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "scope": "Same-host reanalysis of existing data; no new experiments.",
+  "byteIdenticalOutputs": {
+    "analysis.json": "8eccc68123b96fa95047cabbc6a01e95da8d112563a9eb1bbef5beaa0aa803bf",
+    "batches.csv": "d48c12b8411599985f6e7974265d62c30a344cf1fe755d46dbb0af1554164d57",
+    "requests.csv": "99316a1bde3b248f03bba57a5d83469e1ae16223996c62a2cef521994ed93cfc",
+    "paired-differences.csv": "d989504b555664aa977d6988ac5b4a1169295cd81fe0ccd4776909a7e4170355",
+    "audit.json": "ae9dd671c422d81134f3178747bea1d54b6cec091c06d9ad5636d655312a0a60",
+    "RESULTS.md": "1bf7ce39435de0bfbd58791b47df9eb561b1a81b02645b72ff0f053ccfe1e498",
+    "summary.json": "a577d1b38472af4b980b9ef39f20ffdc8388d5da0099dacbfbe23347b6f49a43"
+  },
+  "issues": []
+}

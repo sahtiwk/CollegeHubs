@@ -1,0 +1,427 @@
+{
+  "job": {
+    "jobId": "019-C-READ",
+    "pairId": "burst-2-none-4",
+    "arm": "C-READ",
+    "type": "burst",
+    "repeat": 4,
+    "peers": 2,
+    "rooms": 16,
+    "offsetMs": null,
+    "order": [
+      11,
+      27,
+      7,
+      12,
+      15,
+      23,
+      30,
+      29,
+      13,
+      16,
+      17,
+      31,
+      24,
+      2,
+      21,
+      6,
+      22,
+      4,
+      20,
+      14,
+      25,
+      9,
+      10,
+      1,
+      3,
+      18,
+      19,
+      26,
+      28,
+      5,
+      8,
+      0
+    ],
+    "pilot": false
+  },
+  "clock": {
+    "dbMs": 1796895846892,
+    "midpointMonoMs": 4986.36215,
+    "rttMs": 0.8446999999996478
+  },
+  "deadlines": {
+    "6b1a74639aab56b200411d80": 1796895906822,
+    "6b1a74639aab56b200411de5": 1796895906827,
+    "6b1a74649aab56b200411e4a": 1796895906831,
+    "6b1a74649aab56b200411eaf": 1796895906835,
+    "6b1a74649aab56b200411f14": 1796895906838,
+    "6b1a74649aab56b200411f79": 1796895906843,
+    "6b1a74649aab56b200411fde": 1796895906845,
+    "6b1a74649aab56b200412043": 1796895906848,
+    "6b1a74649aab56b2004120a8": 1796895906850,
+    "6b1a74649aab56b20041210d": 1796895906853,
+    "6b1a74659aab56b200412172": 1796895906855,
+    "6b1a74659aab56b2004121d7": 1796895906860,
+    "6b1a74659aab56b20041223c": 1796895906864,
+    "6b1a74659aab56b2004122a1": 1796895906868,
+    "6b1a74659aab56b200412306": 1796895906872,
+    "6b1a74659aab56b20041236b": 1796895906875
+  },
+  "plannedDispatchMonoMs": 5036.8123,
+  "initial": [
+    {
+      "userId": "6b1a74639aab56b200411d75",
+      "revision": 1,
+      "sourceHash": "dad945221ec0aa9ffc2e72c6e3fa197a411f89652a1e4431f9b42877d1c8928c"
+    },
+    {
+      "userId": "6b1a74639aab56b200411d77",
+      "revision": 1,
+      "sourceHash": "7156b50a8a16e4dbc467cda89c3ed979ef679daed933f7fd50aa50e64424f253"
+    },
+    {
+      "userId": "6b1a74639aab56b200411dda",
+      "revision": 1,
+      "sourceHash": "2ecebe1556a8030f9af4c3b2bf451c226afc6cbf88b468255a23cc227fbc537c"
+    },
+    {
+      "userId": "6b1a74639aab56b200411ddc",
+      "revision": 1,
+      "sourceHash": "da46018cd6b0379b152fce74ea3f0f4fba7c8c3844507c3827fe225ef2cac8e1"
+    },
+    {
+      "userId": "6b1a74649aab56b200411e3f",
+      "revision": 1,
+      "sourceHash": "e8c1615b9b6976ddeb05a7ed06e64aeb5a8bdc1eafecfa68c0c5abd645e3ae28"
+    },
+    {
+      "userId": "6b1a74649aab56b200411e41",
+      "revision": 1,
+      "sourceHash": "5fe3114ed82089b6035d3a44222409e42c79a0951ee61d09ccb0326c4e263417"
+    },
+    {
+      "userId": "6b1a74649aab56b200411ea4",
+      "revision": 1,
+      "sourceHash": "b9cace61dec781f3471f46863c3d072fd3b0fc51c2fe4a3cd314cfe14ef97760"
+    },
+    {
+      "userId": "6b1a74649aab56b200411ea6",
+      "revision": 1,
+      "sourceHash": "e74009510aa3cf61c8f206b0f2b6903f85b50a62ca24020bd70ebd26ee0be7d3"
+    },
+    {
+      "userId": "6b1a74649aab56b200411f09",
+      "revision": 1,
+      "sourceHash": "8938a76464bb7a349d5aad8e4b108ad216addb8a4199a9bc480031afc0b720a1"
+    },
+    {
+      "userId": "6b1a74649aab56b200411f0b",
+      "revision": 1,
+      "sourceHash": "ad94f249d6ff76ec31e67222100b694ed449350fb9c92bb8cfbf50f6ee892df5"
+    },
+    {
+      "userId": "6b1a74649aab56b200411f6e",
+      "revision": 1,
+      "sourceHash": "63de283d34130e29fafe14dc78606541b0b6148334592a8c3f43ee12fe8dae45"
+    },
+    {
+      "userId": "6b1a74649aab56b200411f70",
+      "revision": 1,
+      "sourceHash": "8bd4afb5f9cc4c66b3030218f724faeb33dcd8829d59c4e25fa5d3d79b31dceb"
+    },
+    {
+      "userId": "6b1a74649aab56b200411fd3",
+      "revision": 1,
+      "sourceHash": "960ae057f35d798d9db4b7b4d5da361a3a1e20ec3785f3324a9805df834d433a"
+    },
+    {
+      "userId": "6b1a74649aab56b200411fd5",
+      "revision": 1,
+      "sourceHash": "0c1d2b1e6b3fcef6faa0f5bbd9f5b4b4630799f3864a4d34870cf669a2ecba5a"
+    },
+    {
+      "userId": "6b1a74649aab56b200412038",
+      "revision": 1,
+      "sourceHash": "f5d6cd020005473b5cf0cb28c343202c2c49e56c956ef8382bd228f23682fd6e"
+    },
+    {
+      "userId": "6b1a74649aab56b20041203a",
+      "revision": 1,
+      "sourceHash": "80458592557104224f5be4a11eb909cdafc0f2560c2bac0448e33b723b923c32"
+    },
+    {
+      "userId": "6b1a74649aab56b20041209d",
+      "revision": 1,
+      "sourceHash": "179056b6d141d08d92429ea789196230c85e8f480a1b78a8573af954a242df05"
+    },
+    {
+      "userId": "6b1a74649aab56b20041209f",
+      "revision": 1,
+      "sourceHash": "0c0d7f2f75db8eacc69b8a6af55577e4a9023fa7f2a3393539819a14b5e3d081"
+    },
+    {
+      "userId": "6b1a74649aab56b200412102",
+      "revision": 1,
+      "sourceHash": "cc2a07d8b019aed83cfbb525269e8bf2386ad6020d12bc836e3339cd7fce2949"
+    },
+    {
+      "userId": "6b1a74649aab56b200412104",
+      "revision": 1,
+      "sourceHash": "6a3cb51caa75251972944b069e5f6eddee20d5e1dd6b35d18cd9e5757b6ba7a9"
+    },
+    {
+      "userId": "6b1a74659aab56b200412167",
+      "revision": 1,
+      "sourceHash": "012c57ba02dedb8c79c0ae30501c56d1e6804344141d59edc3fa71b6c13d78a3"
+    },
+    {
+      "userId": "6b1a74659aab56b200412169",
+      "revision": 1,
+      "sourceHash": "727cdde175bf2a1f15f5600d05a86b65330913ac0ad9e246a4a5ae9888dcc17e"
+    },
+    {
+      "userId": "6b1a74659aab56b2004121cc",
+      "revision": 1,
+      "sourceHash": "4a2111ceb2e4e379dcf546be45f41e1e1cdf1331464b4c07a056c3549b3f99a0"
+    },
+    {
+      "userId": "6b1a74659aab56b2004121ce",
+      "revision": 1,
+      "sourceHash": "17fcad4b512fa2bbc1778e3883c36aaf4af5b63aa289afbc192a1ba0eb9d62a0"
+    },
+    {
+      "userId": "6b1a74659aab56b200412231",
+      "revision": 1,
+      "sourceHash": "f57201edaa5b30a1aa4ddcfb883ca39441fe84b699b5b4c07b22b2fd912ff025"
+    },
+    {
+      "userId": "6b1a74659aab56b200412233",
+      "revision": 1,
+      "sourceHash": "86182765d9bc76c59cb97645ade3dd52eac21b71ba0d336bb11cb7c19375e096"
+    },
+    {
+      "userId": "6b1a74659aab56b200412296",
+      "revision": 1,
+      "sourceHash": "719531e8959d7678285f0c82fb8b64bfee10217621d0af21afd227b693cff921"
+    },
+    {
+      "userId": "6b1a74659aab56b200412298",
+      "revision": 1,
+      "sourceHash": "135a64e69a69bf2542b968a7ad5b8758fb79f42fff52c15a5fc0c3a4379d6e3d"
+    },
+    {
+      "userId": "6b1a74659aab56b2004122fb",
+      "revision": 1,
+      "sourceHash": "25bb1c42756b0a5a64f7d86eeeb00a18fcc05cd096e067a4ff2a56a65b3c6f9d"
+    },
+    {
+      "userId": "6b1a74659aab56b2004122fd",
+      "revision": 1,
+      "sourceHash": "e497a01ca82857fa12260365bec5cd56e26c2b894ce96ad459cbe1e55f9ec5e8"
+    },
+    {
+      "userId": "6b1a74659aab56b200412360",
+      "revision": 1,
+      "sourceHash": "e21737b27b42841db9957ebb86d94b5503556c7ce04adb9e9e42b71b84fb8102"
+    },
+    {
+      "userId": "6b1a74659aab56b200412362",
+      "revision": 1,
+      "sourceHash": "c872d769b792a86d45378088c1b146931d97c669ea7c419df079ccee183bd21a"
+    }
+  ],
+  "participants": [
+    {
+      "roomId": "6b1a74639aab56b200411d80",
+      "userId": "6b1a74639aab56b200411d75",
+      "index": 0,
+      "roomIndex": 0
+    },
+    {
+      "roomId": "6b1a74639aab56b200411d80",
+      "userId": "6b1a74639aab56b200411d77",
+      "index": 1,
+      "roomIndex": 0
+    },
+    {
+      "roomId": "6b1a74639aab56b200411de5",
+      "userId": "6b1a74639aab56b200411dda",
+      "index": 0,
+      "roomIndex": 1
+    },
+    {
+      "roomId": "6b1a74639aab56b200411de5",
+      "userId": "6b1a74639aab56b200411ddc",
+      "index": 1,
+      "roomIndex": 1
+    },
+    {
+      "roomId": "6b1a74649aab56b200411e4a",
+      "userId": "6b1a74649aab56b200411e3f",
+      "index": 0,
+      "roomIndex": 2
+    },
+    {
+      "roomId": "6b1a74649aab56b200411e4a",
+      "userId": "6b1a74649aab56b200411e41",
+      "index": 1,
+      "roomIndex": 2
+    },
+    {
+      "roomId": "6b1a74649aab56b200411eaf",
+      "userId": "6b1a74649aab56b200411ea4",
+      "index": 0,
+      "roomIndex": 3
+    },
+    {
+      "roomId": "6b1a74649aab56b200411eaf",
+      "userId": "6b1a74649aab56b200411ea6",
+      "index": 1,
+      "roomIndex": 3
+    },
+    {
+      "roomId": "6b1a74649aab56b200411f14",
+      "userId": "6b1a74649aab56b200411f09",
+      "index": 0,
+      "roomIndex": 4
+    },
+    {
+      "roomId": "6b1a74649aab56b200411f14",
+      "userId": "6b1a74649aab56b200411f0b",
+      "index": 1,
+      "roomIndex": 4
+    },
+    {
+      "roomId": "6b1a74649aab56b200411f79",
+      "userId": "6b1a74649aab56b200411f6e",
+      "index": 0,
+      "roomIndex": 5
+    },
+    {
+      "roomId": "6b1a74649aab56b200411f79",
+      "userId": "6b1a74649aab56b200411f70",
+      "index": 1,
+      "roomIndex": 5
+    },
+    {
+      "roomId": "6b1a74649aab56b200411fde",
+      "userId": "6b1a74649aab56b200411fd3",
+      "index": 0,
+      "roomIndex": 6
+    },
+    {
+      "roomId": "6b1a74649aab56b200411fde",
+      "userId": "6b1a74649aab56b200411fd5",
+      "index": 1,
+      "roomIndex": 6
+    },
+    {
+      "roomId": "6b1a74649aab56b200412043",
+      "userId": "6b1a74649aab56b200412038",
+      "index": 0,
+      "roomIndex": 7
+    },
+    {
+      "roomId": "6b1a74649aab56b200412043",
+      "userId": "6b1a74649aab56b20041203a",
+      "index": 1,
+      "roomIndex": 7
+    },
+    {
+      "roomId": "6b1a74649aab56b2004120a8",
+      "userId": "6b1a74649aab56b20041209d",
+      "index": 0,
+      "roomIndex": 8
+    },
+    {
+      "roomId": "6b1a74649aab56b2004120a8",
+      "userId": "6b1a74649aab56b20041209f",
+      "index": 1,
+      "roomIndex": 8
+    },
+    {
+      "roomId": "6b1a74649aab56b20041210d",
+      "userId": "6b1a74649aab56b200412102",
+      "index": 0,
+      "roomIndex": 9
+    },
+    {
+      "roomId": "6b1a74649aab56b20041210d",
+      "userId": "6b1a74649aab56b200412104",
+      "index": 1,
+      "roomIndex": 9
+    },
+    {
+      "roomId": "6b1a74659aab56b200412172",
+      "userId": "6b1a74659aab56b200412167",
+      "index": 0,
+      "roomIndex": 10
+    },
+    {
+      "roomId": "6b1a74659aab56b200412172",
+      "userId": "6b1a74659aab56b200412169",
+      "index": 1,
+      "roomIndex": 10
+    },
+    {
+      "roomId": "6b1a74659aab56b2004121d7",
+      "userId": "6b1a74659aab56b2004121cc",
+      "index": 0,
+      "roomIndex": 11
+    },
+    {
+      "roomId": "6b1a74659aab56b2004121d7",
+      "userId": "6b1a74659aab56b2004121ce",
+      "index": 1,
+      "roomIndex": 11
+    },
+    {
+      "roomId": "6b1a74659aab56b20041223c",
+      "userId": "6b1a74659aab56b200412231",
+      "index": 0,
+      "roomIndex": 12
+    },
+    {
+      "roomId": "6b1a74659aab56b20041223c",
+      "userId": "6b1a74659aab56b200412233",
+      "index": 1,
+      "roomIndex": 12
+    },
+    {
+      "roomId": "6b1a74659aab56b2004122a1",
+      "userId": "6b1a74659aab56b200412296",
+      "index": 0,
+      "roomIndex": 13
+    },
+    {
+      "roomId": "6b1a74659aab56b2004122a1",
+      "userId": "6b1a74659aab56b200412298",
+      "index": 1,
+      "roomIndex": 13
+    },
+    {
+      "roomId": "6b1a74659aab56b200412306",
+      "userId": "6b1a74659aab56b2004122fb",
+      "index": 0,
+      "roomIndex": 14
+    },
+    {
+      "roomId": "6b1a74659aab56b200412306",
+      "userId": "6b1a74659aab56b2004122fd",
+      "index": 1,
+      "roomIndex": 14
+    },
+    {
+      "roomId": "6b1a74659aab56b20041236b",
+      "userId": "6b1a74659aab56b200412360",
+      "index": 0,
+      "roomIndex": 15
+    },
+    {
+      "roomId": "6b1a74659aab56b20041236b",
+      "userId": "6b1a74659aab56b200412362",
+      "index": 1,
+      "roomIndex": 15
+    }
+  ]
+}

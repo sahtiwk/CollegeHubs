@@ -1,0 +1,37 @@
+{
+  "counts": {
+    "burst / R-WRITE / requests": 480,
+    "burst / R-WRITE / accepted": 480,
+    "burst / C-READ / requests": 480,
+    "burst / C-READ / accepted": 480,
+    "deadline / C-READ / requests": 240,
+    "deadline / C-READ / accepted": 200,
+    "deadline / R-WRITE / requests": 240,
+    "deadline / R-WRITE / accepted": 176
+  },
+  "runtimeIdentities": {
+    "R-WRITE": [
+      "v24.12.0",
+      "8.24.4",
+      "6.20.0",
+      "13th Gen Intel(R) Core(TM) i5-13450HX",
+      "10.0.26300",
+      100,
+      0,
+      "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a"
+    ],
+    "C-READ": [
+      "v24.12.0",
+      "8.24.4",
+      "6.20.0",
+      "13th Gen Intel(R) Core(TM) i5-13450HX",
+      "10.0.26300",
+      100,
+      0,
+      "4430b95dfac998d0ad7050509053e6a7354cad85677a2628bfef8147ba0a01d0"
+    ]
+  },
+  "closeErrors": [],
+  "issues": [],
+  "scope": "Additional post-collection schedule, parameter, source and counter audit; no new experimental observations."
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "observedMonoMs": 5929.6772,
+    "rooms": [
+      {
+        "roomId": "6b1a74df994b1368ea3fd861",
+        "status": "active",
+        "closeCount": 0,
+        "endAt": "2026-12-10T09:46:11.707Z",
+        "solutions": [
+          {
+            "userId": "6b1a74df994b1368ea3fd84a",
+            "revision": 2,
+            "sourceHash": "864df4720cfc120d2b4971696e4231dfb0ae948c13e13b17ff9a63e6f1e337d1",
+            "storedHash": null,
+            "sealed": false
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd84c",
+            "revision": 2,
+            "sourceHash": "51a0807c55a4d37df7019bc812c93c38c43ae1387f00a87bc33936f36df8b036",
+            "storedHash": null,
+            "sealed": false
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd84e",
+            "revision": 2,
+            "sourceHash": "ca79ded933944d02772af41dfa47035faad9472098f304a853b51f9db22186fb",
+            "storedHash": null,
+            "sealed": false
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd850",
+            "revision": 2,
+            "sourceHash": "9b777f602969cbf5425940da35f1f47fe5f67789523f631c86b4599f57353484",
+            "storedHash": null,
+            "sealed": false
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd852",
+            "revision": 2,
+            "sourceHash": "1a629e73bf3059e8f545998b896c3120032d627c72a1d864942f3230dc1fd0af",
+            "storedHash": null,
+            "sealed": false
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd854",
+            "revision": 2,
+            "sourceHash": "4f06da5b630d154095e19dc6a41d886afe62afdeee4ef9ba5d8e4da1d71e2263",
+            "storedHash": null,
+            "sealed": false
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd856",
+            "revision": 2,
+            "sourceHash": "a150e1e496062aa92705aa91ca7a751be0932298da48a5772d26a51685f21c4b",
+            "storedHash": null,
+            "sealed": false
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd858",
+            "revision": 2,
+            "sourceHash": "c880981aef186179040244f5f6692ab03948934860df090e90bf837bc3603c4a",
+            "storedHash": null,
+            "sealed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "observedMonoMs": 5967.8473,
+    "rooms": [
+      {
+        "roomId": "6b1a74df994b1368ea3fd861",
+        "status": "review",
+        "closeCount": 1,
+        "endAt": "2026-12-10T09:46:11.707Z",
+        "solutions": [
+          {
+            "userId": "6b1a74df994b1368ea3fd84a",
+            "revision": 2,
+            "sourceHash": "864df4720cfc120d2b4971696e4231dfb0ae948c13e13b17ff9a63e6f1e337d1",
+            "storedHash": "864df4720cfc120d2b4971696e4231dfb0ae948c13e13b17ff9a63e6f1e337d1",
+            "sealed": true
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd84c",
+            "revision": 2,
+            "sourceHash": "51a0807c55a4d37df7019bc812c93c38c43ae1387f00a87bc33936f36df8b036",
+            "storedHash": "51a0807c55a4d37df7019bc812c93c38c43ae1387f00a87bc33936f36df8b036",
+            "sealed": true
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd84e",
+            "revision": 2,
+            "sourceHash": "ca79ded933944d02772af41dfa47035faad9472098f304a853b51f9db22186fb",
+            "storedHash": "ca79ded933944d02772af41dfa47035faad9472098f304a853b51f9db22186fb",
+            "sealed": true
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd850",
+            "revision": 2,
+            "sourceHash": "9b777f602969cbf5425940da35f1f47fe5f67789523f631c86b4599f57353484",
+            "storedHash": "9b777f602969cbf5425940da35f1f47fe5f67789523f631c86b4599f57353484",
+            "sealed": true
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd852",
+            "revision": 2,
+            "sourceHash": "1a629e73bf3059e8f545998b896c3120032d627c72a1d864942f3230dc1fd0af",
+            "storedHash": "1a629e73bf3059e8f545998b896c3120032d627c72a1d864942f3230dc1fd0af",
+            "sealed": true
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd854",
+            "revision": 2,
+            "sourceHash": "4f06da5b630d154095e19dc6a41d886afe62afdeee4ef9ba5d8e4da1d71e2263",
+            "storedHash": "4f06da5b630d154095e19dc6a41d886afe62afdeee4ef9ba5d8e4da1d71e2263",
+            "sealed": true
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd856",
+            "revision": 2,
+            "sourceHash": "a150e1e496062aa92705aa91ca7a751be0932298da48a5772d26a51685f21c4b",
+            "storedHash": "a150e1e496062aa92705aa91ca7a751be0932298da48a5772d26a51685f21c4b",
+            "sealed": true
+          },
+          {
+            "userId": "6b1a74df994b1368ea3fd858",
+            "revision": 2,
+            "sourceHash": "c880981aef186179040244f5f6692ab03948934860df090e90bf837bc3603c4a",
+            "storedHash": "c880981aef186179040244f5f6692ab03948934860df090e90bf837bc3603c4a",
+            "sealed": true
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,732 @@
+{
+  "burst": [
+    {
+      "peers": 2,
+      "arm": "R-WRITE",
+      "batches": 5,
+      "saves": 160,
+      "extraDraftAttempts": 130,
+      "extraDraftAttemptsPerSave": 0.8125,
+      "batchServiceMedianMs": {
+        "n": 5,
+        "median": 326.28269999999975,
+        "p90": 336.66505000000006,
+        "p95": 336.66505000000006,
+        "max": 336.66505000000006
+      },
+      "batchServiceP95Ms": {
+        "n": 5,
+        "median": 343.77350000000024,
+        "p90": 346.77960000000076,
+        "p95": 346.77960000000076,
+        "max": 346.77960000000076
+      },
+      "extraServiceAttempts": 130,
+      "serviceInvocations": 480
+    },
+    {
+      "peers": 2,
+      "arm": "C-READ",
+      "batches": 5,
+      "saves": 160,
+      "extraDraftAttempts": 0,
+      "extraDraftAttemptsPerSave": 0.0,
+      "batchServiceMedianMs": {
+        "n": 5,
+        "median": 273.8496500000001,
+        "p90": 288.5790000000002,
+        "p95": 288.5790000000002,
+        "max": 288.5790000000002
+      },
+      "batchServiceP95Ms": {
+        "n": 5,
+        "median": 276.5501000000004,
+        "p90": 292.26900000000023,
+        "p95": 292.26900000000023,
+        "max": 292.26900000000023
+      },
+      "extraServiceAttempts": 0,
+      "serviceInvocations": 480
+    },
+    {
+      "peers": 4,
+      "arm": "R-WRITE",
+      "batches": 5,
+      "saves": 160,
+      "extraDraftAttempts": 354,
+      "extraDraftAttemptsPerSave": 2.2125,
+      "batchServiceMedianMs": {
+        "n": 5,
+        "median": 358.0517,
+        "p90": 376.1587999999997,
+        "p95": 376.1587999999997,
+        "max": 376.1587999999997
+      },
+      "batchServiceP95Ms": {
+        "n": 5,
+        "median": 383.9241999999995,
+        "p90": 398.7029000000002,
+        "p95": 398.7029000000002,
+        "max": 398.7029000000002
+      },
+      "extraServiceAttempts": 354,
+      "serviceInvocations": 480
+    },
+    {
+      "peers": 4,
+      "arm": "C-READ",
+      "batches": 5,
+      "saves": 160,
+      "extraDraftAttempts": 0,
+      "extraDraftAttemptsPerSave": 0.0,
+      "batchServiceMedianMs": {
+        "n": 5,
+        "median": 282.81640000000016,
+        "p90": 330.81280000000015,
+        "p95": 330.81280000000015,
+        "max": 330.81280000000015
+      },
+      "batchServiceP95Ms": {
+        "n": 5,
+        "median": 290.64610000000084,
+        "p90": 336.8816999999999,
+        "p95": 336.8816999999999,
+        "max": 336.8816999999999
+      },
+      "extraServiceAttempts": 0,
+      "serviceInvocations": 480
+    },
+    {
+      "peers": 8,
+      "arm": "R-WRITE",
+      "batches": 5,
+      "saves": 160,
+      "extraDraftAttempts": 784,
+      "extraDraftAttemptsPerSave": 4.9,
+      "batchServiceMedianMs": {
+        "n": 5,
+        "median": 414.11365000000023,
+        "p90": 469.29449999999997,
+        "p95": 469.29449999999997,
+        "max": 469.29449999999997
+      },
+      "batchServiceP95Ms": {
+        "n": 5,
+        "median": 466.6037000000006,
+        "p90": 518.8994999999995,
+        "p95": 518.8994999999995,
+        "max": 518.8994999999995
+      },
+      "extraServiceAttempts": 784,
+      "serviceInvocations": 480
+    },
+    {
+      "peers": 8,
+      "arm": "C-READ",
+      "batches": 5,
+      "saves": 160,
+      "extraDraftAttempts": 0,
+      "extraDraftAttemptsPerSave": 0.0,
+      "batchServiceMedianMs": {
+        "n": 5,
+        "median": 272.01839999999993,
+        "p90": 286.3150999999998,
+        "p95": 286.3150999999998,
+        "max": 286.3150999999998
+      },
+      "batchServiceP95Ms": {
+        "n": 5,
+        "median": 275.6394,
+        "p90": 290.8809000000001,
+        "p95": 290.8809000000001,
+        "max": 290.8809000000001
+      },
+      "extraServiceAttempts": 0,
+      "serviceInvocations": 480
+    }
+  ],
+  "deadline": [
+    {
+      "offsetMs": -2000,
+      "arm": "R-WRITE",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 40,
+      "refused": 0,
+      "refusedPerRoom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 87.35700351562537,
+        "p90": 93.50631757812516,
+        "p95": 93.50631757812516,
+        "max": 93.50631757812516
+      },
+      "closureInvocations": 50,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -1996.9588623046875,
+        "p90": -1984.351318359375,
+        "p95": -1984.29833984375,
+        "max": -1984.2548828125
+      },
+      "actualDispatchOffsetMinMs": -2000.447509765625,
+      "acceptedServiceMs": {
+        "n": 40,
+        "median": 112.2364500000001,
+        "p90": 144.97699999999986,
+        "p95": 148.91800000000012,
+        "max": 153.2255
+      },
+      "refusedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "offsetMs": -2000,
+      "arm": "C-READ",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 40,
+      "refused": 0,
+      "refusedPerRoom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 87.4660320312496,
+        "p90": 96.07055976562515,
+        "p95": 96.07055976562515,
+        "max": 96.07055976562515
+      },
+      "closureInvocations": 50,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -1995.066650390625,
+        "p90": -1985.216796875,
+        "p95": -1985.156982421875,
+        "max": -1985.113037109375
+      },
+      "actualDispatchOffsetMinMs": -1998.153076171875,
+      "acceptedServiceMs": {
+        "n": 40,
+        "median": 110.43215000000009,
+        "p90": 130.2909999999997,
+        "p95": 130.38759999999957,
+        "max": 130.61280000000033
+      },
+      "refusedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "offsetMs": -1000,
+      "arm": "R-WRITE",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 40,
+      "refused": 0,
+      "refusedPerRoom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 85.86059882812515,
+        "p90": 96.37668789062536,
+        "p95": 96.37668789062536,
+        "max": 96.37668789062536
+      },
+      "closureInvocations": 50,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -996.6427001953125,
+        "p90": -985.694580078125,
+        "p95": -985.649658203125,
+        "max": -985.605224609375
+      },
+      "actualDispatchOffsetMinMs": -1000.813232421875,
+      "acceptedServiceMs": {
+        "n": 40,
+        "median": 147.88930000000028,
+        "p90": 175.45529999999962,
+        "p95": 194.82970000000023,
+        "max": 203.53160000000025
+      },
+      "refusedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "offsetMs": -1000,
+      "arm": "C-READ",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 40,
+      "refused": 0,
+      "refusedPerRoom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 84.48183789062477,
+        "p90": 87.79078359375035,
+        "p95": 87.79078359375035,
+        "max": 87.79078359375035
+      },
+      "closureInvocations": 50,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -995.5892333984375,
+        "p90": -988.1162109375,
+        "p95": -988.060302734375,
+        "max": -988.014404296875
+      },
+      "actualDispatchOffsetMinMs": -998.535400390625,
+      "acceptedServiceMs": {
+        "n": 40,
+        "median": 104.17354999999998,
+        "p90": 121.07369999999992,
+        "p95": 123.44630000000052,
+        "max": 123.95879999999943
+      },
+      "refusedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "offsetMs": -500,
+      "arm": "R-WRITE",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 40,
+      "refused": 0,
+      "refusedPerRoom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 82.93846679687522,
+        "p90": 93.10845937500017,
+        "p95": 93.10845937500017,
+        "max": 93.10845937500017
+      },
+      "closureInvocations": 50,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -491.7105712890625,
+        "p90": -484.702880859375,
+        "p95": -484.650390625,
+        "max": -484.60791015625
+      },
+      "actualDispatchOffsetMinMs": -496.324462890625,
+      "acceptedServiceMs": {
+        "n": 40,
+        "median": 132.6047499999995,
+        "p90": 196.1238000000003,
+        "p95": 204.8681000000006,
+        "max": 213.19490000000042
+      },
+      "refusedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "offsetMs": -500,
+      "arm": "C-READ",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 40,
+      "refused": 0,
+      "refusedPerRoom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 79.38938164062529,
+        "p90": 91.35301640625039,
+        "p95": 91.35301640625039,
+        "max": 91.35301640625039
+      },
+      "closureInvocations": 49,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -489.5576171875,
+        "p90": -485.801513671875,
+        "p95": -485.751220703125,
+        "max": -485.708740234375
+      },
+      "actualDispatchOffsetMinMs": -496.0263671875,
+      "acceptedServiceMs": {
+        "n": 40,
+        "median": 100.00989999999956,
+        "p90": 112.46529999999984,
+        "p95": 114.28759999999966,
+        "max": 116.23520000000008
+      },
+      "refusedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "offsetMs": -250,
+      "arm": "R-WRITE",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 40,
+      "refused": 0,
+      "refusedPerRoom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 88.99161875000027,
+        "p90": 105.06730820312532,
+        "p95": 105.06730820312532,
+        "max": 105.06730820312532
+      },
+      "closureInvocations": 50,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -242.9468994140625,
+        "p90": -236.755859375,
+        "p95": -236.702392578125,
+        "max": -236.658203125
+      },
+      "actualDispatchOffsetMinMs": -244.9453125,
+      "acceptedServiceMs": {
+        "n": 40,
+        "median": 153.04910000000018,
+        "p90": 183.73300000000017,
+        "p95": 189.52340000000004,
+        "max": 203.56910000000062
+      },
+      "refusedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "offsetMs": -250,
+      "arm": "C-READ",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 40,
+      "refused": 0,
+      "refusedPerRoom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 86.86282890624989,
+        "p90": 91.60850195312469,
+        "p95": 91.60850195312469,
+        "max": 91.60850195312469
+      },
+      "closureInvocations": 50,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -245.969482421875,
+        "p90": -242.073974609375,
+        "p95": -242.04541015625,
+        "max": -242.02099609375
+      },
+      "actualDispatchOffsetMinMs": -248.4560546875,
+      "acceptedServiceMs": {
+        "n": 40,
+        "median": 106.21160000000009,
+        "p90": 122.06930000000011,
+        "p95": 124.6197000000002,
+        "max": 127.66659999999956
+      },
+      "refusedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "offsetMs": -100,
+      "arm": "R-WRITE",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 16,
+      "refused": 24,
+      "refusedPerRoom": [
+        3,
+        5,
+        6,
+        5,
+        5
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 34.21318749999955,
+        "p90": 44.47533320312505,
+        "p95": 44.47533320312505,
+        "max": 44.47533320312505
+      },
+      "closureInvocations": 21,
+      "extraClosureAttempts": 5,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -94.0118408203125,
+        "p90": -86.044189453125,
+        "p95": -85.988525390625,
+        "max": -85.944091796875
+      },
+      "actualDispatchOffsetMinMs": -97.31201171875,
+      "acceptedServiceMs": {
+        "n": 16,
+        "median": 105.94470000000001,
+        "p90": 119.52539999999954,
+        "p95": 121.97639999999956,
+        "max": 121.97639999999956
+      },
+      "refusedServiceMs": {
+        "n": 24,
+        "median": 99.50930000000017,
+        "p90": 105.2422000000006,
+        "p95": 106.45870000000014,
+        "max": 106.61099999999988
+      }
+    },
+    {
+      "offsetMs": -100,
+      "arm": "C-READ",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 40,
+      "refused": 0,
+      "refusedPerRoom": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 76.36083750000034,
+        "p90": 90.57629335937509,
+        "p95": 90.57629335937509,
+        "max": 90.57629335937509
+      },
+      "closureInvocations": 48,
+      "extraClosureAttempts": 27,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": -88.34521484375,
+        "p90": -84.776611328125,
+        "p95": -84.723388671875,
+        "max": -84.676513671875
+      },
+      "actualDispatchOffsetMinMs": -98.751220703125,
+      "acceptedServiceMs": {
+        "n": 40,
+        "median": 93.05314999999973,
+        "p90": 145.64170000000013,
+        "p95": 146.76730000000043,
+        "max": 148.23520000000008
+      },
+      "refusedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    {
+      "offsetMs": 100,
+      "arm": "R-WRITE",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 0,
+      "refused": 40,
+      "refusedPerRoom": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 85.3303953124996,
+        "p90": 92.72847773437479,
+        "p95": 92.72847773437479,
+        "max": 92.72847773437479
+      },
+      "closureInvocations": 10,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": 109.4381103515625,
+        "p90": 114.14111328125,
+        "p95": 114.182373046875,
+        "max": 114.231201171875
+      },
+      "actualDispatchOffsetMinMs": 103.88232421875,
+      "acceptedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      },
+      "refusedServiceMs": {
+        "n": 40,
+        "median": 39.4712499999996,
+        "p90": 47.702400000000125,
+        "p95": 49.507300000000214,
+        "max": 50.57160000000022
+      }
+    },
+    {
+      "offsetMs": 100,
+      "arm": "C-READ",
+      "rooms": 5,
+      "requests": 40,
+      "accepted": 0,
+      "refused": 40,
+      "refusedPerRoom": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "closureObservationMs": {
+        "n": 5,
+        "median": 83.39552773437481,
+        "p90": 91.54346718750003,
+        "p95": 91.54346718750003,
+        "max": 91.54346718750003
+      },
+      "closureInvocations": 10,
+      "extraClosureAttempts": 0,
+      "actualDispatchOffsetsMs": {
+        "n": 40,
+        "median": 104.768310546875,
+        "p90": 109.835205078125,
+        "p95": 109.876220703125,
+        "max": 109.9248046875
+      },
+      "actualDispatchOffsetMinMs": 100.28076171875,
+      "acceptedServiceMs": {
+        "n": 0,
+        "median": null,
+        "p90": null,
+        "p95": null,
+        "max": null
+      },
+      "refusedServiceMs": {
+        "n": 40,
+        "median": 42.357850000000326,
+        "p90": 47.9396999999999,
+        "p95": 49.97450000000026,
+        "max": 50.29499999999916
+      }
+    }
+  ],
+  "commitBrackets": {
+    "R-WRITE": {
+      "bothBefore": 175,
+      "straddles": 1,
+      "bothAfter": 0,
+      "nonBeforeRecords": [
+        {
+          "jobId": "045-R-WRITE",
+          "rank": "4",
+          "commitStartOffsetMs": -1.154541015625,
+          "commitAckOffsetMs": 2.399658203125,
+          "clockSampleRttMs": 0.8416000000001986
+        }
+      ]
+    },
+    "C-READ": {
+      "bothBefore": 199,
+      "straddles": 1,
+      "bothAfter": 0,
+      "nonBeforeRecords": [
+        {
+          "jobId": "035-C-READ",
+          "rank": "3",
+          "commitStartOffsetMs": -2.45849609375,
+          "commitAckOffsetMs": 6.53466796875,
+          "clockSampleRttMs": 0.8207999999999629
+        }
+      ]
+    }
+  }
+}

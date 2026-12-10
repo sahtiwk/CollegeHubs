@@ -1,0 +1,21 @@
+{
+  "jobId": "032-R-WRITE",
+  "pairId": "deadline-8--2000-1",
+  "arm": "R-WRITE",
+  "type": "deadline",
+  "repeat": 1,
+  "peers": 8,
+  "rooms": 1,
+  "offsetMs": -2000,
+  "order": [
+    5,
+    2,
+    7,
+    1,
+    3,
+    4,
+    0,
+    6
+  ],
+  "pilot": false
+}

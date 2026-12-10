@@ -1,0 +1,6 @@
+{"variant":"baseline","repeat":1,"overdueClosedMs":958,"awardSettledMs":15885,"listenerMs":15927,"httpReadyMs":15968,"snapshotMs":16000,"awardAtSnapshot":"settled","passed":true}
+{"variant":"revised","repeat":1,"listenerMs":1174,"httpReadyMs":1219,"overdueClosedMs":1234,"snapshotMs":1274,"awardAtSnapshot":"pending","awardSettledMs":16109,"passed":true}
+{"variant":"revised","repeat":2,"listenerMs":1077,"httpReadyMs":1121,"overdueClosedMs":1146,"snapshotMs":1159,"awardAtSnapshot":"pending","awardSettledMs":19197,"passed":true}
+{"variant":"baseline","repeat":2,"overdueClosedMs":953,"awardSettledMs":13606,"listenerMs":13644,"httpReadyMs":13696,"snapshotMs":13739,"awardAtSnapshot":"settled","passed":true}
+{"variant":"baseline","repeat":3,"overdueClosedMs":1003,"awardSettledMs":16059,"listenerMs":16130,"httpReadyMs":16163,"snapshotMs":16202,"awardAtSnapshot":"settled","passed":true}
+{"variant":"revised","repeat":3,"listenerMs":854,"httpReadyMs":891,"overdueClosedMs":912,"snapshotMs":921,"awardAtSnapshot":"pending","awardSettledMs":15768,"passed":true}
