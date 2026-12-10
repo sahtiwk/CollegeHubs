@@ -1,0 +1,6 @@
+{
+  "at": "2026-12-09T05:39:16.601Z",
+  "name": "Error",
+  "message": "Child startup timeout",
+  "stack": "Error: Child startup timeout\n    at Timeout.<anonymous> (C:\\socialstream\\research\\collegehubs\\v2\\recovery\\run.cjs:40:209)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)"
+}

@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-09",
+  "testedCandidateSha256": "c1465e1600f00515b36d9f01901a3c02598a2574375e73c0c5ce8d1618ca04e7",
+  "extraction": "Fresh directory output/research-v2/replay-check-20261209; no shared node_modules",
+  "installation": {"command": "npm ci --no-audit --no-fund", "exitCode": 0, "packages": 332},
+  "guard": {"command": "node --test tests/guards/study-room.test.js", "exitCode": 0, "reportedTests": 11, "passed": 11, "failed": 0},
+  "v2Replay": {"command": "node research/collegehubs/v2/boundary/sweep.cjs", "exitCode": 0, "trials": 30, "accepted": 21, "rejected": 9, "independentAnalysisIssues": 0, "run": "replay-validation/2026-12-09T10-42-15-767Z"},
+  "finalArchiveChanges": "Adds validation logs/results and reporting corrections; production sources and executed experiment harnesses unchanged. Packaging/provenance helper updates include copied replay directories and logs.",
+  "scope": "Same-host fresh-extraction replay, not independent replication or complete rerun of every workload. Browser replay requires full original checkout; unrelated frontend adaptations are intentionally excluded from standalone Core source package."
+}

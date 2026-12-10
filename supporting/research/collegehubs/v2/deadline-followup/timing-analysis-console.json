@@ -1,0 +1,258 @@
+{
+  "rawSha256": "e73b828afb4b2022e24df6027e9debf2e1d93ae66c37b162789417ace0ab57fb",
+  "eventsSha256": "effd32ffe907dbccab6ef58dd81aa6f5a76f722e7e173412a9cbf501d0c855cb",
+  "conditions": [
+    {
+      "offsetMs": -2000,
+      "requests": 24,
+      "accepted": 24,
+      "errors": {},
+      "timingCorrelations": 24,
+      "dispatchEstimateMs": {
+        "n": 24,
+        "min": -1998.29248046875,
+        "median": -1983.2916259765625,
+        "p95NearestRank": -1980.406005859375,
+        "max": -1980.038818359375
+      },
+      "dispatchToFinalCheckReturnMs": {
+        "n": 24,
+        "min": 41.90380000000005,
+        "median": 91.9136499999986,
+        "p95NearestRank": 129.68710000000283,
+        "max": 141.18150000000605
+      },
+      "checkReturnToCommitAckMs": {
+        "n": 24,
+        "min": 1.2546999999976833,
+        "median": 3.0535500000059983,
+        "p95NearestRank": 4.865399999995134,
+        "max": 6.943900000005669
+      },
+      "commitStartToAckMs": {
+        "n": 24,
+        "min": 1.1903000000020256,
+        "median": 3.0002500000009604,
+        "p95NearestRank": 4.78979999999865,
+        "max": 6.789100000001781
+      },
+      "estimatedCommitBrackets": {
+        "bothBefore": 24,
+        "straddles": 0,
+        "bothAfter": 0
+      },
+      "rejectionCheckInLastAttempt": {}
+    },
+    {
+      "offsetMs": -1000,
+      "requests": 24,
+      "accepted": 24,
+      "errors": {},
+      "timingCorrelations": 24,
+      "dispatchEstimateMs": {
+        "n": 24,
+        "min": -996.197998046875,
+        "median": -987.6544189453125,
+        "p95NearestRank": -984.2255859375,
+        "max": -983.85107421875
+      },
+      "dispatchToFinalCheckReturnMs": {
+        "n": 24,
+        "min": 25.328999999999724,
+        "median": 70.98594999999932,
+        "p95NearestRank": 111.22409999999945,
+        "max": 117.344600000004
+      },
+      "checkReturnToCommitAckMs": {
+        "n": 24,
+        "min": 1.261899999997695,
+        "median": 2.8383500000009008,
+        "p95NearestRank": 5.574000000000524,
+        "max": 5.664800000000469
+      },
+      "commitStartToAckMs": {
+        "n": 24,
+        "min": 1.2079000000012456,
+        "median": 2.793699999999262,
+        "p95NearestRank": 5.5142999999952735,
+        "max": 5.626599999999598
+      },
+      "estimatedCommitBrackets": {
+        "bothBefore": 24,
+        "straddles": 0,
+        "bothAfter": 0
+      },
+      "rejectionCheckInLastAttempt": {}
+    },
+    {
+      "offsetMs": -500,
+      "requests": 24,
+      "accepted": 24,
+      "errors": {},
+      "timingCorrelations": 24,
+      "dispatchEstimateMs": {
+        "n": 24,
+        "min": -498.298583984375,
+        "median": -494.007568359375,
+        "p95NearestRank": -491.820068359375,
+        "max": -491.60009765625
+      },
+      "dispatchToFinalCheckReturnMs": {
+        "n": 24,
+        "min": 24.705199999996694,
+        "median": 77.74335000000065,
+        "p95NearestRank": 138.5705999999991,
+        "max": 149.22929999999906
+      },
+      "checkReturnToCommitAckMs": {
+        "n": 24,
+        "min": 1.1962000000057742,
+        "median": 2.52954999999929,
+        "p95NearestRank": 5.520000000000437,
+        "max": 5.808199999999488
+      },
+      "commitStartToAckMs": {
+        "n": 24,
+        "min": 1.1484000000054948,
+        "median": 2.487600000000384,
+        "p95NearestRank": 5.448400000001129,
+        "max": 5.715099999997619
+      },
+      "estimatedCommitBrackets": {
+        "bothBefore": 24,
+        "straddles": 0,
+        "bothAfter": 0
+      },
+      "rejectionCheckInLastAttempt": {}
+    },
+    {
+      "offsetMs": -250,
+      "requests": 24,
+      "accepted": 24,
+      "errors": {},
+      "timingCorrelations": 24,
+      "dispatchEstimateMs": {
+        "n": 24,
+        "min": -246.8271484375,
+        "median": -238.6568603515625,
+        "p95NearestRank": -233.01123046875,
+        "max": -232.5830078125
+      },
+      "dispatchToFinalCheckReturnMs": {
+        "n": 24,
+        "min": 41.2390000000014,
+        "median": 89.66755000000012,
+        "p95NearestRank": 149.49210000000312,
+        "max": 154.90630000000237
+      },
+      "checkReturnToCommitAckMs": {
+        "n": 24,
+        "min": 1.143899999995483,
+        "median": 2.8615999999965425,
+        "p95NearestRank": 5.3783000000039465,
+        "max": 5.510099999999511
+      },
+      "commitStartToAckMs": {
+        "n": 24,
+        "min": 1.0961999999999534,
+        "median": 2.8219999999928405,
+        "p95NearestRank": 5.2784000000028755,
+        "max": 5.459000000002561
+      },
+      "estimatedCommitBrackets": {
+        "bothBefore": 24,
+        "straddles": 0,
+        "bothAfter": 0
+      },
+      "rejectionCheckInLastAttempt": {}
+    },
+    {
+      "offsetMs": -100,
+      "requests": 24,
+      "accepted": 13,
+      "errors": {
+        "STUDY_CLOSED": 11
+      },
+      "timingCorrelations": 13,
+      "dispatchEstimateMs": {
+        "n": 24,
+        "min": -96.02783203125,
+        "median": -89.783935546875,
+        "p95NearestRank": -83.462646484375,
+        "max": -82.966796875
+      },
+      "dispatchToFinalCheckReturnMs": {
+        "n": 13,
+        "min": 36.638599999999315,
+        "median": 60.126699999993434,
+        "p95NearestRank": 85.76309999999648,
+        "max": 85.76309999999648
+      },
+      "checkReturnToCommitAckMs": {
+        "n": 13,
+        "min": 1.9103000000031898,
+        "median": 3.3955000000005384,
+        "p95NearestRank": 4.961999999999534,
+        "max": 4.961999999999534
+      },
+      "commitStartToAckMs": {
+        "n": 13,
+        "min": 1.8647000000055414,
+        "median": 3.342800000000352,
+        "p95NearestRank": 4.925900000002002,
+        "max": 4.925900000002002
+      },
+      "estimatedCommitBrackets": {
+        "bothBefore": 13,
+        "straddles": 0,
+        "bothAfter": 0
+      },
+      "rejectionCheckInLastAttempt": {
+        "final_check": 3,
+        "first_check": 8
+      }
+    },
+    {
+      "offsetMs": 100,
+      "requests": 24,
+      "accepted": 0,
+      "errors": {
+        "STUDY_CLOSED": 24
+      },
+      "timingCorrelations": 0,
+      "dispatchEstimateMs": {
+        "n": 24,
+        "min": 105.73876953125,
+        "median": 113.9476318359375,
+        "p95NearestRank": 116.263916015625,
+        "max": 116.663330078125
+      },
+      "dispatchToFinalCheckReturnMs": {
+        "n": 0
+      },
+      "checkReturnToCommitAckMs": {
+        "n": 0
+      },
+      "commitStartToAckMs": {
+        "n": 0
+      },
+      "estimatedCommitBrackets": {
+        "bothBefore": 0,
+        "straddles": 0,
+        "bothAfter": 0
+      },
+      "rejectionCheckInLastAttempt": {
+        "first_check": 24
+      }
+    }
+  ],
+  "rooms": 18,
+  "sealedSolutions": 144,
+  "issues": [],
+  "limits": [
+    "Observed check-return and driver-command times, not exact database predicate/commit instants.",
+    "Database-clock estimates and RTT are not rigorous synchronization bounds.",
+    "Ordinary means no injected pauses; hooks and command monitoring remain enabled.",
+    "Final draft commit is selected before save_transaction_complete, excluding later snapshot transactions."
+  ]
+}

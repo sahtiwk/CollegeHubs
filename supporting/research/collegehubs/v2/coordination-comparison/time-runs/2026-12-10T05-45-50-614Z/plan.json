@@ -1,0 +1,18 @@
+{
+  "arms": [
+    "R-WRITE",
+    "C-READ"
+  ],
+  "repeatsPerArm": 3,
+  "hashes": {
+    "variant.cjs": "7a1cbe7bbeb5d99953eb2cbbdeb799786211920769a423896aa8e3e4c06748eb",
+    "time-probe.cjs": "7417768d8e4e00412ac9a546c76ececdd901bb17d0323e8f20a0cfa3c2551833",
+    "run-time-probes.cjs": "f4c2b6439d7f00c5c2e4d03b1baf9c020d212a348d5a7dab9b03d5ac61695777",
+    "analyze-time.py": "97ea482920ef5bd8538f5fa12a7c5fc49019b1a757a339140b15cddd111e38b9",
+    "PROTOCOL.md": "d77ae509f2fb1b21f55f5c3860a1104202e3351d068c4284f4ed248dbc16cfe9",
+    "DESIGN.md": "45908f42b172f0011572fee9f10fcf0b4e8c69a449266fde7e9d0c5d2b39a51c",
+    "source-lock.json": "f3be6b6c577861130e01caf7d34f2ed798b712eefc218a92202024ff27dc13c8",
+    "IMPLEMENTATION_NOTES.md": "0892623a9b7f0b78003fe1f8351b59e7816e414430a086bac3a835a4a5c50935"
+  },
+  "scope": "Prerequisite, not performance measurement"
+}

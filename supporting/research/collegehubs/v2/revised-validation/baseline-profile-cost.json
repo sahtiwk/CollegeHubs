@@ -1,0 +1,119 @@
+{
+  "sourceSha256": "4a8e3e3801633acc01ab0b415f2221462889e63637d8a4ca5e1489b79a901112",
+  "conditions": [
+    {
+      "participantsPerRoom": 2,
+      "rooms": 16,
+      "batches": [
+        {
+          "repeat": 1,
+          "saves": 32,
+          "transactionInvocations": 96,
+          "extraCallbackAttempts": 29,
+          "extraPerInvocation": 0.3020833333333333,
+          "extraPerSave": 0.90625,
+          "latencyMedianMs": 459.2348499999998,
+          "latencyP95NearestRankMs": 474.15010000000075
+        },
+        {
+          "repeat": 2,
+          "saves": 32,
+          "transactionInvocations": 96,
+          "extraCallbackAttempts": 32,
+          "extraPerInvocation": 0.3333333333333333,
+          "extraPerSave": 1.0,
+          "latencyMedianMs": 331.6500499999993,
+          "latencyP95NearestRankMs": 348.2993000000006
+        },
+        {
+          "repeat": 3,
+          "saves": 32,
+          "transactionInvocations": 96,
+          "extraCallbackAttempts": 32,
+          "extraPerInvocation": 0.3333333333333333,
+          "extraPerSave": 1.0,
+          "latencyMedianMs": 236.8898999999983,
+          "latencyP95NearestRankMs": 248.94030000000203
+        }
+      ]
+    },
+    {
+      "participantsPerRoom": 4,
+      "rooms": 8,
+      "batches": [
+        {
+          "repeat": 1,
+          "saves": 32,
+          "transactionInvocations": 96,
+          "extraCallbackAttempts": 72,
+          "extraPerInvocation": 0.75,
+          "extraPerSave": 2.25,
+          "latencyMedianMs": 257.20955000000004,
+          "latencyP95NearestRankMs": 282.9386999999997
+        },
+        {
+          "repeat": 2,
+          "saves": 32,
+          "transactionInvocations": 96,
+          "extraCallbackAttempts": 96,
+          "extraPerInvocation": 1.0,
+          "extraPerSave": 3.0,
+          "latencyMedianMs": 403.56084999999985,
+          "latencyP95NearestRankMs": 439.84769999999844
+        },
+        {
+          "repeat": 3,
+          "saves": 32,
+          "transactionInvocations": 96,
+          "extraCallbackAttempts": 96,
+          "extraPerInvocation": 1.0,
+          "extraPerSave": 3.0,
+          "latencyMedianMs": 303.8847000000005,
+          "latencyP95NearestRankMs": 325.84009999999944
+        }
+      ]
+    },
+    {
+      "participantsPerRoom": 8,
+      "rooms": 4,
+      "batches": [
+        {
+          "repeat": 1,
+          "saves": 32,
+          "transactionInvocations": 96,
+          "extraCallbackAttempts": 217,
+          "extraPerInvocation": 2.2604166666666665,
+          "extraPerSave": 6.78125,
+          "latencyMedianMs": 376.18490000000065,
+          "latencyP95NearestRankMs": 439.4282999999996
+        },
+        {
+          "repeat": 2,
+          "saves": 32,
+          "transactionInvocations": 96,
+          "extraCallbackAttempts": 202,
+          "extraPerInvocation": 2.1041666666666665,
+          "extraPerSave": 6.3125,
+          "latencyMedianMs": 468.2644999999993,
+          "latencyP95NearestRankMs": 570.3518000000004
+        },
+        {
+          "repeat": 3,
+          "saves": 32,
+          "transactionInvocations": 96,
+          "extraCallbackAttempts": 204,
+          "extraPerInvocation": 2.125,
+          "extraPerSave": 6.375,
+          "latencyMedianMs": 334.63245000000006,
+          "latencyP95NearestRankMs": 406.7956000000013
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Baseline source only.",
+    "Three batches per layout, 32 saves per batch, three transaction invocations per save.",
+    "Callback attempts are not latency, CPU cost, or an isolated single-write metric.",
+    "No universal per-peer relationship or sustainable capacity inferred."
+  ]
+}

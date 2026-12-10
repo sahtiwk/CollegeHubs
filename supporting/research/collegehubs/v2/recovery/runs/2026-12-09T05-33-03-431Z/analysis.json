@@ -1,0 +1,94 @@
+{
+  "run": "2026-12-09T05-33-03-431Z",
+  "rawSha256": "ccdaba3052ce3cad43340b32ae83dfd8beb48b94271bf6148b98425d24fe3c28",
+  "completion": null,
+  "actualCounts": {
+    "scannerTrials": 3,
+    "responseLossTrials": 0,
+    "authorizationRows": 0
+  },
+  "expectedCounts": {
+    "scannerTrials": 12,
+    "responseLossTrials": 30,
+    "authorizationRows": 192
+  },
+  "recordedChecks": 6,
+  "recordedFailedChecks": [],
+  "scanner": [
+    {
+      "scenario": "scanner_backlog",
+      "count": 1,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 1,
+        "min": 789,
+        "median": 789,
+        "max": 789
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 1,
+        "min": 844,
+        "median": 844,
+        "max": 844
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 100,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 100,
+        "min": 135,
+        "median": 978.0,
+        "max": 1412
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 100,
+        "min": 179,
+        "median": 1000.0,
+        "max": 1440
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 125,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 314,
+        "median": 1054,
+        "max": 2653
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 345,
+        "median": 1085,
+        "max": 2689
+      }
+    }
+  ],
+  "responseLoss": [],
+  "authorizationPassed": 0,
+  "independentAnalysisIssues": [
+    "scannerTrials: expected 12, observed 3",
+    "responseLossTrials: expected 30, observed 0",
+    "authorizationRows: expected 192, observed 0",
+    "Run lacks completed marker"
+  ],
+  "limits": [
+    "Synthetic local fixture and minimal actual Core composition; no browser UI measurement.",
+    "Scanner hashes are captured boolean comparisons; source text is not in observation rows and is not independently rehashed here.",
+    "Socket matrix records do not include entire responses; passing members rely partly on capture-time room and transport validation.",
+    "Revocation outcomes are retained in raw observations and recorded checks; finite cases do not prove exhaustive access control.",
+    "First-observation delays are upper bounds, including polling and startup left-censoring; closedAt is not commit visibility time."
+  ]
+}

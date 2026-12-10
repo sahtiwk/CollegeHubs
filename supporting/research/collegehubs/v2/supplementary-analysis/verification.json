@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "byteIdenticalRegeneration": true,
+  "outputsSha256": {
+    "analysis.json": "f3fb6f550c887c7b080526c8f551490e1ade33fc63e1d1be33bbf0be2318d82f",
+    "cohort-outcomes.csv": "8fe555c9072f5851a0e9decee1a7c891e28b7ba4e85857fa9e9ff3886a469ca2",
+    "profiling-batches.csv": "66563016f0725aebb64b80054af4fcc696ff2ddf523422ab0564cb058f0c2841",
+    "refusal-outcomes.png": "00253bddc03790d5d36dc05dee15786971048cb145778b4972ea1af2f4507f98",
+    "requests.csv": "45e2cebae654404e569501a773ca4a525f34470e442e3cbe3f242a7f0aa2952b",
+    "RESULTS.md": "9e0e1ee8619b31a14a9f50cb5138de3f958494a224a4de682a74934b3f126bd0",
+    "room-outcomes.csv": "9d80de34c56932fa493554a0eb0e153d0cf73651b6775885dc3500bc44af6601",
+    "timing-requests.csv": "5da93ce083637d2aceb476f0b3d7f6426d86d71c8d48a78578196d1ed3e1cb52",
+    "timing-tails.csv": "5353d060b6acdb292b407362534d3b8479b90225003726f6f2bf224b72b90603"
+  },
+  "independentCsvChecks": "passed",
+  "issues": []
+}

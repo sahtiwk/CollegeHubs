@@ -1,0 +1,960 @@
+{
+  "analysisDate": "2026-12-10",
+  "type": "post-hoc descriptive analysis of existing records",
+  "sourceSha256": {
+    "boundary/runs/2026-12-08T16-50-35-145Z/observations.jsonl": "40b24e9144530acb6327351e1a4d04332678cbd56c7230e9713170f5759a7299",
+    "boundary/runs/2026-12-09T15-59-03-980Z/observations.jsonl": "96d3b4dcf93076572c2aea324d84f5a874b5081a27d0489d302546d97f067d72",
+    "deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/observations.jsonl": "e73b828afb4b2022e24df6027e9debf2e1d93ae66c37b162789417ace0ab57fb",
+    "deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/events.jsonl": "effd32ffe907dbccab6ef58dd81aa6f5a76f722e7e173412a9cbf501d0c855cb",
+    "profiling/runs/2026-12-09T05-28-55-134Z/observations.jsonl": "4a8e3e3801633acc01ab0b415f2221462889e63637d8a4ca5e1489b79a901112"
+  },
+  "cohorts": [
+    {
+      "version": "B",
+      "targetOffsetMs": -2000,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 1981.638671875,
+      "budgetMaxMs": 1995.49609375
+    },
+    {
+      "version": "B",
+      "targetOffsetMs": -1000,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 980.989013671875,
+      "budgetMaxMs": 994.861328125
+    },
+    {
+      "version": "B",
+      "targetOffsetMs": -500,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 480.9951171875,
+      "budgetMaxMs": 490.33642578125
+    },
+    {
+      "version": "B",
+      "targetOffsetMs": -250,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 233.15966796875,
+      "budgetMaxMs": 249.285400390625
+    },
+    {
+      "version": "B",
+      "targetOffsetMs": -100,
+      "requests": 24,
+      "accepted": 14,
+      "refused": 10,
+      "refusalFraction": 0.4166666666666667,
+      "budgetMinMs": 82.255859375,
+      "budgetMaxMs": 95.2294921875
+    },
+    {
+      "version": "B",
+      "targetOffsetMs": 100,
+      "requests": 24,
+      "accepted": 0,
+      "refused": 24,
+      "refusalFraction": 1.0,
+      "budgetMinMs": -118.900146484375,
+      "budgetMaxMs": -100.0087890625
+    },
+    {
+      "version": "R",
+      "targetOffsetMs": -2000,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 1981.388916015625,
+      "budgetMaxMs": 1999.893310546875
+    },
+    {
+      "version": "R",
+      "targetOffsetMs": -1000,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 988.853271484375,
+      "budgetMaxMs": 998.60498046875
+    },
+    {
+      "version": "R",
+      "targetOffsetMs": -500,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 484.01220703125,
+      "budgetMaxMs": 499.40966796875
+    },
+    {
+      "version": "R",
+      "targetOffsetMs": -250,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 234.7275390625,
+      "budgetMaxMs": 242.567138671875
+    },
+    {
+      "version": "R",
+      "targetOffsetMs": -100,
+      "requests": 24,
+      "accepted": 15,
+      "refused": 9,
+      "refusalFraction": 0.375,
+      "budgetMinMs": 80.76025390625,
+      "budgetMaxMs": 97.797119140625
+    },
+    {
+      "version": "R",
+      "targetOffsetMs": 100,
+      "requests": 24,
+      "accepted": 0,
+      "refused": 24,
+      "refusalFraction": 1.0,
+      "budgetMinMs": -116.877685546875,
+      "budgetMaxMs": -104.464111328125
+    },
+    {
+      "version": "R-timing",
+      "targetOffsetMs": -2000,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 1980.038818359375,
+      "budgetMaxMs": 1998.29248046875
+    },
+    {
+      "version": "R-timing",
+      "targetOffsetMs": -1000,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 983.85107421875,
+      "budgetMaxMs": 996.197998046875
+    },
+    {
+      "version": "R-timing",
+      "targetOffsetMs": -500,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 491.60009765625,
+      "budgetMaxMs": 498.298583984375
+    },
+    {
+      "version": "R-timing",
+      "targetOffsetMs": -250,
+      "requests": 24,
+      "accepted": 24,
+      "refused": 0,
+      "refusalFraction": 0.0,
+      "budgetMinMs": 232.5830078125,
+      "budgetMaxMs": 246.8271484375
+    },
+    {
+      "version": "R-timing",
+      "targetOffsetMs": -100,
+      "requests": 24,
+      "accepted": 13,
+      "refused": 11,
+      "refusalFraction": 0.4583333333333333,
+      "budgetMinMs": 82.966796875,
+      "budgetMaxMs": 96.02783203125
+    },
+    {
+      "version": "R-timing",
+      "targetOffsetMs": 100,
+      "requests": 24,
+      "accepted": 0,
+      "refused": 24,
+      "refusalFraction": 1.0,
+      "budgetMinMs": -116.663330078125,
+      "budgetMaxMs": -105.73876953125
+    }
+  ],
+  "retryGroups": [
+    {
+      "targetOffsetMs": -2000,
+      "accepted": true,
+      "n": 24,
+      "minimum": 1,
+      "median": 5.5,
+      "p90": 10,
+      "p95": 11,
+      "maximum": 11,
+      "attemptHistogram": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 1,
+        "5": 3,
+        "6": 2,
+        "7": 3,
+        "8": 2,
+        "9": 1,
+        "10": 2,
+        "11": 2
+      },
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": -2000,
+      "accepted": false,
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null,
+      "attemptHistogram": {},
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": -1000,
+      "accepted": true,
+      "n": 24,
+      "minimum": 1,
+      "median": 5.5,
+      "p90": 10,
+      "p95": 11,
+      "maximum": 11,
+      "attemptHistogram": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 1,
+        "5": 3,
+        "6": 3,
+        "7": 1,
+        "8": 2,
+        "9": 3,
+        "10": 1,
+        "11": 2
+      },
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": -1000,
+      "accepted": false,
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null,
+      "attemptHistogram": {},
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": -500,
+      "accepted": true,
+      "n": 24,
+      "minimum": 1,
+      "median": 5.5,
+      "p90": 10,
+      "p95": 11,
+      "maximum": 12,
+      "attemptHistogram": {
+        "1": 3,
+        "2": 3,
+        "3": 3,
+        "4": 1,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2,
+        "9": 3,
+        "10": 1,
+        "11": 1,
+        "12": 1
+      },
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": -500,
+      "accepted": false,
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null,
+      "attemptHistogram": {},
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": -250,
+      "accepted": true,
+      "n": 24,
+      "minimum": 1,
+      "median": 5.5,
+      "p90": 11,
+      "p95": 11,
+      "maximum": 12,
+      "attemptHistogram": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 1,
+        "5": 3,
+        "6": 2,
+        "7": 1,
+        "8": 2,
+        "9": 3,
+        "10": 1,
+        "11": 2,
+        "12": 1
+      },
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": -250,
+      "accepted": false,
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null,
+      "attemptHistogram": {},
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": -100,
+      "accepted": true,
+      "n": 13,
+      "minimum": 1,
+      "median": 3,
+      "p90": 5,
+      "p95": 6,
+      "maximum": 6,
+      "attemptHistogram": {
+        "1": 3,
+        "2": 3,
+        "3": 2,
+        "4": 3,
+        "5": 1,
+        "6": 1
+      },
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": -100,
+      "accepted": false,
+      "n": 11,
+      "minimum": 6,
+      "median": 7,
+      "p90": 8,
+      "p95": 8,
+      "maximum": 8,
+      "attemptHistogram": {
+        "6": 5,
+        "7": 4,
+        "8": 2
+      },
+      "failedChecks": {
+        "final": 3,
+        "first": 8
+      }
+    },
+    {
+      "targetOffsetMs": 100,
+      "accepted": true,
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null,
+      "attemptHistogram": {},
+      "failedChecks": {}
+    },
+    {
+      "targetOffsetMs": 100,
+      "accepted": false,
+      "n": 24,
+      "minimum": 1,
+      "median": 1.0,
+      "p90": 1,
+      "p95": 1,
+      "maximum": 1,
+      "attemptHistogram": {
+        "1": 24
+      },
+      "failedChecks": {
+        "first": 24
+      }
+    }
+  ],
+  "timingTails": [
+    {
+      "targetOffsetMs": -2000,
+      "accepted": true,
+      "metric": "serviceResponseMs",
+      "n": 24,
+      "minimum": 82.23589999999967,
+      "median": 116.0310499999996,
+      "p90": 141.67409999999654,
+      "p95": 145.8492000000042,
+      "maximum": 152.76340000000346
+    },
+    {
+      "targetOffsetMs": -2000,
+      "accepted": true,
+      "metric": "dispatchToCommitAckMs",
+      "n": 24,
+      "minimum": 46.32820000000356,
+      "median": 95.12910000000375,
+      "p90": 122.04599999999482,
+      "p95": 132.6091000000015,
+      "maximum": 142.43620000000374
+    },
+    {
+      "targetOffsetMs": -2000,
+      "accepted": true,
+      "metric": "dispatchToFinalCheckReturnMs",
+      "n": 24,
+      "minimum": 41.90380000000005,
+      "median": 91.9136499999986,
+      "p90": 118.68279999999504,
+      "p95": 129.68710000000283,
+      "maximum": 141.18150000000605
+    },
+    {
+      "targetOffsetMs": -2000,
+      "accepted": true,
+      "metric": "finalCheckReturnToCommitAckMs",
+      "n": 24,
+      "minimum": 1.2546999999976833,
+      "median": 3.0535500000059983,
+      "p90": 4.424400000003516,
+      "p95": 4.865399999995134,
+      "maximum": 6.943900000005669
+    },
+    {
+      "targetOffsetMs": -2000,
+      "accepted": false,
+      "metric": "serviceResponseMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": -2000,
+      "accepted": false,
+      "metric": "dispatchToFailedCheckReturnMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": -1000,
+      "accepted": true,
+      "metric": "serviceResponseMs",
+      "n": 24,
+      "minimum": 60.884000000000015,
+      "median": 99.82715000000098,
+      "p90": 122.2410000000018,
+      "p95": 126.55069999999978,
+      "maximum": 128.12660000000324
+    },
+    {
+      "targetOffsetMs": -1000,
+      "accepted": true,
+      "metric": "dispatchToCommitAckMs",
+      "n": 24,
+      "minimum": 30.00330000000031,
+      "median": 73.7281499999981,
+      "p90": 106.00690000000031,
+      "p95": 114.51370000000315,
+      "maximum": 118.60650000000169
+    },
+    {
+      "targetOffsetMs": -1000,
+      "accepted": true,
+      "metric": "dispatchToFinalCheckReturnMs",
+      "n": 24,
+      "minimum": 25.328999999999724,
+      "median": 70.98594999999932,
+      "p90": 104.0086999999985,
+      "p95": 111.22409999999945,
+      "maximum": 117.344600000004
+    },
+    {
+      "targetOffsetMs": -1000,
+      "accepted": true,
+      "metric": "finalCheckReturnToCommitAckMs",
+      "n": 24,
+      "minimum": 1.261899999997695,
+      "median": 2.8383500000009008,
+      "p90": 4.674300000000585,
+      "p95": 5.574000000000524,
+      "maximum": 5.664800000000469
+    },
+    {
+      "targetOffsetMs": -1000,
+      "accepted": false,
+      "metric": "serviceResponseMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": -1000,
+      "accepted": false,
+      "metric": "dispatchToFailedCheckReturnMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": -500,
+      "accepted": true,
+      "metric": "serviceResponseMs",
+      "n": 24,
+      "minimum": 63.03609999999753,
+      "median": 101.18309999999838,
+      "p90": 152.39389999999912,
+      "p95": 152.76989999999932,
+      "maximum": 161.7438000000002
+    },
+    {
+      "targetOffsetMs": -500,
+      "accepted": true,
+      "metric": "dispatchToCommitAckMs",
+      "n": 24,
+      "minimum": 27.97230000000127,
+      "median": 80.35074999999779,
+      "p90": 135.11119999999937,
+      "p95": 140.23839999999836,
+      "maximum": 150.7654999999977
+    },
+    {
+      "targetOffsetMs": -500,
+      "accepted": true,
+      "metric": "dispatchToFinalCheckReturnMs",
+      "n": 24,
+      "minimum": 24.705199999996694,
+      "median": 77.74335000000065,
+      "p90": 131.63320000000022,
+      "p95": 138.5705999999991,
+      "maximum": 149.22929999999906
+    },
+    {
+      "targetOffsetMs": -500,
+      "accepted": true,
+      "metric": "finalCheckReturnToCommitAckMs",
+      "n": 24,
+      "minimum": 1.1962000000057742,
+      "median": 2.52954999999929,
+      "p90": 4.848000000001775,
+      "p95": 5.520000000000437,
+      "maximum": 5.808199999999488
+    },
+    {
+      "targetOffsetMs": -500,
+      "accepted": false,
+      "metric": "serviceResponseMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": -500,
+      "accepted": false,
+      "metric": "dispatchToFailedCheckReturnMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": -250,
+      "accepted": true,
+      "metric": "serviceResponseMs",
+      "n": 24,
+      "minimum": 72.3917000000074,
+      "median": 117.97990000000391,
+      "p90": 156.19019999999728,
+      "p95": 165.10450000000128,
+      "maximum": 172.13579999999638
+    },
+    {
+      "targetOffsetMs": -250,
+      "accepted": true,
+      "metric": "dispatchToCommitAckMs",
+      "n": 24,
+      "minimum": 44.11250000000291,
+      "median": 94.01190000000133,
+      "p90": 140.58619999999792,
+      "p95": 151.19859999999608,
+      "maximum": 156.59389999999985
+    },
+    {
+      "targetOffsetMs": -250,
+      "accepted": true,
+      "metric": "dispatchToFinalCheckReturnMs",
+      "n": 24,
+      "minimum": 41.2390000000014,
+      "median": 89.66755000000012,
+      "p90": 139.33529999999882,
+      "p95": 149.49210000000312,
+      "maximum": 154.90630000000237
+    },
+    {
+      "targetOffsetMs": -250,
+      "accepted": true,
+      "metric": "finalCheckReturnToCommitAckMs",
+      "n": 24,
+      "minimum": 1.143899999995483,
+      "median": 2.8615999999965425,
+      "p90": 4.386100000003353,
+      "p95": 5.3783000000039465,
+      "maximum": 5.510099999999511
+    },
+    {
+      "targetOffsetMs": -250,
+      "accepted": false,
+      "metric": "serviceResponseMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": -250,
+      "accepted": false,
+      "metric": "dispatchToFailedCheckReturnMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": -100,
+      "accepted": true,
+      "metric": "serviceResponseMs",
+      "n": 13,
+      "minimum": 72.36229999999978,
+      "median": 94.48469999999361,
+      "p90": 109.80019999999968,
+      "p95": 110.62129999999888,
+      "maximum": 110.62129999999888
+    },
+    {
+      "targetOffsetMs": -100,
+      "accepted": true,
+      "metric": "dispatchToCommitAckMs",
+      "n": 13,
+      "minimum": 39.6303999999991,
+      "median": 64.58999999999651,
+      "p90": 82.19340000000011,
+      "p95": 87.67339999999967,
+      "maximum": 87.67339999999967
+    },
+    {
+      "targetOffsetMs": -100,
+      "accepted": true,
+      "metric": "dispatchToFinalCheckReturnMs",
+      "n": 13,
+      "minimum": 36.638599999999315,
+      "median": 60.126699999993434,
+      "p90": 79.04089999999997,
+      "p95": 85.76309999999648,
+      "maximum": 85.76309999999648
+    },
+    {
+      "targetOffsetMs": -100,
+      "accepted": true,
+      "metric": "finalCheckReturnToCommitAckMs",
+      "n": 13,
+      "minimum": 1.9103000000031898,
+      "median": 3.3955000000005384,
+      "p90": 4.73319999999967,
+      "p95": 4.961999999999534,
+      "maximum": 4.961999999999534
+    },
+    {
+      "targetOffsetMs": -100,
+      "accepted": false,
+      "metric": "serviceResponseMs",
+      "n": 11,
+      "minimum": 88.32399999999325,
+      "median": 96.15550000000076,
+      "p90": 98.34590000000026,
+      "p95": 100.24010000000271,
+      "maximum": 100.24010000000271
+    },
+    {
+      "targetOffsetMs": -100,
+      "accepted": false,
+      "metric": "dispatchToFailedCheckReturnMs",
+      "n": 11,
+      "minimum": 86.9771000000037,
+      "median": 94.60119999999733,
+      "p90": 96.91139999999723,
+      "p95": 99.38190000000031,
+      "maximum": 99.38190000000031
+    },
+    {
+      "targetOffsetMs": 100,
+      "accepted": true,
+      "metric": "serviceResponseMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": 100,
+      "accepted": true,
+      "metric": "dispatchToCommitAckMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": 100,
+      "accepted": true,
+      "metric": "dispatchToFinalCheckReturnMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": 100,
+      "accepted": true,
+      "metric": "finalCheckReturnToCommitAckMs",
+      "n": 0,
+      "minimum": null,
+      "median": null,
+      "p90": null,
+      "p95": null,
+      "maximum": null
+    },
+    {
+      "targetOffsetMs": 100,
+      "accepted": false,
+      "metric": "serviceResponseMs",
+      "n": 24,
+      "minimum": 35.786800000001676,
+      "median": 38.68699999999717,
+      "p90": 50.144399999997404,
+      "p95": 50.59180000000197,
+      "maximum": 51.529999999998836
+    },
+    {
+      "targetOffsetMs": 100,
+      "accepted": false,
+      "metric": "dispatchToFailedCheckReturnMs",
+      "n": 24,
+      "minimum": 35.29959999999846,
+      "median": 37.32274999999481,
+      "p90": 48.509100000002945,
+      "p95": 48.71050000000105,
+      "maximum": 48.88950000000477
+    }
+  ],
+  "profilingBatches": [
+    {
+      "version": "B",
+      "participantsPerRoom": 2,
+      "rooms": 16,
+      "repeat": 1,
+      "saves": 32,
+      "transactionInvocations": 96,
+      "extraCallbackAttempts": 29,
+      "extraAttemptsPercent": 30.208333333333332,
+      "latencyMedianMs": 459.2348499999998,
+      "latencyP90Ms": 473.61159999999927,
+      "latencyP95Ms": 474.15010000000075,
+      "latencyMaxMs": 477.6175000000003
+    },
+    {
+      "version": "B",
+      "participantsPerRoom": 2,
+      "rooms": 16,
+      "repeat": 2,
+      "saves": 32,
+      "transactionInvocations": 96,
+      "extraCallbackAttempts": 32,
+      "extraAttemptsPercent": 33.333333333333336,
+      "latencyMedianMs": 331.6500499999993,
+      "latencyP90Ms": 348.2487999999994,
+      "latencyP95Ms": 348.2993000000006,
+      "latencyMaxMs": 348.33790000000045
+    },
+    {
+      "version": "B",
+      "participantsPerRoom": 2,
+      "rooms": 16,
+      "repeat": 3,
+      "saves": 32,
+      "transactionInvocations": 96,
+      "extraCallbackAttempts": 32,
+      "extraAttemptsPercent": 33.333333333333336,
+      "latencyMedianMs": 236.8898999999983,
+      "latencyP90Ms": 248.8737000000001,
+      "latencyP95Ms": 248.94030000000203,
+      "latencyMaxMs": 248.95279999999912
+    },
+    {
+      "version": "B",
+      "participantsPerRoom": 4,
+      "rooms": 8,
+      "repeat": 1,
+      "saves": 32,
+      "transactionInvocations": 96,
+      "extraCallbackAttempts": 72,
+      "extraAttemptsPercent": 75.0,
+      "latencyMedianMs": 257.20955000000004,
+      "latencyP90Ms": 282.8773000000001,
+      "latencyP95Ms": 282.9386999999997,
+      "latencyMaxMs": 282.96880000000056
+    },
+    {
+      "version": "B",
+      "participantsPerRoom": 4,
+      "rooms": 8,
+      "repeat": 2,
+      "saves": 32,
+      "transactionInvocations": 96,
+      "extraCallbackAttempts": 96,
+      "extraAttemptsPercent": 100.0,
+      "latencyMedianMs": 403.56084999999985,
+      "latencyP90Ms": 439.77009999999973,
+      "latencyP95Ms": 439.84769999999844,
+      "latencyMaxMs": 439.9308000000001
+    },
+    {
+      "version": "B",
+      "participantsPerRoom": 4,
+      "rooms": 8,
+      "repeat": 3,
+      "saves": 32,
+      "transactionInvocations": 96,
+      "extraCallbackAttempts": 96,
+      "extraAttemptsPercent": 100.0,
+      "latencyMedianMs": 303.8847000000005,
+      "latencyP90Ms": 325.7474000000002,
+      "latencyP95Ms": 325.84009999999944,
+      "latencyMaxMs": 325.8737000000001
+    },
+    {
+      "version": "B",
+      "participantsPerRoom": 8,
+      "rooms": 4,
+      "repeat": 1,
+      "saves": 32,
+      "transactionInvocations": 96,
+      "extraCallbackAttempts": 217,
+      "extraAttemptsPercent": 226.04166666666666,
+      "latencyMedianMs": 376.18490000000065,
+      "latencyP90Ms": 434.7578000000003,
+      "latencyP95Ms": 439.4282999999996,
+      "latencyMaxMs": 439.4286000000002
+    },
+    {
+      "version": "B",
+      "participantsPerRoom": 8,
+      "rooms": 4,
+      "repeat": 2,
+      "saves": 32,
+      "transactionInvocations": 96,
+      "extraCallbackAttempts": 202,
+      "extraAttemptsPercent": 210.41666666666666,
+      "latencyMedianMs": 468.2644999999993,
+      "latencyP90Ms": 566.6432999999997,
+      "latencyP95Ms": 570.3518000000004,
+      "latencyMaxMs": 571.9861000000001
+    },
+    {
+      "version": "B",
+      "participantsPerRoom": 8,
+      "rooms": 4,
+      "repeat": 3,
+      "saves": 32,
+      "transactionInvocations": 96,
+      "extraCallbackAttempts": 204,
+      "extraAttemptsPercent": 212.5,
+      "latencyMedianMs": 334.63245000000006,
+      "latencyP90Ms": 405.9416000000001,
+      "latencyP95Ms": 406.7956000000013,
+      "latencyMaxMs": 407.78000000000065
+    }
+  ],
+  "profilingSummary": [
+    {
+      "participantsPerRoom": 2,
+      "meanExtraAttempts": 31,
+      "meanExtraAttemptsPercent": 32.29166666666667
+    },
+    {
+      "participantsPerRoom": 4,
+      "meanExtraAttempts": 88,
+      "meanExtraAttemptsPercent": 91.66666666666667
+    },
+    {
+      "participantsPerRoom": 8,
+      "meanExtraAttempts": 207.66666666666666,
+      "meanExtraAttemptsPercent": 216.31944444444443
+    }
+  ],
+  "validation": {
+    "offsetRequests": 432,
+    "roomCohorts": 54,
+    "timingRequests": 144,
+    "correlatedAcceptedCommits": 109,
+    "classifiedRefusals": 35,
+    "burstSaves": 288,
+    "independentCrossChecks": "passed",
+    "issues": []
+  }
+}

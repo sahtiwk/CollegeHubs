@@ -1,0 +1,25 @@
+{
+  "startedUtc": "2026-12-08T16:49:35.487Z",
+  "command": "node research/collegehubs/v2/boundary/run.cjs",
+  "node": "v24.12.0",
+  "mongoose": "8.24.4",
+  "platform": "win32",
+  "release": "10.0.26300",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+  "logicalCpus": 16,
+  "memory": 16763609088,
+  "gitHead": "2358a9056ab8c25203645540264b0d4feeccdd34",
+  "gitStatus": "?? .hallmark/.gitignore\n?? .hallmark/salt\n?? output/\n?? research/\n?? tmp/",
+  "sourceHashes": {
+    "package.json": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24",
+    "package-lock.json": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1",
+    "services/core/services/studyService.js": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a",
+    "services/core/services/nativeFactService.js": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960",
+    "services/core/models/StudyRoom.js": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa",
+    "services/core/models/StudySolution.js": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "harnessSha256": "aedd4e969ff3db344b418d1b0bef3f4e1834990eda6f036c9b396e38748e7282",
+  "instrumentedSha256": "f6cdafea7d811785a5ad30a3645c55b469f46f64e8fdbda73b111ffb86afa663",
+  "protocolSha256": "2615ce9231d99ae58e28b2c794e781452eb914bdee04e31cd05eebb22b29ed1e",
+  "seed": 20261208
+}

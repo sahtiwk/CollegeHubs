@@ -1,0 +1,5 @@
+{
+  "name": "TimeoutError",
+  "message": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: 'Make room for your next idea.' }) to be visible\u001b[22m\n",
+  "stack": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: 'Make room for your next idea.' }) to be visible\u001b[22m\n\n    at C:\\socialstream\\research\\collegehubs\\v2\\browser\\run.cjs:97:403"
+}

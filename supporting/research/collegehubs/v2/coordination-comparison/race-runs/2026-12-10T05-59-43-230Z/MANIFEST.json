@@ -1,0 +1,33 @@
+{
+  "filesSha256": {
+    "analysis.json": "181987c4901babac89258538a65518c3adad5701c97351b61c55f6c8bd85680c",
+    "analyze-races.py": "aca433b6701f795e45b54d965b8136d2f871107c1de089585607ab532c9d8667",
+    "audit.json": "152e9fddd41646d1db30bff6692ceff6b6ca30315a71fc874680b17ca5084ede",
+    "C-READ/completion.json": "e08365a4f4644adce4643e5ada8fbbb74db07601c205ce44f94c673d32348086",
+    "C-READ/environment.json": "f425d6cefb6b21800265dfb7fa695ce4c317ab0e1beabf82a85d1e41476e6c5d",
+    "C-READ/events.json": "971cabf546ed2497316e2fa49d350f4ea100c7c098ca983b0a8e6fe5db3b304a",
+    "C-READ/studyService.instrumented.js": "d66635ae1219e2cf278efa0c7655eb5a58bb3c386534f6877a2fe62b9b04da3f",
+    "C-READ/studyService.variant.js": "4430b95dfac998d0ad7050509053e6a7354cad85677a2628bfef8147ba0a01d0",
+    "C-READ/trials.json": "05a0cf58e5f7ea08eb5e459c186fa1ceb12bbc0c4521e3b04651cef74f9dc35d",
+    "C-READ.exit.json": "790b195b218d7beda8349824dc8bd593299408ff1e451963a403f49f38a51f18",
+    "C-READ.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "C-READ.stdout.txt": "937b9b68d5986557ccf294d90fc9a198d48e70c07c48f2ada9f9d8d773942e85",
+    "DESIGN.md": "45908f42b172f0011572fee9f10fcf0b4e8c69a449266fde7e9d0c5d2b39a51c",
+    "GUARD_AND_RACE_NOTES.md": "0411d3c5c18cc25b7ab1a280987d98d63d7555212799c1a37ce23250ce4cade4",
+    "plan.json": "d7190d23313e18d9532003c6a672810b6742b11ef940c374d7f9ee2b774c32b1",
+    "PROTOCOL.md": "d77ae509f2fb1b21f55f5c3860a1104202e3351d068c4284f4ed248dbc16cfe9",
+    "R-WRITE/completion.json": "e08365a4f4644adce4643e5ada8fbbb74db07601c205ce44f94c673d32348086",
+    "R-WRITE/environment.json": "7dc9ba1d26b1bac180bb15a5136271cd2708ca0b789522e7424e52136e7ebbf2",
+    "R-WRITE/events.json": "0c64c49775ce723c5844919a3ae9e159643164d78216b8d3da4245d2cb9fe612",
+    "R-WRITE/studyService.instrumented.js": "13d852d473d359d727a09a7e5020a013b40a217d1c4eaed97221ecd4025297a5",
+    "R-WRITE/studyService.variant.js": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a",
+    "R-WRITE/trials.json": "f4c731bca832136729e357aa2dacb13b16193e124967ca40a1f0673f514fcaf0",
+    "R-WRITE.exit.json": "790b195b218d7beda8349824dc8bd593299408ff1e451963a403f49f38a51f18",
+    "R-WRITE.stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "R-WRITE.stdout.txt": "6cf34dd405b44f32402b1d2ff3e0b91c4beb339f1a9b6295e3e64422a19b105c",
+    "races.cjs": "dcb876fec30cb89f0820d235df8cd0e510ba27250043326ea31ae9e977daae2d",
+    "run-races.cjs": "4d3bb105836a2d22bf4e5e5a076ab2235972b5be6975a43a55a55293f10af63c",
+    "source-lock.json": "f3be6b6c577861130e01caf7d34f2ed798b712eefc218a92202024ff27dc13c8",
+    "variant.cjs": "7a1cbe7bbeb5d99953eb2cbbdeb799786211920769a423896aa8e3e4c06748eb"
+  }
+}

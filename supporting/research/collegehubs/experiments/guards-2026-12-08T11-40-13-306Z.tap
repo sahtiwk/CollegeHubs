@@ -1,0 +1,77 @@
+TAP version 13
+# Subtest: G4: durable rooms, deadline fences, privacy and recovery
+    # Subtest: host-only waiting cancellation is replayable, retained and awards nothing
+    ok 1 - host-only waiting cancellation is replayable, retained and awards nothing
+      ---
+      duration_ms: 288.7537
+      type: 'test'
+      ...
+    # Subtest: start versus cancel has exactly one winner and cannot change a running room
+    ok 2 - start versus cancel has exactly one winner and cannot change a running room
+      ---
+      duration_ms: 133.23
+      type: 'test'
+      ...
+    # Subtest: waiting-only joins, host start, immutable deadline and creation replay
+    ok 3 - waiting-only joins, host start, immutable deadline and creation replay
+      ---
+      duration_ms: 133.8178
+      type: 'test'
+      ...
+    # Subtest: revision CAS, private drafts, early freeze, atomic single close
+    ok 4 - revision CAS, private drafts, early freeze, atomic single close
+      ---
+      duration_ms: 323.1842
+      type: 'test'
+      ...
+    # Subtest: concurrent joins enforce eight slots; foreign/missing-Hub and nonparticipant reads fail
+    ok 5 - concurrent joins enforce eight slots; foreign/missing-Hub and nonparticipant reads fail
+      ---
+      duration_ms: 452.0204
+      type: 'test'
+      ...
+    # Subtest: two tabs cannot overwrite an acknowledged revision; validation and DB timestamp bounds
+    ok 6 - two tabs cannot overwrite an acknowledged revision; validation and DB timestamp bounds
+      ---
+      duration_ms: 157.1515
+      type: 'test'
+      ...
+    # Subtest: save stalled across the deadline rolls back; competing close seals the earlier ack
+    ok 7 - save stalled across the deadline rolls back; competing close seals the earlier ack
+      ---
+      duration_ms: 2495.425
+      type: 'test'
+      ...
+    # Subtest: failed close rolls back the room marker and every solution before retry
+    ok 8 - failed close rolls back the room marker and every solution before retry
+      ---
+      duration_ms: 135.4904
+      type: 'test'
+      ...
+    # Subtest: socket privacy, process-kill recovery, startup and one-second due scanner
+    ok 9 - socket privacy, process-kill recovery, startup and one-second due scanner
+      ---
+      duration_ms: 4841.0088
+      type: 'test'
+      ...
+    1..9
+ok 1 - G4: durable rooms, deadline fences, privacy and recovery
+  ---
+  duration_ms: 11128.5001
+  type: 'test'
+  ...
+# Subtest: G4: monotonic room countdown ignores wall-clock skew and rejects foreign snapshots
+ok 2 - G4: monotonic room countdown ignores wall-clock skew and rejects foreign snapshots
+  ---
+  duration_ms: 4.6912
+  type: 'test'
+  ...
+1..2
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11721.8331

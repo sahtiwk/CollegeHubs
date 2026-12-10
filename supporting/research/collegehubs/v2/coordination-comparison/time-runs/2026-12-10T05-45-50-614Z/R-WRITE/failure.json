@@ -1,0 +1,5 @@
+{
+  "at": "2026-12-10T05:45:52.350Z",
+  "message": "Cannot find module 'mongodb/package.json'\nRequire stack:\n- C:\\socialstream\\research\\collegehubs\\v2\\coordination-comparison\\time-probe.cjs",
+  "stack": "Error: Cannot find module 'mongodb/package.json'\nRequire stack:\n- C:\\socialstream\\research\\collegehubs\\v2\\coordination-comparison\\time-probe.cjs\n    at Module._resolveFilename (node:internal/modules/cjs/loader:1421:15)\n    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)\n    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1064:22)\n    at Module._load (node:internal/modules/cjs/loader:1227:37)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)\n    at Module.require (node:internal/modules/cjs/loader:1504:12)\n    at require (node:internal/modules/helpers:152:16)\n    at C:\\socialstream\\research\\collegehubs\\v2\\coordination-comparison\\time-probe.cjs:40:104\n    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)"
+}

@@ -1,0 +1,103 @@
+{
+  "rawSha256": "57bb89d7003f059b7c49dc46d452fb9766e4eb987e6d7ed7b9189d55d043353b",
+  "trials": 18,
+  "summary": [
+    {
+      "n": 10,
+      "condition": "normal",
+      "trials": 3,
+      "passed": 3,
+      "drainMs": {
+        "min": 1444.7181999999998,
+        "median": 1652.7710999999836,
+        "max": 1894.6790000000037
+      },
+      "maxReadMs": 97.46250000000009,
+      "reads": 54,
+      "readIssues": 0,
+      "readWhilePendingTrials": 3
+    },
+    {
+      "n": 10,
+      "condition": "stalled",
+      "trials": 3,
+      "passed": 3,
+      "drainMs": {
+        "min": 16742.7647,
+        "median": 16802.0156,
+        "max": 16902.2451
+      },
+      "maxReadMs": 55.76260000001639,
+      "reads": 348,
+      "readIssues": 0,
+      "readWhilePendingTrials": 3
+    },
+    {
+      "n": 40,
+      "condition": "normal",
+      "trials": 3,
+      "passed": 3,
+      "drainMs": {
+        "min": 5247.6862,
+        "median": 5255.297200000001,
+        "max": 5357.857799999998
+      },
+      "maxReadMs": 48.199000000000524,
+      "reads": 126,
+      "readIssues": 0,
+      "readWhilePendingTrials": 3
+    },
+    {
+      "n": 40,
+      "condition": "stalled",
+      "trials": 3,
+      "passed": 3,
+      "drainMs": {
+        "min": 15321.977000000014,
+        "median": 15366.271899999992,
+        "max": 20105.674999999996
+      },
+      "maxReadMs": 84.60910000000149,
+      "reads": 358,
+      "readIssues": 0,
+      "readWhilePendingTrials": 3
+    },
+    {
+      "n": 100,
+      "condition": "normal",
+      "trials": 3,
+      "passed": 3,
+      "drainMs": {
+        "min": 12496.732100000001,
+        "median": 12522.554000000004,
+        "max": 13026.597000000009
+      },
+      "maxReadMs": 62.80689999999595,
+      "reads": 272,
+      "readIssues": 0,
+      "readWhilePendingTrials": 3
+    },
+    {
+      "n": 100,
+      "condition": "stalled",
+      "trials": 3,
+      "passed": 3,
+      "drainMs": {
+        "min": 17463.746199999994,
+        "median": 17466.482000000004,
+        "max": 17498.493300000002
+      },
+      "maxReadMs": 61.95200000000477,
+      "reads": 370,
+      "readIssues": 0,
+      "readWhilePendingTrials": 3
+    }
+  ],
+  "issues": [],
+  "limitations": [
+    "One host, synthetic seeded drafts, two real service-acknowledged read targets per trial.",
+    "Reads are low-rate serial probes; timings include polling and host scheduling.",
+    "Stall is a bounded scorer callback delay followed by an exception, not database failover.",
+    "Final fact/event counts are captured database observations, not a complete transaction history."
+  ]
+}

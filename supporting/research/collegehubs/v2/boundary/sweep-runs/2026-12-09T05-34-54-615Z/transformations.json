@@ -1,0 +1,14 @@
+[
+  {
+    "before": "await transaction(async session => {\n    const current = await Solution.findOne(key).session(session);",
+    "after": "await transaction(async session => {\n    await globalThis.__sweepHook(\"attempt\");\n    const current = await Solution.findOne(key).session(session);"
+  },
+  {
+    "before": "    await fence(context, id, session);\n    await Solution.updateOne({ ...key, revision: input.expectedRevision",
+    "after": "    await globalThis.__sweepHook(\"before_first_check\");\n    await fence(context, id, session);\n    await globalThis.__sweepHook(\"after_first_check\");\n    await Solution.updateOne({ ...key, revision: input.expectedRevision"
+  },
+  {
+    "before": "    // A stalled save which crosses the deadline rolls back, even after its first fence.\n    await fence(context, id, session);\n  });\n  return snapshot(claims, id);\n}\nasync function submit",
+    "after": "    await globalThis.__sweepHook(\"after_solution_update\");\n    // A stalled save which crosses the deadline rolls back, even after its first fence.\n    await fence(context, id, session);\n    await globalThis.__sweepHook(\"after_final_check\");\n  });\n  await globalThis.__sweepHook(\"after_transaction_complete\");\n  return snapshot(claims, id);\n}\nasync function submit"
+  }
+]

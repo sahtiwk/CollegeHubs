@@ -1,0 +1,21 @@
+{
+  "node": "v24.12.0",
+  "platform": "win32",
+  "sourceHashes": {
+    "apps/web/src/components/StudyEditor.jsx": "65689bc45f33c67cb6edadda5951d4789f7086d6a7a27751f5fb75c241e18211",
+    "apps/web/src/hooks/useStudyRoom.js": "d5c0ee671ccf2b27ffdf600d3126faf9dcf3e85760755a746605dbe0d62fcdda",
+    "apps/web/src/api.js": "491ca30985cfe6aca6494dbe4ad93f15fc9e9fb573e585ce62f2d925d2147d8b",
+    "apps/web/src/auth/drafts.js": "64aed3d530bba8d567906f5ffb01b6e0d19594a94e1209fee9bdf21d1401e376",
+    "apps/web/src/components/StudyTimer.jsx": "d4fa8f1583ed4ef23ae96e9daaca4864dcac4f57ad8002ef171419cd2d6a576c",
+    "apps/web/vite.config.js": "6534e512a45cb3f286f2453afc9c3b03bc1b031710ff9b0f457c911620929598",
+    "services/core/app.js": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2",
+    "services/core/services/studyService.js": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a",
+    "services/core/services/studyDeadlineService.js": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5",
+    "services/core/realtime/index.js": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708",
+    "services/core/realtime/studyHandlers.js": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01",
+    "package-lock.json": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "harnessHash": "29cb15149de7233917542a95dd56afa2f6afd99c9e8d12eb37e9b7c54eb7fdab",
+  "protocolHash": "f73defe72594ec1ae70c1a84e190e38fac8dbf8a75530549da8aeb98f2e9080e",
+  "command": "node research/collegehubs/v2/browser/run.cjs"
+}

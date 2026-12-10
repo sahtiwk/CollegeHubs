@@ -1,0 +1,25 @@
+{
+  "startedUtc": "2026-12-09T15:59:03.992Z",
+  "command": "node research/collegehubs/v2/boundary/run.cjs",
+  "node": "v24.12.0",
+  "mongoose": "8.24.4",
+  "platform": "win32",
+  "release": "10.0.26300",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+  "logicalCpus": 16,
+  "memory": 16763609088,
+  "gitHead": "2358a9056ab8c25203645540264b0d4feeccdd34",
+  "gitStatus": "M docs/study-rooms.md\n M services/core/index.js\n M services/core/services/nativeFactService.js\n M services/core/services/studyDeadlineService.js\n M services/core/services/studyFactService.js\n M services/core/services/studyService.js\n M tests/guards/study-room.test.js\n?? .hallmark/.gitignore\n?? .hallmark/salt\n?? output/\n?? research/\n?? tmp/",
+  "sourceHashes": {
+    "package.json": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24",
+    "package-lock.json": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1",
+    "services/core/services/studyService.js": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a",
+    "services/core/services/nativeFactService.js": "1144023423a836db2b91a2e8ac503b1119a36ff932a88311ff0c4988e5d67bc1",
+    "services/core/models/StudyRoom.js": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa",
+    "services/core/models/StudySolution.js": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "harnessSha256": "aedd4e969ff3db344b418d1b0bef3f4e1834990eda6f036c9b396e38748e7282",
+  "instrumentedSha256": "cc132103e753af03664dcbb9d2f7b18e3e203bd36f1bd9e57e511fe5ac852417",
+  "protocolSha256": "2615ce9231d99ae58e28b2c794e781452eb914bdee04e31cd05eebb22b29ed1e",
+  "seed": 20261208
+}

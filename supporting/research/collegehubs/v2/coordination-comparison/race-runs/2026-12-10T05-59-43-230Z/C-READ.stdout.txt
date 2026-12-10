@@ -1,0 +1,24 @@
+C-READ-C1-1 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+C-READ-C2-1 schedule reached {"saving":"DRAFT_CONFLICT","closing":"ok","finalClose":"ok"}
+C-READ-C3-1 schedule reached {"saving":"STUDY_CLOSED","closing":"ok","finalClose":"ok"}
+C-READ-C4-1 schedule reached {"saving":"ok","closing":"ok","finalClose":"ok"}
+C-READ-C5-1 schedule reached {"closing":"ok","saving":"STUDY_CLOSED","reading":"ok","finalClose":"ok"}
+C-READ-C6-1 schedule reached {"interrupted":"controlled closure interruption","recovery":"ok","finalClose":"ok"}
+C-READ-C7-1 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+C-READ-C8-1 schedule reached {"suppressedCommit":"ok","older":"ok","newer":"ok","closing":"ok","latestReplay":"ok","supersededReplay":"DRAFT_CONFLICT","finalClose":"ok"}
+C-READ-C1-2 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+C-READ-C2-2 schedule reached {"saving":"DRAFT_CONFLICT","closing":"ok","finalClose":"ok"}
+C-READ-C3-2 schedule reached {"saving":"STUDY_CLOSED","closing":"ok","finalClose":"ok"}
+C-READ-C4-2 schedule reached {"saving":"ok","closing":"ok","finalClose":"ok"}
+C-READ-C5-2 schedule reached {"closing":"ok","saving":"STUDY_CLOSED","reading":"ok","finalClose":"ok"}
+C-READ-C6-2 schedule reached {"interrupted":"controlled closure interruption","recovery":"ok","finalClose":"ok"}
+C-READ-C7-2 schedule reached {"a":"DRAFT_CONFLICT","b":"ok","finalClose":"ok"}
+C-READ-C8-2 schedule reached {"suppressedCommit":"ok","older":"ok","newer":"ok","closing":"ok","latestReplay":"ok","supersededReplay":"DRAFT_CONFLICT","finalClose":"ok"}
+C-READ-C1-3 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+C-READ-C2-3 schedule reached {"saving":"DRAFT_CONFLICT","closing":"ok","finalClose":"ok"}
+C-READ-C3-3 schedule reached {"saving":"STUDY_CLOSED","closing":"ok","finalClose":"ok"}
+C-READ-C4-3 schedule reached {"saving":"ok","closing":"ok","finalClose":"ok"}
+C-READ-C5-3 schedule reached {"closing":"ok","saving":"STUDY_CLOSED","reading":"ok","finalClose":"ok"}
+C-READ-C6-3 schedule reached {"interrupted":"controlled closure interruption","recovery":"ok","finalClose":"ok"}
+C-READ-C7-3 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+C-READ-C8-3 schedule reached {"suppressedCommit":"ok","older":"ok","newer":"ok","closing":"ok","latestReplay":"ok","supersededReplay":"DRAFT_CONFLICT","finalClose":"ok"}

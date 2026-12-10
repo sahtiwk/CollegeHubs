@@ -1,0 +1,13 @@
+{
+  "dateLocal": "2026-12-10",
+  "initialArchiveSha256": "1cc31cc4e3456e116985d0d500cac807fe3e6cdc61d33bcb30f52270f7450f41",
+  "installCommand": "npm ci --ignore-scripts --no-audit --no-fund",
+  "installedPackages": 332,
+  "guardCommand": "node --test --test-reporter=tap tests/guards/study-room.test.js",
+  "guardChecks": 11,
+  "sweepCommand": "node research/collegehubs/v2/boundary/sweep.cjs",
+  "trials": 30,
+  "accepted": 21,
+  "issues": [],
+  "scope": "Fresh extraction and fresh node_modules on the same host; existing MongoDB binary cache may be reused; no full browser replay or all-workload rerun."
+}

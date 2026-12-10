@@ -1,0 +1,300 @@
+{
+  "run": "2026-12-09T05-34-54-615Z",
+  "rawSha256": "3987066e700ff80a9352d3aae99d9b99ccfaa82d8fbbf4cb07056ee02bfc1c10",
+  "trials": 30,
+  "events": 432,
+  "conditions": [
+    {
+      "position": "after_final_check",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_final_check",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_first_check",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_first_check",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 0,
+      "exactAcknowledgements": 0,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_solution_update",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_solution_update",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 0,
+      "exactAcknowledgements": 0,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_transaction_complete",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_transaction_complete",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "before_first_check",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "before_first_check",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 0,
+      "exactAcknowledgements": 0,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "issues": [],
+  "limitations": [
+    "In-memory hook intervention, not unmodified production timing.",
+    "Final admission check precedes commit; a later commit or response alone is not a contract violation.",
+    "Thirty selected schedules do not exhaust concurrent executions."
+  ]
+}
+{
+  "run": "2026-12-09T10-42-15-767Z",
+  "rawSha256": "65171acdec40686fab9480ab025564e262e9de40ee3920befcc9ca8e6400d61b",
+  "trials": 30,
+  "events": 432,
+  "conditions": [
+    {
+      "position": "after_final_check",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_final_check",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_first_check",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_first_check",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 0,
+      "exactAcknowledgements": 0,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_solution_update",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_solution_update",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 0,
+      "exactAcknowledgements": 0,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_transaction_complete",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "after_transaction_complete",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "before_first_check",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "exactAcknowledgements": 3,
+      "errors": {},
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "position": "before_first_check",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 0,
+      "exactAcknowledgements": 0,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "injections": [
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "issues": [],
+  "limitations": [
+    "In-memory hook intervention, not unmodified production timing.",
+    "Final admission check precedes commit; a later commit or response alone is not a contract violation.",
+    "Thirty selected schedules do not exhaust concurrent executions."
+  ]
+}

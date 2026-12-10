@@ -1,0 +1,426 @@
+{
+  "run": "2026-12-09T16-06-26-713Z",
+  "rawSha256": "c79b1d832bb5beacf86371352604e28807f668af6d05c9fcf4a5705ee8b206c2",
+  "completion": {
+    "completedUtc": "2026-12-09T16:07:58.942Z",
+    "completed": true,
+    "checks": 258,
+    "passed": 258,
+    "failed": 0
+  },
+  "actualCounts": {
+    "scannerTrials": 12,
+    "responseLossTrials": 30,
+    "authorizationRows": 192
+  },
+  "expectedCounts": {
+    "scannerTrials": 12,
+    "responseLossTrials": 30,
+    "authorizationRows": 192
+  },
+  "recordedChecks": 258,
+  "recordedFailedChecks": [],
+  "scanner": [
+    {
+      "scenario": "scanner_backlog",
+      "count": 1,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 1,
+        "min": 1015,
+        "median": 1015,
+        "max": 1015
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 1,
+        "min": 1085,
+        "median": 1085,
+        "max": 1085
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 100,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 100,
+        "min": 991,
+        "median": 1496.0,
+        "max": 1853
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 100,
+        "min": 1046,
+        "median": 1514.0,
+        "max": 1892
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 125,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 941,
+        "median": 1533,
+        "max": 2126
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 979,
+        "median": 1573,
+        "max": 2164
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 1,
+      "repeat": 2,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 1,
+        "min": 735,
+        "median": 735,
+        "max": 735
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 1,
+        "min": 788,
+        "median": 788,
+        "max": 788
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 100,
+      "repeat": 2,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 100,
+        "min": 102,
+        "median": 678.0,
+        "max": 1056
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 100,
+        "min": 142,
+        "median": 710.0,
+        "max": 1091
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 125,
+      "repeat": 2,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 991,
+        "median": 1787,
+        "max": 3211
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 1079,
+        "median": 1810,
+        "max": 3246
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 1,
+      "repeat": 3,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 1,
+        "min": 852,
+        "median": 852,
+        "max": 852
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 1,
+        "min": 889,
+        "median": 889,
+        "max": 889
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 100,
+      "repeat": 3,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 100,
+        "min": 40,
+        "median": 571.5,
+        "max": 990
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 100,
+        "min": 82,
+        "median": 597.0,
+        "max": 1021
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 125,
+      "repeat": 3,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 878,
+        "median": 1518,
+        "max": 2164
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 932,
+        "median": 1553,
+        "max": 2185
+      }
+    },
+    {
+      "scenario": "restart_backlog",
+      "count": 125,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 1002,
+        "median": 1852,
+        "max": 3282
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 1053,
+        "median": 1865,
+        "max": 3304
+      }
+    },
+    {
+      "scenario": "restart_backlog",
+      "count": 125,
+      "repeat": 2,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 899,
+        "median": 1588,
+        "max": 3185
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 946,
+        "median": 1604,
+        "max": 3201
+      }
+    },
+    {
+      "scenario": "restart_backlog",
+      "count": 125,
+      "repeat": 3,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 1040,
+        "median": 1876,
+        "max": 3291
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 1089,
+        "median": 1902,
+        "max": 3334
+      }
+    }
+  ],
+  "responseLoss": [
+    {
+      "kind": "before_expiry",
+      "repeat": 1,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 1,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 1,
+      "passed": true
+    },
+    {
+      "kind": "before_expiry",
+      "repeat": 2,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 2,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 2,
+      "passed": true
+    },
+    {
+      "kind": "before_expiry",
+      "repeat": 3,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 3,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 3,
+      "passed": true
+    },
+    {
+      "kind": "before_expiry",
+      "repeat": 4,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 4,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 4,
+      "passed": true
+    },
+    {
+      "kind": "before_expiry",
+      "repeat": 5,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 5,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 5,
+      "passed": true
+    },
+    {
+      "kind": "before_expiry",
+      "repeat": 6,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 6,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 6,
+      "passed": true
+    },
+    {
+      "kind": "before_expiry",
+      "repeat": 7,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 7,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 7,
+      "passed": true
+    },
+    {
+      "kind": "before_expiry",
+      "repeat": 8,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 8,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 8,
+      "passed": true
+    },
+    {
+      "kind": "before_expiry",
+      "repeat": 9,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 9,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 9,
+      "passed": true
+    },
+    {
+      "kind": "before_expiry",
+      "repeat": 10,
+      "passed": true
+    },
+    {
+      "kind": "after_closure",
+      "repeat": 10,
+      "passed": true
+    },
+    {
+      "kind": "after_new_revision",
+      "repeat": 10,
+      "passed": true
+    }
+  ],
+  "authorizationPassed": 192,
+  "independentAnalysisIssues": [],
+  "limits": [
+    "Synthetic local fixture and minimal actual Core composition; no browser UI measurement.",
+    "Scanner hashes are captured boolean comparisons; source text is not in observation rows and is not independently rehashed here.",
+    "Socket matrix records do not include entire responses; passing members rely partly on capture-time room and transport validation.",
+    "Revocation outcomes are retained in raw observations and recorded checks; finite cases do not prove exhaustive access control.",
+    "First-observation delays are upper bounds, including polling and startup left-censoring; closedAt is not commit visibility time."
+  ]
+}

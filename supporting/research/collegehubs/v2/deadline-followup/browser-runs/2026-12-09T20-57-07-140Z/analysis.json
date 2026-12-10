@@ -1,0 +1,15 @@
+{
+  "rawSha256": "bcf2d18589b137219a15e6644f71c3fbb4494cd2471ee0437e1195b1fdb4b1e1",
+  "trials": 3,
+  "refusals": {
+    "STUDY_CLOSED": 3
+  },
+  "useSavedAvailableAfterReload": 0,
+  "issues": [],
+  "limits": [
+    "Browser/server deadline disagreement is deliberately induced.",
+    "Actual UI and HTTP tested on Vite, not production build.",
+    "Action absence/readOnly are capture-time assertions; text and draft cache are independently inspected.",
+    "Same-tab reload only; no cross-device or long-term browser-storage guarantee."
+  ]
+}

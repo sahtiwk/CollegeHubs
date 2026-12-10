@@ -1,0 +1,1999 @@
+{
+  "checkedFiles": 332,
+  "mismatches": [],
+  "scope": "All non-research/non-manuscript package files except the top-level prose replay guide, plus the executed sweep harness. Final runtime bytes match the tested extraction.",
+  "checks": [
+    {
+      "path": "LICENSE",
+      "finalSha256": "50cc29be362768b10d29a23a965367640a89885308c17e35afd88bdf9c225a16",
+      "testedExtractionSha256": "50cc29be362768b10d29a23a965367640a89885308c17e35afd88bdf9c225a16",
+      "match": true
+    },
+    {
+      "path": "apps/web/package.json",
+      "finalSha256": "8da9248311c03fae9f567c7c60e7db5881ee3eeaa6350c572bf7dc43411234fa",
+      "testedExtractionSha256": "8da9248311c03fae9f567c7c60e7db5881ee3eeaa6350c572bf7dc43411234fa",
+      "match": true
+    },
+    {
+      "path": "apps/web/src/realtime/study.js",
+      "finalSha256": "e2a7e9c4c2421ae4b003647d0adbd59ffd74955221ffdbe4b7b364f315c91d0b",
+      "testedExtractionSha256": "e2a7e9c4c2421ae4b003647d0adbd59ffd74955221ffdbe4b7b364f315c91d0b",
+      "match": true
+    },
+    {
+      "path": "baseline/LICENSE",
+      "finalSha256": "50cc29be362768b10d29a23a965367640a89885308c17e35afd88bdf9c225a16",
+      "testedExtractionSha256": "50cc29be362768b10d29a23a965367640a89885308c17e35afd88bdf9c225a16",
+      "match": true
+    },
+    {
+      "path": "baseline/apps/web/package.json",
+      "finalSha256": "8da9248311c03fae9f567c7c60e7db5881ee3eeaa6350c572bf7dc43411234fa",
+      "testedExtractionSha256": "8da9248311c03fae9f567c7c60e7db5881ee3eeaa6350c572bf7dc43411234fa",
+      "match": true
+    },
+    {
+      "path": "baseline/apps/web/src/realtime/study.js",
+      "finalSha256": "e2a7e9c4c2421ae4b003647d0adbd59ffd74955221ffdbe4b7b364f315c91d0b",
+      "testedExtractionSha256": "e2a7e9c4c2421ae4b003647d0adbd59ffd74955221ffdbe4b7b364f315c91d0b",
+      "match": true
+    },
+    {
+      "path": "baseline/package-lock.json",
+      "finalSha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1",
+      "testedExtractionSha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1",
+      "match": true
+    },
+    {
+      "path": "baseline/package.json",
+      "finalSha256": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24",
+      "testedExtractionSha256": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/arcade-daily.cjs",
+      "finalSha256": "fabe4a91570d17fba7547faeffd34791c6f3fbadc22df49ec36f29c65d95468b",
+      "testedExtractionSha256": "fabe4a91570d17fba7547faeffd34791c6f3fbadc22df49ec36f29c65d95468b",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/arcade-games.json",
+      "finalSha256": "f3e60c05c34d1d2f71f070d4785d1ece53f3ffc4475e4db23ce784919f25d5c9",
+      "testedExtractionSha256": "f3e60c05c34d1d2f71f070d4785d1ece53f3ffc4475e4db23ce784919f25d5c9",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/channel.cjs",
+      "finalSha256": "b26a5eddfff46cdab631fbe61357df2949bb311490392fb265bd254b790b9d31",
+      "testedExtractionSha256": "b26a5eddfff46cdab631fbe61357df2949bb311490392fb265bd254b790b9d31",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/day-policy.cjs",
+      "finalSha256": "e06a765ad38e1452e9cf0df15a03dc2d10b70dd4c792014587572c66082367ac",
+      "testedExtractionSha256": "e06a765ad38e1452e9cf0df15a03dc2d10b70dd4c792014587572c66082367ac",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/delivery-policy.cjs",
+      "finalSha256": "57be3d57cc50e2d326ab61a82c52c7cff277b3359166bd57c9f73b96d4d6ff60",
+      "testedExtractionSha256": "57be3d57cc50e2d326ab61a82c52c7cff277b3359166bd57c9f73b96d4d6ff60",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/feedback-stream.cjs",
+      "finalSha256": "5e86eead1685adb6d1b967f81684816660d3c63ec20119db61651259224b32a5",
+      "testedExtractionSha256": "5e86eead1685adb6d1b967f81684816660d3c63ec20119db61651259224b32a5",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/inference.cjs",
+      "finalSha256": "0ae1210e703a78ae7d264f1e639d8868bccd28dbbadabcf17eeb23af9bb3900f",
+      "testedExtractionSha256": "0ae1210e703a78ae7d264f1e639d8868bccd28dbbadabcf17eeb23af9bb3900f",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/learn-curricula.json",
+      "finalSha256": "a20f2861afc850116fe0598b4775a4aadd37d5607b970d5880dcfc510f0022e2",
+      "testedExtractionSha256": "a20f2861afc850116fe0598b4775a4aadd37d5607b970d5880dcfc510f0022e2",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/learn-topics.cjs",
+      "finalSha256": "22aa57f5096a2423257d36ea6307a18ecc7ba2d30e76f84f2f80272b80731b56",
+      "testedExtractionSha256": "22aa57f5096a2423257d36ea6307a18ecc7ba2d30e76f84f2f80272b80731b56",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/module-events.schema.json",
+      "finalSha256": "df79822e3a0d5e89f1845d82771fc52047c75c4aed70351ca896555ecc4ad75d",
+      "testedExtractionSha256": "df79822e3a0d5e89f1845d82771fc52047c75c4aed70351ca896555ecc4ad75d",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/module-principal.schema.json",
+      "finalSha256": "e5c22bcefd1ae5309b973fd734a491478a5a9d0c283207bc44a11154c024e601",
+      "testedExtractionSha256": "e5c22bcefd1ae5309b973fd734a491478a5a9d0c283207bc44a11154c024e601",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/module-read.cjs",
+      "finalSha256": "8359ff26004a99ead7ac9b2c8430363e9a0bf6b71c93612821c43588b2fdf2a8",
+      "testedExtractionSha256": "8359ff26004a99ead7ac9b2c8430363e9a0bf6b71c93612821c43588b2fdf2a8",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/module-session.cjs",
+      "finalSha256": "9a7bcd440278dc96cf015fa4482eedcef3020279831d399b498247a996a90690",
+      "testedExtractionSha256": "9a7bcd440278dc96cf015fa4482eedcef3020279831d399b498247a996a90690",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/module-token.cjs",
+      "finalSha256": "b0b3e2d68db5e57396a6baee87d672d3f338a1e49e4cc8af70bc8615b3c3b34f",
+      "testedExtractionSha256": "b0b3e2d68db5e57396a6baee87d672d3f338a1e49e4cc8af70bc8615b3c3b34f",
+      "match": true
+    },
+    {
+      "path": "baseline/packages/contracts/package.json",
+      "finalSha256": "41dd5ed123767ce8d4804ee4909198498c598f0b1703b8f2aa14577a07773af9",
+      "testedExtractionSha256": "41dd5ed123767ce8d4804ee4909198498c598f0b1703b8f2aa14577a07773af9",
+      "match": true
+    },
+    {
+      "path": "baseline/services/arcade/package.json",
+      "finalSha256": "4b967549c0d378114f12aa271304247ee73ca9ed87a2d15c68930ff5fa00b28e",
+      "testedExtractionSha256": "4b967549c0d378114f12aa271304247ee73ca9ed87a2d15c68930ff5fa00b28e",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/app.js",
+      "finalSha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2",
+      "testedExtractionSha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/achievements.js",
+      "finalSha256": "9d150ce43149cc7a94a49252a0b6ce9c22f0f3f9163c5531b9b2d80e306d75bf",
+      "testedExtractionSha256": "9d150ce43149cc7a94a49252a0b6ce9c22f0f3f9163c5531b9b2d80e306d75bf",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.arcade.v1.json",
+      "finalSha256": "329ecd3ea492920eb79f1b142762ff692c1984d6cdaa551ba1f1727f2ee5b1d5",
+      "testedExtractionSha256": "329ecd3ea492920eb79f1b142762ff692c1984d6cdaa551ba1f1727f2ee5b1d5",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.arcade.v2.json",
+      "finalSha256": "b9d9d17ac1f2ef21c1e73290f45ede28ca389ea0e32ea720ddd0b357fc8a00e9",
+      "testedExtractionSha256": "b9d9d17ac1f2ef21c1e73290f45ede28ca389ea0e32ea720ddd0b357fc8a00e9",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.arcade.v3.json",
+      "finalSha256": "5cdd9de0d9fd9a990bcbb8a867f917089c4be6159d6e709073cda3a61436fac9",
+      "testedExtractionSha256": "5cdd9de0d9fd9a990bcbb8a867f917089c4be6159d6e709073cda3a61436fac9",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.arcade.v4.json",
+      "finalSha256": "7baaf7814b6b40df978cc1f059e082b8b112099f3de3e87a8fad77d0c196abfc",
+      "testedExtractionSha256": "7baaf7814b6b40df978cc1f059e082b8b112099f3de3e87a8fad77d0c196abfc",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.arcade.v5.json",
+      "finalSha256": "8984562b71b0552400e98f75128703d0b8426c82602f0430ab35cf3af72fdc86",
+      "testedExtractionSha256": "8984562b71b0552400e98f75128703d0b8426c82602f0430ab35cf3af72fdc86",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.future.v1.json",
+      "finalSha256": "794944f9703111641cd483b4efedc9eb3003305cffda07180452fef8ceb938e3",
+      "testedExtractionSha256": "794944f9703111641cd483b4efedc9eb3003305cffda07180452fef8ceb938e3",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.interview.v1.json",
+      "finalSha256": "0d7e0b5022c6328b606ca68ddb773700f4397931988c1fa2981210253b299426",
+      "testedExtractionSha256": "0d7e0b5022c6328b606ca68ddb773700f4397931988c1fa2981210253b299426",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.learn.paths.v1.json",
+      "finalSha256": "67a56b183119e709b61fa7679a8fac347e99d9c8924917de31dbb3e21bd45a08",
+      "testedExtractionSha256": "67a56b183119e709b61fa7679a8fac347e99d9c8924917de31dbb3e21bd45a08",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.learn.v1.json",
+      "finalSha256": "cf2824cb9394c83ef1498929bea858bc75e0ecccd69f9519c67cfc8f048b2474",
+      "testedExtractionSha256": "cf2824cb9394c83ef1498929bea858bc75e0ecccd69f9519c67cfc8f048b2474",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.learn.v2.json",
+      "finalSha256": "824730b43b4116756c7fb2fa63c6b84e90dbf5e755f4307e43588eb663fe3028",
+      "testedExtractionSha256": "824730b43b4116756c7fb2fa63c6b84e90dbf5e755f4307e43588eb663fe3028",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auraRules.v1.json",
+      "finalSha256": "35e8073eedbdc6a99727d388719b7a619c7b8f6dece0d4ad7ee6159d7acbb91a",
+      "testedExtractionSha256": "35e8073eedbdc6a99727d388719b7a619c7b8f6dece0d4ad7ee6159d7acbb91a",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/auth.js",
+      "finalSha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615",
+      "testedExtractionSha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/calendar.seed.json",
+      "finalSha256": "48ac496cf16e4ca989c1a1b82b3855957d98fac03cf8ecbd4c4555fddd99d9bf",
+      "testedExtractionSha256": "48ac496cf16e4ca989c1a1b82b3855957d98fac03cf8ecbd4c4555fddd99d9bf",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/calendarPolicy.js",
+      "finalSha256": "3a9ce72b40992d2c527f62cbdabaadefd682e5e3a1dfe26467bb4bc861d5bc3a",
+      "testedExtractionSha256": "3a9ce72b40992d2c527f62cbdabaadefd682e5e3a1dfe26467bb4bc861d5bc3a",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/calendars/cvr-iv-btech-2026-27.json",
+      "finalSha256": "14dbd3c71c13a5a9ee48e1cc8f3c1745d7aa76ee7395b66a03af3d6eab2d27b8",
+      "testedExtractionSha256": "14dbd3c71c13a5a9ee48e1cc8f3c1745d7aa76ee7395b66a03af3d6eab2d27b8",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/collegeRegistry.js",
+      "finalSha256": "d55ed863a2bbf7b495b9abc7da08775d8691d33ec0f8d1499dc51e71a77fb5b5",
+      "testedExtractionSha256": "d55ed863a2bbf7b495b9abc7da08775d8691d33ec0f8d1499dc51e71a77fb5b5",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/colleges.seed.json",
+      "finalSha256": "b86f91faa0498099dae2a003032d5e862ff2d40b5e512a1ef0d514758fcbb437",
+      "testedExtractionSha256": "b86f91faa0498099dae2a003032d5e862ff2d40b5e512a1ef0d514758fcbb437",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/externalBonus.js",
+      "finalSha256": "d83e147de6f29224bb0b2b6a954865e917a6d97bacf16c785b1c82bca275a4f9",
+      "testedExtractionSha256": "d83e147de6f29224bb0b2b6a954865e917a6d97bacf16c785b1c82bca275a4f9",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/externalProviders.js",
+      "finalSha256": "d0789c4370877972f5be8caadf38eda4e8225491088c6888cb9961df639501cf",
+      "testedExtractionSha256": "d0789c4370877972f5be8caadf38eda4e8225491088c6888cb9961df639501cf",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/modules.js",
+      "finalSha256": "809feb97b4ffba5e074adb213871f990114f5858da25cfd0664209099faaa336",
+      "testedExtractionSha256": "809feb97b4ffba5e074adb213871f990114f5858da25cfd0664209099faaa336",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/config/problems.seed.json",
+      "finalSha256": "418a4b754bac9b8fb4718b04580a6a3ff2198e2c1d3fc25c16d3bd6a43cc0655",
+      "testedExtractionSha256": "418a4b754bac9b8fb4718b04580a6a3ff2198e2c1d3fc25c16d3bd6a43cc0655",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/index.js",
+      "finalSha256": "743ba6ea8a71dc32416f53eb2a7bbea3efef6fa1c1f38a868de7572893778917",
+      "testedExtractionSha256": "743ba6ea8a71dc32416f53eb2a7bbea3efef6fa1c1f38a868de7572893778917",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/integrations/clist.js",
+      "finalSha256": "291c5ab9fb2df81addbfdbe229d349d8e1d2fc03dcf05f867ea5636a03ae1668",
+      "testedExtractionSha256": "291c5ab9fb2df81addbfdbe229d349d8e1d2fc03dcf05f867ea5636a03ae1668",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/integrations/codeforces.js",
+      "finalSha256": "0e0ff8b02f182d3135f6f376536948bbe034e868c665207c8579f6b2ef503af8",
+      "testedExtractionSha256": "0e0ff8b02f182d3135f6f376536948bbe034e868c665207c8579f6b2ef503af8",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/integrations/codeforcesStats.js",
+      "finalSha256": "9e5aa37da965db5e1425a3bc4b397a020c2266d45e90259b983b8d3c0dacc34c",
+      "testedExtractionSha256": "9e5aa37da965db5e1425a3bc4b397a020c2266d45e90259b983b8d3c0dacc34c",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/middleware/auth.js",
+      "finalSha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c",
+      "testedExtractionSha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/middleware/authRateLimit.js",
+      "finalSha256": "86a8014010abc11afab37d638508633c26bc571a2683ff81e01c46b444e07b8e",
+      "testedExtractionSha256": "86a8014010abc11afab37d638508633c26bc571a2683ff81e01c46b444e07b8e",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/middleware/serviceAuth.js",
+      "finalSha256": "38e809ec9224ca152b9a253f5f5f58d9a1829226bc4d12e83118143fa2911472",
+      "testedExtractionSha256": "38e809ec9224ca152b9a253f5f5f58d9a1829226bc4d12e83118143fa2911472",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/migrations/0001_baseline.js",
+      "finalSha256": "660a4e559268c4856ee596e362007481d31288fc68be38942e36bbfa1fc0ec6d",
+      "testedExtractionSha256": "660a4e559268c4856ee596e362007481d31288fc68be38942e36bbfa1fc0ec6d",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/migrations/0002_membership_notice.js",
+      "finalSha256": "cced8a78692fbd3ef414994b6ed2e5e5612b1079b0c53748340bef3c7da55e9e",
+      "testedExtractionSha256": "cced8a78692fbd3ef414994b6ed2e5e5612b1079b0c53748340bef3c7da55e9e",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/migrations/0003_core_sessions.js",
+      "finalSha256": "43bd94758d09974a282ae4fa8cdb40f1db3d5586ffe6c3c1ee2fb60647bed7f3",
+      "testedExtractionSha256": "43bd94758d09974a282ae4fa8cdb40f1db3d5586ffe6c3c1ee2fb60647bed7f3",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/migrations/0004_achievements.js",
+      "finalSha256": "0e2eb25072649e065f2c026c7534a08f62e5dc1deddc11037f0c5d16355b4af2",
+      "testedExtractionSha256": "0e2eb25072649e065f2c026c7534a08f62e5dc1deddc11037f0c5d16355b4af2",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/migrations/runner.js",
+      "finalSha256": "6285fb2c1e412732bf880957837a35ad1d24fc120b040db25f5aebcb131ea93a",
+      "testedExtractionSha256": "6285fb2c1e412732bf880957837a35ad1d24fc120b040db25f5aebcb131ea93a",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/AchievementAward.js",
+      "finalSha256": "53fd7f056f5b304614dae68d5b30ae0cfcb33102fdf3ce8803b857bd2e74993c",
+      "testedExtractionSha256": "53fd7f056f5b304614dae68d5b30ae0cfcb33102fdf3ce8803b857bd2e74993c",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/AuraBalance.js",
+      "finalSha256": "1696241bcfc7c5a60c339cebfbb5cff952d365ec3913d15432e26e09816849a8",
+      "testedExtractionSha256": "1696241bcfc7c5a60c339cebfbb5cff952d365ec3913d15432e26e09816849a8",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/AuraDayCounter.js",
+      "finalSha256": "f2f2dddb7695ce206ea78d85d42ae08e4f3d8a4f703bc229f03857713f59f0df",
+      "testedExtractionSha256": "f2f2dddb7695ce206ea78d85d42ae08e4f3d8a4f703bc229f03857713f59f0df",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/AuraEvent.js",
+      "finalSha256": "320c03e6bc273fa11a38c53c97859204d6cbc79b2b4d596b729a0343f2381374",
+      "testedExtractionSha256": "320c03e6bc273fa11a38c53c97859204d6cbc79b2b4d596b729a0343f2381374",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/AuraRuleSet.js",
+      "finalSha256": "280dc1f8d4ef408e55dad346918111f4726b49b8dda0a8da99b3cdaa1a1f58c3",
+      "testedExtractionSha256": "280dc1f8d4ef408e55dad346918111f4726b49b8dda0a8da99b3cdaa1a1f58c3",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/AuthSession.js",
+      "finalSha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f",
+      "testedExtractionSha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/AuthThrottle.js",
+      "finalSha256": "e4355f8fbfbe00d6b7dad301817c82fce1e4086661178280098d0e7804f5498f",
+      "testedExtractionSha256": "e4355f8fbfbe00d6b7dad301817c82fce1e4086661178280098d0e7804f5498f",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/CalendarEvent.js",
+      "finalSha256": "687306165a3e393f61e29792944b3d81ccb23d63a4f8fe41dc172534416a3e57",
+      "testedExtractionSha256": "687306165a3e393f61e29792944b3d81ccb23d63a4f8fe41dc172534416a3e57",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/Channel.js",
+      "finalSha256": "af4d5093e222adf2bbe1b60cabc51bd8332e06b0c68ab9a1b5557582c1fd7180",
+      "testedExtractionSha256": "af4d5093e222adf2bbe1b60cabc51bd8332e06b0c68ab9a1b5557582c1fd7180",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/College.js",
+      "finalSha256": "bbb9dde627c99f3eba5e3afc15623cb25cc1f0c2ad590f52c0acb2df6e96c903",
+      "testedExtractionSha256": "bbb9dde627c99f3eba5e3afc15623cb25cc1f0c2ad590f52c0acb2df6e96c903",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/Contest.js",
+      "finalSha256": "6b20bb25d2ba14b286668f3cde059dae6188f37ca4d1d238c020ee7990fc5553",
+      "testedExtractionSha256": "6b20bb25d2ba14b286668f3cde059dae6188f37ca4d1d238c020ee7990fc5553",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/DailyActivity.js",
+      "finalSha256": "068303db0a62959e579aa7695b441866feaa56c2801a31d07568051b1c4dc822",
+      "testedExtractionSha256": "068303db0a62959e579aa7695b441866feaa56c2801a31d07568051b1c4dc822",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/ExternalAccount.js",
+      "finalSha256": "4b344d18415c03fb69b7dafbd82c46900d2ca2cabb78fb42ba5f7da789707c51",
+      "testedExtractionSha256": "4b344d18415c03fb69b7dafbd82c46900d2ca2cabb78fb42ba5f7da789707c51",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/ExternalSnapshot.js",
+      "finalSha256": "f27ee751b9eddef96649917ee1895786f0f77c1d3bc97f7f254fdfe17f596ca7",
+      "testedExtractionSha256": "f27ee751b9eddef96649917ee1895786f0f77c1d3bc97f7f254fdfe17f596ca7",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/GoogleCalendarConnection.js",
+      "finalSha256": "e18bb0ae40028f997de6dbf9976376508f767b4e73a6a39e1a55847c6f4d67b7",
+      "testedExtractionSha256": "e18bb0ae40028f997de6dbf9976376508f767b4e73a6a39e1a55847c6f4d67b7",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/Hub.js",
+      "finalSha256": "c041c200a0edcfc12c227ceafc78b4b37af0d1cad8acca81e5c81e0d5bc617e1",
+      "testedExtractionSha256": "c041c200a0edcfc12c227ceafc78b4b37af0d1cad8acca81e5c81e0d5bc617e1",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/Message.js",
+      "finalSha256": "c05d25489a4df497d2466b07c3437399361329bc0b644801bba4ef11b7bc040f",
+      "testedExtractionSha256": "c05d25489a4df497d2466b07c3437399361329bc0b644801bba4ef11b7bc040f",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/MigrationCheckpoint.js",
+      "finalSha256": "ea1eb765fad9cb2e805b617c8666f935fc64929481970bceda67a3997180eba1",
+      "testedExtractionSha256": "ea1eb765fad9cb2e805b617c8666f935fc64929481970bceda67a3997180eba1",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/ModuleGrant.js",
+      "finalSha256": "2ed8bfb49cab6cdd88da816e4c64722ffeff0b3aff53d45e81183af4417ea7cd",
+      "testedExtractionSha256": "2ed8bfb49cab6cdd88da816e4c64722ffeff0b3aff53d45e81183af4417ea7cd",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/NativeFact.js",
+      "finalSha256": "5fd74bca5a860b48bc70e9dae3c4b8d422c3fa8d292327ab4333bb3242546dc8",
+      "testedExtractionSha256": "5fd74bca5a860b48bc70e9dae3c4b8d422c3fa8d292327ab4333bb3242546dc8",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/PasswordReset.js",
+      "finalSha256": "9b80d77e31d7f472de5cc6b6ca4087039ad7f2e7d594c76e663588a6427ad48d",
+      "testedExtractionSha256": "9b80d77e31d7f472de5cc6b6ca4087039ad7f2e7d594c76e663588a6427ad48d",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/PeerReview.js",
+      "finalSha256": "dd44ab51e8d6c90e511113a7253424529c46f6d879a7bbdc2f5139fbc6650381",
+      "testedExtractionSha256": "dd44ab51e8d6c90e511113a7253424529c46f6d879a7bbdc2f5139fbc6650381",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/Post.js",
+      "finalSha256": "21b5c3fcab71edddc4fe23f5022d35bed7f4f6d2901e1a898ef00f264b5847fa",
+      "testedExtractionSha256": "21b5c3fcab71edddc4fe23f5022d35bed7f4f6d2901e1a898ef00f264b5847fa",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/Problem.js",
+      "finalSha256": "2212403f462e38fda8fd822638e93ae448e41a138eab2fc4f1ffa1e335f95d10",
+      "testedExtractionSha256": "2212403f462e38fda8fd822638e93ae448e41a138eab2fc4f1ffa1e335f95d10",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/ProviderRequestLease.js",
+      "finalSha256": "edf7249cc3b5b65e0f4c218cfa13adfc43b4a2acc918d625c25288d2f3d6867c",
+      "testedExtractionSha256": "edf7249cc3b5b65e0f4c218cfa13adfc43b4a2acc918d625c25288d2f3d6867c",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/ReconciliationLease.js",
+      "finalSha256": "3a7032b108cebd4f06b8102ee6d92379dada227b8fd520c97d7526c7b1d6d236",
+      "testedExtractionSha256": "3a7032b108cebd4f06b8102ee6d92379dada227b8fd520c97d7526c7b1d6d236",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/ServiceCredential.js",
+      "finalSha256": "62362886526d44af74a92fad7adf92712421c4ddaee2602aa3a0733aab521ab2",
+      "testedExtractionSha256": "62362886526d44af74a92fad7adf92712421c4ddaee2602aa3a0733aab521ab2",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/StudyRoom.js",
+      "finalSha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa",
+      "testedExtractionSha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/StudySolution.js",
+      "finalSha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27",
+      "testedExtractionSha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/User.js",
+      "finalSha256": "9eb5c534558172dc615ae5d0796e49ef20f7b5d7b56817d18dc40f3c09a34798",
+      "testedExtractionSha256": "9eb5c534558172dc615ae5d0796e49ef20f7b5d7b56817d18dc40f3c09a34798",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/models/VerificationChallenge.js",
+      "finalSha256": "7ea76dc0aa53f6e5c579ce97c3cd01469b9fb2f39b6d585222a80d03d816374b",
+      "testedExtractionSha256": "7ea76dc0aa53f6e5c579ce97c3cd01469b9fb2f39b6d585222a80d03d816374b",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/package.json",
+      "finalSha256": "347b9e6573ac325ea49d5ddb3d3d1e1d0470f9ad520b300bd21437c048b313ab",
+      "testedExtractionSha256": "347b9e6573ac325ea49d5ddb3d3d1e1d0470f9ad520b300bd21437c048b313ab",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/realtime/channelHandlers.js",
+      "finalSha256": "9da9f92680853a6b19bbe518b1a6185194149ff14d9fa448c16f18e95ef200e1",
+      "testedExtractionSha256": "9da9f92680853a6b19bbe518b1a6185194149ff14d9fa448c16f18e95ef200e1",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/realtime/index.js",
+      "finalSha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708",
+      "testedExtractionSha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/realtime/studyHandlers.js",
+      "finalSha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01",
+      "testedExtractionSha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/auraEventRoutes.js",
+      "finalSha256": "5768fc8b36b769e5af0e3f0877a54492241d4538d83e54f012c1bfa4414924dd",
+      "testedExtractionSha256": "5768fc8b36b769e5af0e3f0877a54492241d4538d83e54f012c1bfa4414924dd",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/auraRoutes.js",
+      "finalSha256": "e628204e2c8db2f894967ce8635cd4591888ed877e98ab662974bedf55ce9069",
+      "testedExtractionSha256": "e628204e2c8db2f894967ce8635cd4591888ed877e98ab662974bedf55ce9069",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/authRoutes.js",
+      "finalSha256": "672691d566c1117aea61ee5830a51dfc1ed7633da4c98c5f5cac779fdac1d9fa",
+      "testedExtractionSha256": "672691d566c1117aea61ee5830a51dfc1ed7633da4c98c5f5cac779fdac1d9fa",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/calendarRoutes.js",
+      "finalSha256": "9918e2eebfcb62e95e7ff0b1682eef0bb2a2a4a73c65ea47f3389edc31822d1b",
+      "testedExtractionSha256": "9918e2eebfcb62e95e7ff0b1682eef0bb2a2a4a73c65ea47f3389edc31822d1b",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/channelRoutes.js",
+      "finalSha256": "484025464ad43d24c252bc37a82416e04f56b01262f8ccf45cd4c308663bee69",
+      "testedExtractionSha256": "484025464ad43d24c252bc37a82416e04f56b01262f8ccf45cd4c308663bee69",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/coreSessionRoutes.js",
+      "finalSha256": "a8e0b0d958025c287080e6c5123c3870773584a71295fbddb1d59ab702adb70d",
+      "testedExtractionSha256": "a8e0b0d958025c287080e6c5123c3870773584a71295fbddb1d59ab702adb70d",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/externalAccountRoutes.js",
+      "finalSha256": "811f5567fcfc82a12d99eab31de40877a8087b461d27a335ebbf5123b44aa190",
+      "testedExtractionSha256": "811f5567fcfc82a12d99eab31de40877a8087b461d27a335ebbf5123b44aa190",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/googleAuthRoutes.js",
+      "finalSha256": "82ee20d9c55d060bc5729254ddda7126a42b131c9f96f7ca63fa457949eb0425",
+      "testedExtractionSha256": "82ee20d9c55d060bc5729254ddda7126a42b131c9f96f7ca63fa457949eb0425",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/googleCalendarRoutes.js",
+      "finalSha256": "e2696b3688513688b4c38d4809ccd67e15da469506c4ec2be25c0c498d04e78e",
+      "testedExtractionSha256": "e2696b3688513688b4c38d4809ccd67e15da469506c4ec2be25c0c498d04e78e",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/hubRoutes.js",
+      "finalSha256": "7d78463ac815d9cbf499a32ff2b5f3403332dc11eba9dc40335ad6646fac132d",
+      "testedExtractionSha256": "7d78463ac815d9cbf499a32ff2b5f3403332dc11eba9dc40335ad6646fac132d",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/meRoutes.js",
+      "finalSha256": "a325197e6345adc970301e8f61f147d70041958e60e04e64b1059f4051161ee7",
+      "testedExtractionSha256": "a325197e6345adc970301e8f61f147d70041958e60e04e64b1059f4051161ee7",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/messageRoutes.js",
+      "finalSha256": "3c84d8486057c6b5a477784f8da41c287a5bb9017b80feb783433f04ec49c1b3",
+      "testedExtractionSha256": "3c84d8486057c6b5a477784f8da41c287a5bb9017b80feb783433f04ec49c1b3",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/moduleAuthRoutes.js",
+      "finalSha256": "32d7ba298d085b2260779c1e161d3f97d0768ce6f3e5c062f88389c0dbee0197",
+      "testedExtractionSha256": "32d7ba298d085b2260779c1e161d3f97d0768ce6f3e5c062f88389c0dbee0197",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/moduleProgressRoutes.js",
+      "finalSha256": "471f1bd3356dbb50d671b1c5523a22daa67729163eff2c418c1ee22ed7b0820f",
+      "testedExtractionSha256": "471f1bd3356dbb50d671b1c5523a22daa67729163eff2c418c1ee22ed7b0820f",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/postRoutes.js",
+      "finalSha256": "34ff0dfe54f9e4279ee7ddad600ff8d4ce36c2872c37edce3eb204bd68482ac6",
+      "testedExtractionSha256": "34ff0dfe54f9e4279ee7ddad600ff8d4ce36c2872c37edce3eb204bd68482ac6",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/recommendationRoutes.js",
+      "finalSha256": "a03d23288257b104865f927c997f8a4326bd2a225239e35588722f8979852e2b",
+      "testedExtractionSha256": "a03d23288257b104865f927c997f8a4326bd2a225239e35588722f8979852e2b",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/studyRoutes.js",
+      "finalSha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be",
+      "testedExtractionSha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/userRoutes.js",
+      "finalSha256": "3b68eb122a3aa78fc64093bd7647bd1a252cfc2d4501999009456885d89ea7f0",
+      "testedExtractionSha256": "3b68eb122a3aa78fc64093bd7647bd1a252cfc2d4501999009456885d89ea7f0",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/routes/verificationRoutes.js",
+      "finalSha256": "b89b1199b4d9dad4e74eaa104192b9f61095adf5b885e114998e917d74b92d41",
+      "testedExtractionSha256": "b89b1199b4d9dad4e74eaa104192b9f61095adf5b885e114998e917d74b92d41",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/scripts/membershipCutover.js",
+      "finalSha256": "f779ddfa8744df554c31bd272e9206475fed3a3b777530cfa8cb4a77deb6ffbe",
+      "testedExtractionSha256": "f779ddfa8744df554c31bd272e9206475fed3a3b777530cfa8cb4a77deb6ffbe",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/scripts/migrate.js",
+      "finalSha256": "0fb76be5ce17f05ac782a9a912c3ede32fb6cdf9e220eee1560c08d8843d3383",
+      "testedExtractionSha256": "0fb76be5ce17f05ac782a9a912c3ede32fb6cdf9e220eee1560c08d8843d3383",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/scripts/provisionHubs.js",
+      "finalSha256": "f3fbf218f69e0929ea0e58168db628d5b81458f8042e03df863d533eff435b24",
+      "testedExtractionSha256": "f3fbf218f69e0929ea0e58168db628d5b81458f8042e03df863d533eff435b24",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/scripts/provisionModuleService.js",
+      "finalSha256": "ddb9e4a09c1ac1e85daee575f014da07baf2034ec042110a0574e4f6d010fed4",
+      "testedExtractionSha256": "ddb9e4a09c1ac1e85daee575f014da07baf2034ec042110a0574e4f6d010fed4",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/scripts/reconcileRewards.js",
+      "finalSha256": "2f223be22df9f34dad731cfe638daeed2fa7ae1ad1fe847dd77cc435c180c385",
+      "testedExtractionSha256": "2f223be22df9f34dad731cfe638daeed2fa7ae1ad1fe847dd77cc435c180c385",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/scripts/resetDemo.js",
+      "finalSha256": "0bb68f9832310c12f6499027d6b40dd11ac1bede683fe9b1307eec73aca60d3f",
+      "testedExtractionSha256": "0bb68f9832310c12f6499027d6b40dd11ac1bede683fe9b1307eec73aca60d3f",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/scripts/reviewExternalAccount.js",
+      "finalSha256": "8dd57a6993d64315a853659edfd7e5285321bb3d73ef666c88fe2d550302f4cf",
+      "testedExtractionSha256": "8dd57a6993d64315a853659edfd7e5285321bb3d73ef666c88fe2d550302f4cf",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/scripts/seedCalendar.js",
+      "finalSha256": "0e22573032e0e38aaeea83d6d639a3dd83575e5315c3bfa4203173dcbbb092fe",
+      "testedExtractionSha256": "0e22573032e0e38aaeea83d6d639a3dd83575e5315c3bfa4203173dcbbb092fe",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/seed.js",
+      "finalSha256": "f1755dea7f07e48733e484ff04e7bbcd3cb86c09684f8c47e928a17eccbbbf3f",
+      "testedExtractionSha256": "f1755dea7f07e48733e484ff04e7bbcd3cb86c09684f8c47e928a17eccbbbf3f",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/achievementService.js",
+      "finalSha256": "83e83bca87212ebe4d8b1c0167f3d97b6860083b0e33fe38e7b1d99b1b7cc3d9",
+      "testedExtractionSha256": "83e83bca87212ebe4d8b1c0167f3d97b6860083b0e33fe38e7b1d99b1b7cc3d9",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/answerService.js",
+      "finalSha256": "95bf99274c914dcf38f16aa6efb57d4c9f93bd0e5c79d46355038df60f242c84",
+      "testedExtractionSha256": "95bf99274c914dcf38f16aa6efb57d4c9f93bd0e5c79d46355038df60f242c84",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/auraEventService.js",
+      "finalSha256": "f6939865d6b6b862336234ac09acd6e868cc32dab3a3e1c8e3321f25bd0831bb",
+      "testedExtractionSha256": "f6939865d6b6b862336234ac09acd6e868cc32dab3a3e1c8e3321f25bd0831bb",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/auraReadService.js",
+      "finalSha256": "9546502aa3d6386214f578ba8c685e9c01f1477ddba7e42578a890551a147405",
+      "testedExtractionSha256": "9546502aa3d6386214f578ba8c685e9c01f1477ddba7e42578a890551a147405",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/auraService.js",
+      "finalSha256": "f50031a5514a6a6ede030fb9b95db5a91ef7afc51a67be7d77dbcf3c26d94766",
+      "testedExtractionSha256": "f50031a5514a6a6ede030fb9b95db5a91ef7afc51a67be7d77dbcf3c26d94766",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/calendarDates.js",
+      "finalSha256": "b2ae01fe54168eb90770b1989cae4e59f9ad9ef019d607804fa30954ebe2c7fd",
+      "testedExtractionSha256": "b2ae01fe54168eb90770b1989cae4e59f9ad9ef019d607804fa30954ebe2c7fd",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/calendarExport.js",
+      "finalSha256": "fcd2ed2c4c2306e4d21aec12984846faf11e2549b742dadec1f206c7f76b0618",
+      "testedExtractionSha256": "fcd2ed2c4c2306e4d21aec12984846faf11e2549b742dadec1f206c7f76b0618",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/calendarQuery.js",
+      "finalSha256": "c14ec9490c75da3e652e916dea6fa3b2cbbd4e9f93f23aa2e8234a313f7079f0",
+      "testedExtractionSha256": "c14ec9490c75da3e652e916dea6fa3b2cbbd4e9f93f23aa2e8234a313f7079f0",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/calendarTokenVault.js",
+      "finalSha256": "9d5be0ebe39c6a363e596feeec52317f6f4d6b605a591d563858b7bdb837a740",
+      "testedExtractionSha256": "9d5be0ebe39c6a363e596feeec52317f6f4d6b605a591d563858b7bdb837a740",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/coreSessionService.js",
+      "finalSha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199",
+      "testedExtractionSha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/emailVerification.js",
+      "finalSha256": "bfdabae5383e250785eecc722d3f6caaf49cabd86f0578ea6948af3a887b4776",
+      "testedExtractionSha256": "bfdabae5383e250785eecc722d3f6caaf49cabd86f0578ea6948af3a887b4776",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/externalAccountService.js",
+      "finalSha256": "d54522d8a3996d1cffec641fe2b29c1c76355422580379bce66452ab9c1dc555",
+      "testedExtractionSha256": "d54522d8a3996d1cffec641fe2b29c1c76355422580379bce66452ab9c1dc555",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/googleCalendarAdapter.js",
+      "finalSha256": "1de81d71e319405aa32c58ea1da912eb63c3705654bc0a6d01bb039e3e112606",
+      "testedExtractionSha256": "1de81d71e319405aa32c58ea1da912eb63c3705654bc0a6d01bb039e3e112606",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/googleCalendarOAuth.js",
+      "finalSha256": "6a4ab65afbbf2b2645400cdf6a49743f843a26bcd3e87cc5032d6a96406b43c7",
+      "testedExtractionSha256": "6a4ab65afbbf2b2645400cdf6a49743f843a26bcd3e87cc5032d6a96406b43c7",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/googleCalendarSync.js",
+      "finalSha256": "c0b17db81b82cb6a08782e3172eb88c027bb0a83102e1e47f37ac3fa15c0444e",
+      "testedExtractionSha256": "c0b17db81b82cb6a08782e3172eb88c027bb0a83102e1e47f37ac3fa15c0444e",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/googleIdentity.js",
+      "finalSha256": "81031238d9ae10db89cf042bfa61fb9f61f31b887b700d1521bfa483cb91834c",
+      "testedExtractionSha256": "81031238d9ae10db89cf042bfa61fb9f61f31b887b700d1521bfa483cb91834c",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/hubAccess.js",
+      "finalSha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc",
+      "testedExtractionSha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/hubPresentation.js",
+      "finalSha256": "42a127a017b829618412596c753da89e272eea01e5be6564724526241261dcfc",
+      "testedExtractionSha256": "42a127a017b829618412596c753da89e272eea01e5be6564724526241261dcfc",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/hubProvisioning.js",
+      "finalSha256": "aebffe70ce83c21fabc9ef73db6b08da6bae952932907272fc6f9629452d5544",
+      "testedExtractionSha256": "aebffe70ce83c21fabc9ef73db6b08da6bae952932907272fc6f9629452d5544",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/membershipCutover.js",
+      "finalSha256": "54e9659ac93f59c248485c162125dcf204262c8878895847e6e1c552a1db1bc2",
+      "testedExtractionSha256": "54e9659ac93f59c248485c162125dcf204262c8878895847e6e1c552a1db1bc2",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/membershipPolicy.js",
+      "finalSha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748",
+      "testedExtractionSha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/messageService.js",
+      "finalSha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d",
+      "testedExtractionSha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/moduleReadService.js",
+      "finalSha256": "3dc91239f7e49893b34cb71f22f1973ac0e73112eb07d7b5544acf1cc078cd52",
+      "testedExtractionSha256": "3dc91239f7e49893b34cb71f22f1973ac0e73112eb07d7b5544acf1cc078cd52",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/moduleTokenService.js",
+      "finalSha256": "a6bb7e68da787460ab7c3ba6d297c2f411cf7bca52757e30f6b88235f48f48e8",
+      "testedExtractionSha256": "a6bb7e68da787460ab7c3ba6d297c2f411cf7bca52757e30f6b88235f48f48e8",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/nativeAuraService.js",
+      "finalSha256": "458016ea60632d8325cce9867a6a34f456cdd251aafdbe6e68e9807ee45e3d6b",
+      "testedExtractionSha256": "458016ea60632d8325cce9867a6a34f456cdd251aafdbe6e68e9807ee45e3d6b",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/nativeFactService.js",
+      "finalSha256": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960",
+      "testedExtractionSha256": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/optionalReadBudget.js",
+      "finalSha256": "23314e2e1c7320374dfc2a94ce74bda39d0fea33e557e058323b18a2180e730f",
+      "testedExtractionSha256": "23314e2e1c7320374dfc2a94ce74bda39d0fea33e557e058323b18a2180e730f",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/passwordRecovery.js",
+      "finalSha256": "fdfa4eec639d39462fb1d2a09ff2eca0365e046294aa20b40ab00cf6173698ac",
+      "testedExtractionSha256": "fdfa4eec639d39462fb1d2a09ff2eca0365e046294aa20b40ab00cf6173698ac",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/providerBudget.js",
+      "finalSha256": "3a1083b4f740f44e4006ffc3470bcbb815cd08892d5a77d598ec21e18ebb912f",
+      "testedExtractionSha256": "3a1083b4f740f44e4006ffc3470bcbb815cd08892d5a77d598ec21e18ebb912f",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/providerRefresh.js",
+      "finalSha256": "cfeecfb35b015c80c3468e863d92dba7a85277f856508d47c3a8e7b8b52f3e0a",
+      "testedExtractionSha256": "cfeecfb35b015c80c3468e863d92dba7a85277f856508d47c3a8e7b8b52f3e0a",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/recommendationService.js",
+      "finalSha256": "28569026cf37b404d3c78263c66e555df2eaed1492a437d90e6492081e9f7e89",
+      "testedExtractionSha256": "28569026cf37b404d3c78263c66e555df2eaed1492a437d90e6492081e9f7e89",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/reconciliationCoordinator.js",
+      "finalSha256": "b2c6821f9f34961bfca65dc1f04a87bd36843c68dfaf36389c4b7e0d3418ba70",
+      "testedExtractionSha256": "b2c6821f9f34961bfca65dc1f04a87bd36843c68dfaf36389c4b7e0d3418ba70",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/scheduleService.js",
+      "finalSha256": "df191fba93326956bb187f74a0b7bd5c6fb9284977b3a38270f61f64fc736db3",
+      "testedExtractionSha256": "df191fba93326956bb187f74a0b7bd5c6fb9284977b3a38270f61f64fc736db3",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/streakService.js",
+      "finalSha256": "0f9436823cf673b39b400ed76927d5487824ee548904a0eb3fbb0c94cc3752d9",
+      "testedExtractionSha256": "0f9436823cf673b39b400ed76927d5487824ee548904a0eb3fbb0c94cc3752d9",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/studyDeadlineService.js",
+      "finalSha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5",
+      "testedExtractionSha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/studyFactService.js",
+      "finalSha256": "0c189d1a09d08917b1342beaf1124920aea1ac44324a4b22a2cff8acf3270625",
+      "testedExtractionSha256": "0c189d1a09d08917b1342beaf1124920aea1ac44324a4b22a2cff8acf3270625",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/studyService.js",
+      "finalSha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a",
+      "testedExtractionSha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/verificationMail.js",
+      "finalSha256": "10640613275e0c06ea2094b578b3b6ac7697655c4e406b6e4837432b87db1417",
+      "testedExtractionSha256": "10640613275e0c06ea2094b578b3b6ac7697655c4e406b6e4837432b87db1417",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/services/weakSkillsReadService.js",
+      "finalSha256": "3bb9cdd291d95e924a3a0b4603314009281fb3b75b5b4ea907c3389334735f4c",
+      "testedExtractionSha256": "3bb9cdd291d95e924a3a0b4603314009281fb3b75b5b4ea907c3389334735f4c",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/utils/pagination.js",
+      "finalSha256": "77c47b98902c4b134cc3b1a823869fa1cc7d817cd22000906f359342652a1f14",
+      "testedExtractionSha256": "77c47b98902c4b134cc3b1a823869fa1cc7d817cd22000906f359342652a1f14",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/utils/userDto.js",
+      "finalSha256": "88ddf6c1c0569a813c197fccfdf7b532fe4e92f5cfad32b81bcd11d292f5246d",
+      "testedExtractionSha256": "88ddf6c1c0569a813c197fccfdf7b532fe4e92f5cfad32b81bcd11d292f5246d",
+      "match": true
+    },
+    {
+      "path": "baseline/services/core/utils/validation.js",
+      "finalSha256": "cba14a217648965c50b48b3b9c44d651c5d5e118bde4aec5cd1e5054a8c6bada",
+      "testedExtractionSha256": "cba14a217648965c50b48b3b9c44d651c5d5e118bde4aec5cd1e5054a8c6bada",
+      "match": true
+    },
+    {
+      "path": "baseline/services/interview/package.json",
+      "finalSha256": "5657095412fd787c7f8bf3c081543b26db712436ddec9df9f987434678b927ae",
+      "testedExtractionSha256": "5657095412fd787c7f8bf3c081543b26db712436ddec9df9f987434678b927ae",
+      "match": true
+    },
+    {
+      "path": "baseline/services/learn/package.json",
+      "finalSha256": "31a83bf927eafc0385f328c9540d14b66750d537cfebfc610735874c042dfef6",
+      "testedExtractionSha256": "31a83bf927eafc0385f328c9540d14b66750d537cfebfc610735874c042dfef6",
+      "match": true
+    },
+    {
+      "path": "baseline/tests/guards/study-room.test.js",
+      "finalSha256": "ed6cf3d22c4a66f9014abc3b72ed54cd29d4d1beba3a1228e829aae8534e6fff",
+      "testedExtractionSha256": "ed6cf3d22c4a66f9014abc3b72ed54cd29d4d1beba3a1228e829aae8534e6fff",
+      "match": true
+    },
+    {
+      "path": "docs/THIRD_PARTY.md",
+      "finalSha256": "c19b3f1aca16ff5837bc8a6539496060192afa44f9bfb9e88694fbff7d5f6fc2",
+      "testedExtractionSha256": "c19b3f1aca16ff5837bc8a6539496060192afa44f9bfb9e88694fbff7d5f6fc2",
+      "match": true
+    },
+    {
+      "path": "docs/open-source-manifest.md",
+      "finalSha256": "58cb262137a02b1bb7c923a79069faf070a792bb8908e87c51fe89b55f7879bc",
+      "testedExtractionSha256": "58cb262137a02b1bb7c923a79069faf070a792bb8908e87c51fe89b55f7879bc",
+      "match": true
+    },
+    {
+      "path": "docs/transition-dependencies.md",
+      "finalSha256": "7f5ee389607878a3cd7495045d42ae15ec5a2a1a85f79890bbdb0bb4f1338f2a",
+      "testedExtractionSha256": "7f5ee389607878a3cd7495045d42ae15ec5a2a1a85f79890bbdb0bb4f1338f2a",
+      "match": true
+    },
+    {
+      "path": "package-lock.json",
+      "finalSha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1",
+      "testedExtractionSha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1",
+      "match": true
+    },
+    {
+      "path": "package.json",
+      "finalSha256": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24",
+      "testedExtractionSha256": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/arcade-daily.cjs",
+      "finalSha256": "fabe4a91570d17fba7547faeffd34791c6f3fbadc22df49ec36f29c65d95468b",
+      "testedExtractionSha256": "fabe4a91570d17fba7547faeffd34791c6f3fbadc22df49ec36f29c65d95468b",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/arcade-games.json",
+      "finalSha256": "f3e60c05c34d1d2f71f070d4785d1ece53f3ffc4475e4db23ce784919f25d5c9",
+      "testedExtractionSha256": "f3e60c05c34d1d2f71f070d4785d1ece53f3ffc4475e4db23ce784919f25d5c9",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/channel.cjs",
+      "finalSha256": "b26a5eddfff46cdab631fbe61357df2949bb311490392fb265bd254b790b9d31",
+      "testedExtractionSha256": "b26a5eddfff46cdab631fbe61357df2949bb311490392fb265bd254b790b9d31",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/day-policy.cjs",
+      "finalSha256": "e06a765ad38e1452e9cf0df15a03dc2d10b70dd4c792014587572c66082367ac",
+      "testedExtractionSha256": "e06a765ad38e1452e9cf0df15a03dc2d10b70dd4c792014587572c66082367ac",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/delivery-policy.cjs",
+      "finalSha256": "57be3d57cc50e2d326ab61a82c52c7cff277b3359166bd57c9f73b96d4d6ff60",
+      "testedExtractionSha256": "57be3d57cc50e2d326ab61a82c52c7cff277b3359166bd57c9f73b96d4d6ff60",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/feedback-stream.cjs",
+      "finalSha256": "5e86eead1685adb6d1b967f81684816660d3c63ec20119db61651259224b32a5",
+      "testedExtractionSha256": "5e86eead1685adb6d1b967f81684816660d3c63ec20119db61651259224b32a5",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/inference.cjs",
+      "finalSha256": "0ae1210e703a78ae7d264f1e639d8868bccd28dbbadabcf17eeb23af9bb3900f",
+      "testedExtractionSha256": "0ae1210e703a78ae7d264f1e639d8868bccd28dbbadabcf17eeb23af9bb3900f",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/learn-curricula.json",
+      "finalSha256": "a20f2861afc850116fe0598b4775a4aadd37d5607b970d5880dcfc510f0022e2",
+      "testedExtractionSha256": "a20f2861afc850116fe0598b4775a4aadd37d5607b970d5880dcfc510f0022e2",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/learn-topics.cjs",
+      "finalSha256": "22aa57f5096a2423257d36ea6307a18ecc7ba2d30e76f84f2f80272b80731b56",
+      "testedExtractionSha256": "22aa57f5096a2423257d36ea6307a18ecc7ba2d30e76f84f2f80272b80731b56",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/module-events.schema.json",
+      "finalSha256": "df79822e3a0d5e89f1845d82771fc52047c75c4aed70351ca896555ecc4ad75d",
+      "testedExtractionSha256": "df79822e3a0d5e89f1845d82771fc52047c75c4aed70351ca896555ecc4ad75d",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/module-principal.schema.json",
+      "finalSha256": "e5c22bcefd1ae5309b973fd734a491478a5a9d0c283207bc44a11154c024e601",
+      "testedExtractionSha256": "e5c22bcefd1ae5309b973fd734a491478a5a9d0c283207bc44a11154c024e601",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/module-read.cjs",
+      "finalSha256": "8359ff26004a99ead7ac9b2c8430363e9a0bf6b71c93612821c43588b2fdf2a8",
+      "testedExtractionSha256": "8359ff26004a99ead7ac9b2c8430363e9a0bf6b71c93612821c43588b2fdf2a8",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/module-session.cjs",
+      "finalSha256": "9a7bcd440278dc96cf015fa4482eedcef3020279831d399b498247a996a90690",
+      "testedExtractionSha256": "9a7bcd440278dc96cf015fa4482eedcef3020279831d399b498247a996a90690",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/module-token.cjs",
+      "finalSha256": "b0b3e2d68db5e57396a6baee87d672d3f338a1e49e4cc8af70bc8615b3c3b34f",
+      "testedExtractionSha256": "b0b3e2d68db5e57396a6baee87d672d3f338a1e49e4cc8af70bc8615b3c3b34f",
+      "match": true
+    },
+    {
+      "path": "packages/contracts/package.json",
+      "finalSha256": "41dd5ed123767ce8d4804ee4909198498c598f0b1703b8f2aa14577a07773af9",
+      "testedExtractionSha256": "41dd5ed123767ce8d4804ee4909198498c598f0b1703b8f2aa14577a07773af9",
+      "match": true
+    },
+    {
+      "path": "research/collegehubs/v2/boundary/sweep.cjs",
+      "finalSha256": "8bf76e8a68495990590aae8c5f922fb7fe373a841adbf1bf63064ef475bd01a1",
+      "testedExtractionSha256": "8bf76e8a68495990590aae8c5f922fb7fe373a841adbf1bf63064ef475bd01a1",
+      "match": true
+    },
+    {
+      "path": "services/arcade/package.json",
+      "finalSha256": "4b967549c0d378114f12aa271304247ee73ca9ed87a2d15c68930ff5fa00b28e",
+      "testedExtractionSha256": "4b967549c0d378114f12aa271304247ee73ca9ed87a2d15c68930ff5fa00b28e",
+      "match": true
+    },
+    {
+      "path": "services/core/app.js",
+      "finalSha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2",
+      "testedExtractionSha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2",
+      "match": true
+    },
+    {
+      "path": "services/core/config/achievements.js",
+      "finalSha256": "9d150ce43149cc7a94a49252a0b6ce9c22f0f3f9163c5531b9b2d80e306d75bf",
+      "testedExtractionSha256": "9d150ce43149cc7a94a49252a0b6ce9c22f0f3f9163c5531b9b2d80e306d75bf",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.arcade.v1.json",
+      "finalSha256": "329ecd3ea492920eb79f1b142762ff692c1984d6cdaa551ba1f1727f2ee5b1d5",
+      "testedExtractionSha256": "329ecd3ea492920eb79f1b142762ff692c1984d6cdaa551ba1f1727f2ee5b1d5",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.arcade.v2.json",
+      "finalSha256": "b9d9d17ac1f2ef21c1e73290f45ede28ca389ea0e32ea720ddd0b357fc8a00e9",
+      "testedExtractionSha256": "b9d9d17ac1f2ef21c1e73290f45ede28ca389ea0e32ea720ddd0b357fc8a00e9",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.arcade.v3.json",
+      "finalSha256": "5cdd9de0d9fd9a990bcbb8a867f917089c4be6159d6e709073cda3a61436fac9",
+      "testedExtractionSha256": "5cdd9de0d9fd9a990bcbb8a867f917089c4be6159d6e709073cda3a61436fac9",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.arcade.v4.json",
+      "finalSha256": "7baaf7814b6b40df978cc1f059e082b8b112099f3de3e87a8fad77d0c196abfc",
+      "testedExtractionSha256": "7baaf7814b6b40df978cc1f059e082b8b112099f3de3e87a8fad77d0c196abfc",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.arcade.v5.json",
+      "finalSha256": "8984562b71b0552400e98f75128703d0b8426c82602f0430ab35cf3af72fdc86",
+      "testedExtractionSha256": "8984562b71b0552400e98f75128703d0b8426c82602f0430ab35cf3af72fdc86",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.future.v1.json",
+      "finalSha256": "794944f9703111641cd483b4efedc9eb3003305cffda07180452fef8ceb938e3",
+      "testedExtractionSha256": "794944f9703111641cd483b4efedc9eb3003305cffda07180452fef8ceb938e3",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.interview.v1.json",
+      "finalSha256": "0d7e0b5022c6328b606ca68ddb773700f4397931988c1fa2981210253b299426",
+      "testedExtractionSha256": "0d7e0b5022c6328b606ca68ddb773700f4397931988c1fa2981210253b299426",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.learn.paths.v1.json",
+      "finalSha256": "67a56b183119e709b61fa7679a8fac347e99d9c8924917de31dbb3e21bd45a08",
+      "testedExtractionSha256": "67a56b183119e709b61fa7679a8fac347e99d9c8924917de31dbb3e21bd45a08",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.learn.v1.json",
+      "finalSha256": "cf2824cb9394c83ef1498929bea858bc75e0ecccd69f9519c67cfc8f048b2474",
+      "testedExtractionSha256": "cf2824cb9394c83ef1498929bea858bc75e0ecccd69f9519c67cfc8f048b2474",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.learn.v2.json",
+      "finalSha256": "824730b43b4116756c7fb2fa63c6b84e90dbf5e755f4307e43588eb663fe3028",
+      "testedExtractionSha256": "824730b43b4116756c7fb2fa63c6b84e90dbf5e755f4307e43588eb663fe3028",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auraRules.v1.json",
+      "finalSha256": "35e8073eedbdc6a99727d388719b7a619c7b8f6dece0d4ad7ee6159d7acbb91a",
+      "testedExtractionSha256": "35e8073eedbdc6a99727d388719b7a619c7b8f6dece0d4ad7ee6159d7acbb91a",
+      "match": true
+    },
+    {
+      "path": "services/core/config/auth.js",
+      "finalSha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615",
+      "testedExtractionSha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615",
+      "match": true
+    },
+    {
+      "path": "services/core/config/calendar.seed.json",
+      "finalSha256": "48ac496cf16e4ca989c1a1b82b3855957d98fac03cf8ecbd4c4555fddd99d9bf",
+      "testedExtractionSha256": "48ac496cf16e4ca989c1a1b82b3855957d98fac03cf8ecbd4c4555fddd99d9bf",
+      "match": true
+    },
+    {
+      "path": "services/core/config/calendarPolicy.js",
+      "finalSha256": "3a9ce72b40992d2c527f62cbdabaadefd682e5e3a1dfe26467bb4bc861d5bc3a",
+      "testedExtractionSha256": "3a9ce72b40992d2c527f62cbdabaadefd682e5e3a1dfe26467bb4bc861d5bc3a",
+      "match": true
+    },
+    {
+      "path": "services/core/config/calendars/cvr-iv-btech-2026-27.json",
+      "finalSha256": "14dbd3c71c13a5a9ee48e1cc8f3c1745d7aa76ee7395b66a03af3d6eab2d27b8",
+      "testedExtractionSha256": "14dbd3c71c13a5a9ee48e1cc8f3c1745d7aa76ee7395b66a03af3d6eab2d27b8",
+      "match": true
+    },
+    {
+      "path": "services/core/config/collegeRegistry.js",
+      "finalSha256": "d55ed863a2bbf7b495b9abc7da08775d8691d33ec0f8d1499dc51e71a77fb5b5",
+      "testedExtractionSha256": "d55ed863a2bbf7b495b9abc7da08775d8691d33ec0f8d1499dc51e71a77fb5b5",
+      "match": true
+    },
+    {
+      "path": "services/core/config/colleges.seed.json",
+      "finalSha256": "b86f91faa0498099dae2a003032d5e862ff2d40b5e512a1ef0d514758fcbb437",
+      "testedExtractionSha256": "b86f91faa0498099dae2a003032d5e862ff2d40b5e512a1ef0d514758fcbb437",
+      "match": true
+    },
+    {
+      "path": "services/core/config/externalBonus.js",
+      "finalSha256": "d83e147de6f29224bb0b2b6a954865e917a6d97bacf16c785b1c82bca275a4f9",
+      "testedExtractionSha256": "d83e147de6f29224bb0b2b6a954865e917a6d97bacf16c785b1c82bca275a4f9",
+      "match": true
+    },
+    {
+      "path": "services/core/config/externalProviders.js",
+      "finalSha256": "d0789c4370877972f5be8caadf38eda4e8225491088c6888cb9961df639501cf",
+      "testedExtractionSha256": "d0789c4370877972f5be8caadf38eda4e8225491088c6888cb9961df639501cf",
+      "match": true
+    },
+    {
+      "path": "services/core/config/modules.js",
+      "finalSha256": "809feb97b4ffba5e074adb213871f990114f5858da25cfd0664209099faaa336",
+      "testedExtractionSha256": "809feb97b4ffba5e074adb213871f990114f5858da25cfd0664209099faaa336",
+      "match": true
+    },
+    {
+      "path": "services/core/config/problems.seed.json",
+      "finalSha256": "418a4b754bac9b8fb4718b04580a6a3ff2198e2c1d3fc25c16d3bd6a43cc0655",
+      "testedExtractionSha256": "418a4b754bac9b8fb4718b04580a6a3ff2198e2c1d3fc25c16d3bd6a43cc0655",
+      "match": true
+    },
+    {
+      "path": "services/core/index.js",
+      "finalSha256": "380a9288511b47e5b4299e6bed5c21dd00f2db5a276364d2b7fdc72b8f34a972",
+      "testedExtractionSha256": "380a9288511b47e5b4299e6bed5c21dd00f2db5a276364d2b7fdc72b8f34a972",
+      "match": true
+    },
+    {
+      "path": "services/core/integrations/clist.js",
+      "finalSha256": "291c5ab9fb2df81addbfdbe229d349d8e1d2fc03dcf05f867ea5636a03ae1668",
+      "testedExtractionSha256": "291c5ab9fb2df81addbfdbe229d349d8e1d2fc03dcf05f867ea5636a03ae1668",
+      "match": true
+    },
+    {
+      "path": "services/core/integrations/codeforces.js",
+      "finalSha256": "0e0ff8b02f182d3135f6f376536948bbe034e868c665207c8579f6b2ef503af8",
+      "testedExtractionSha256": "0e0ff8b02f182d3135f6f376536948bbe034e868c665207c8579f6b2ef503af8",
+      "match": true
+    },
+    {
+      "path": "services/core/integrations/codeforcesStats.js",
+      "finalSha256": "9e5aa37da965db5e1425a3bc4b397a020c2266d45e90259b983b8d3c0dacc34c",
+      "testedExtractionSha256": "9e5aa37da965db5e1425a3bc4b397a020c2266d45e90259b983b8d3c0dacc34c",
+      "match": true
+    },
+    {
+      "path": "services/core/middleware/auth.js",
+      "finalSha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c",
+      "testedExtractionSha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c",
+      "match": true
+    },
+    {
+      "path": "services/core/middleware/authRateLimit.js",
+      "finalSha256": "86a8014010abc11afab37d638508633c26bc571a2683ff81e01c46b444e07b8e",
+      "testedExtractionSha256": "86a8014010abc11afab37d638508633c26bc571a2683ff81e01c46b444e07b8e",
+      "match": true
+    },
+    {
+      "path": "services/core/middleware/serviceAuth.js",
+      "finalSha256": "38e809ec9224ca152b9a253f5f5f58d9a1829226bc4d12e83118143fa2911472",
+      "testedExtractionSha256": "38e809ec9224ca152b9a253f5f5f58d9a1829226bc4d12e83118143fa2911472",
+      "match": true
+    },
+    {
+      "path": "services/core/migrations/0001_baseline.js",
+      "finalSha256": "660a4e559268c4856ee596e362007481d31288fc68be38942e36bbfa1fc0ec6d",
+      "testedExtractionSha256": "660a4e559268c4856ee596e362007481d31288fc68be38942e36bbfa1fc0ec6d",
+      "match": true
+    },
+    {
+      "path": "services/core/migrations/0002_membership_notice.js",
+      "finalSha256": "cced8a78692fbd3ef414994b6ed2e5e5612b1079b0c53748340bef3c7da55e9e",
+      "testedExtractionSha256": "cced8a78692fbd3ef414994b6ed2e5e5612b1079b0c53748340bef3c7da55e9e",
+      "match": true
+    },
+    {
+      "path": "services/core/migrations/0003_core_sessions.js",
+      "finalSha256": "43bd94758d09974a282ae4fa8cdb40f1db3d5586ffe6c3c1ee2fb60647bed7f3",
+      "testedExtractionSha256": "43bd94758d09974a282ae4fa8cdb40f1db3d5586ffe6c3c1ee2fb60647bed7f3",
+      "match": true
+    },
+    {
+      "path": "services/core/migrations/0004_achievements.js",
+      "finalSha256": "0e2eb25072649e065f2c026c7534a08f62e5dc1deddc11037f0c5d16355b4af2",
+      "testedExtractionSha256": "0e2eb25072649e065f2c026c7534a08f62e5dc1deddc11037f0c5d16355b4af2",
+      "match": true
+    },
+    {
+      "path": "services/core/migrations/runner.js",
+      "finalSha256": "6285fb2c1e412732bf880957837a35ad1d24fc120b040db25f5aebcb131ea93a",
+      "testedExtractionSha256": "6285fb2c1e412732bf880957837a35ad1d24fc120b040db25f5aebcb131ea93a",
+      "match": true
+    },
+    {
+      "path": "services/core/models/AchievementAward.js",
+      "finalSha256": "53fd7f056f5b304614dae68d5b30ae0cfcb33102fdf3ce8803b857bd2e74993c",
+      "testedExtractionSha256": "53fd7f056f5b304614dae68d5b30ae0cfcb33102fdf3ce8803b857bd2e74993c",
+      "match": true
+    },
+    {
+      "path": "services/core/models/AuraBalance.js",
+      "finalSha256": "1696241bcfc7c5a60c339cebfbb5cff952d365ec3913d15432e26e09816849a8",
+      "testedExtractionSha256": "1696241bcfc7c5a60c339cebfbb5cff952d365ec3913d15432e26e09816849a8",
+      "match": true
+    },
+    {
+      "path": "services/core/models/AuraDayCounter.js",
+      "finalSha256": "f2f2dddb7695ce206ea78d85d42ae08e4f3d8a4f703bc229f03857713f59f0df",
+      "testedExtractionSha256": "f2f2dddb7695ce206ea78d85d42ae08e4f3d8a4f703bc229f03857713f59f0df",
+      "match": true
+    },
+    {
+      "path": "services/core/models/AuraEvent.js",
+      "finalSha256": "320c03e6bc273fa11a38c53c97859204d6cbc79b2b4d596b729a0343f2381374",
+      "testedExtractionSha256": "320c03e6bc273fa11a38c53c97859204d6cbc79b2b4d596b729a0343f2381374",
+      "match": true
+    },
+    {
+      "path": "services/core/models/AuraRuleSet.js",
+      "finalSha256": "280dc1f8d4ef408e55dad346918111f4726b49b8dda0a8da99b3cdaa1a1f58c3",
+      "testedExtractionSha256": "280dc1f8d4ef408e55dad346918111f4726b49b8dda0a8da99b3cdaa1a1f58c3",
+      "match": true
+    },
+    {
+      "path": "services/core/models/AuthSession.js",
+      "finalSha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f",
+      "testedExtractionSha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f",
+      "match": true
+    },
+    {
+      "path": "services/core/models/AuthThrottle.js",
+      "finalSha256": "e4355f8fbfbe00d6b7dad301817c82fce1e4086661178280098d0e7804f5498f",
+      "testedExtractionSha256": "e4355f8fbfbe00d6b7dad301817c82fce1e4086661178280098d0e7804f5498f",
+      "match": true
+    },
+    {
+      "path": "services/core/models/CalendarEvent.js",
+      "finalSha256": "687306165a3e393f61e29792944b3d81ccb23d63a4f8fe41dc172534416a3e57",
+      "testedExtractionSha256": "687306165a3e393f61e29792944b3d81ccb23d63a4f8fe41dc172534416a3e57",
+      "match": true
+    },
+    {
+      "path": "services/core/models/Channel.js",
+      "finalSha256": "af4d5093e222adf2bbe1b60cabc51bd8332e06b0c68ab9a1b5557582c1fd7180",
+      "testedExtractionSha256": "af4d5093e222adf2bbe1b60cabc51bd8332e06b0c68ab9a1b5557582c1fd7180",
+      "match": true
+    },
+    {
+      "path": "services/core/models/College.js",
+      "finalSha256": "bbb9dde627c99f3eba5e3afc15623cb25cc1f0c2ad590f52c0acb2df6e96c903",
+      "testedExtractionSha256": "bbb9dde627c99f3eba5e3afc15623cb25cc1f0c2ad590f52c0acb2df6e96c903",
+      "match": true
+    },
+    {
+      "path": "services/core/models/Contest.js",
+      "finalSha256": "6b20bb25d2ba14b286668f3cde059dae6188f37ca4d1d238c020ee7990fc5553",
+      "testedExtractionSha256": "6b20bb25d2ba14b286668f3cde059dae6188f37ca4d1d238c020ee7990fc5553",
+      "match": true
+    },
+    {
+      "path": "services/core/models/DailyActivity.js",
+      "finalSha256": "068303db0a62959e579aa7695b441866feaa56c2801a31d07568051b1c4dc822",
+      "testedExtractionSha256": "068303db0a62959e579aa7695b441866feaa56c2801a31d07568051b1c4dc822",
+      "match": true
+    },
+    {
+      "path": "services/core/models/ExternalAccount.js",
+      "finalSha256": "4b344d18415c03fb69b7dafbd82c46900d2ca2cabb78fb42ba5f7da789707c51",
+      "testedExtractionSha256": "4b344d18415c03fb69b7dafbd82c46900d2ca2cabb78fb42ba5f7da789707c51",
+      "match": true
+    },
+    {
+      "path": "services/core/models/ExternalSnapshot.js",
+      "finalSha256": "f27ee751b9eddef96649917ee1895786f0f77c1d3bc97f7f254fdfe17f596ca7",
+      "testedExtractionSha256": "f27ee751b9eddef96649917ee1895786f0f77c1d3bc97f7f254fdfe17f596ca7",
+      "match": true
+    },
+    {
+      "path": "services/core/models/GoogleCalendarConnection.js",
+      "finalSha256": "e18bb0ae40028f997de6dbf9976376508f767b4e73a6a39e1a55847c6f4d67b7",
+      "testedExtractionSha256": "e18bb0ae40028f997de6dbf9976376508f767b4e73a6a39e1a55847c6f4d67b7",
+      "match": true
+    },
+    {
+      "path": "services/core/models/Hub.js",
+      "finalSha256": "c041c200a0edcfc12c227ceafc78b4b37af0d1cad8acca81e5c81e0d5bc617e1",
+      "testedExtractionSha256": "c041c200a0edcfc12c227ceafc78b4b37af0d1cad8acca81e5c81e0d5bc617e1",
+      "match": true
+    },
+    {
+      "path": "services/core/models/Message.js",
+      "finalSha256": "c05d25489a4df497d2466b07c3437399361329bc0b644801bba4ef11b7bc040f",
+      "testedExtractionSha256": "c05d25489a4df497d2466b07c3437399361329bc0b644801bba4ef11b7bc040f",
+      "match": true
+    },
+    {
+      "path": "services/core/models/MigrationCheckpoint.js",
+      "finalSha256": "ea1eb765fad9cb2e805b617c8666f935fc64929481970bceda67a3997180eba1",
+      "testedExtractionSha256": "ea1eb765fad9cb2e805b617c8666f935fc64929481970bceda67a3997180eba1",
+      "match": true
+    },
+    {
+      "path": "services/core/models/ModuleGrant.js",
+      "finalSha256": "2ed8bfb49cab6cdd88da816e4c64722ffeff0b3aff53d45e81183af4417ea7cd",
+      "testedExtractionSha256": "2ed8bfb49cab6cdd88da816e4c64722ffeff0b3aff53d45e81183af4417ea7cd",
+      "match": true
+    },
+    {
+      "path": "services/core/models/NativeFact.js",
+      "finalSha256": "5fd74bca5a860b48bc70e9dae3c4b8d422c3fa8d292327ab4333bb3242546dc8",
+      "testedExtractionSha256": "5fd74bca5a860b48bc70e9dae3c4b8d422c3fa8d292327ab4333bb3242546dc8",
+      "match": true
+    },
+    {
+      "path": "services/core/models/PasswordReset.js",
+      "finalSha256": "9b80d77e31d7f472de5cc6b6ca4087039ad7f2e7d594c76e663588a6427ad48d",
+      "testedExtractionSha256": "9b80d77e31d7f472de5cc6b6ca4087039ad7f2e7d594c76e663588a6427ad48d",
+      "match": true
+    },
+    {
+      "path": "services/core/models/PeerReview.js",
+      "finalSha256": "dd44ab51e8d6c90e511113a7253424529c46f6d879a7bbdc2f5139fbc6650381",
+      "testedExtractionSha256": "dd44ab51e8d6c90e511113a7253424529c46f6d879a7bbdc2f5139fbc6650381",
+      "match": true
+    },
+    {
+      "path": "services/core/models/Post.js",
+      "finalSha256": "21b5c3fcab71edddc4fe23f5022d35bed7f4f6d2901e1a898ef00f264b5847fa",
+      "testedExtractionSha256": "21b5c3fcab71edddc4fe23f5022d35bed7f4f6d2901e1a898ef00f264b5847fa",
+      "match": true
+    },
+    {
+      "path": "services/core/models/Problem.js",
+      "finalSha256": "2212403f462e38fda8fd822638e93ae448e41a138eab2fc4f1ffa1e335f95d10",
+      "testedExtractionSha256": "2212403f462e38fda8fd822638e93ae448e41a138eab2fc4f1ffa1e335f95d10",
+      "match": true
+    },
+    {
+      "path": "services/core/models/ProviderRequestLease.js",
+      "finalSha256": "edf7249cc3b5b65e0f4c218cfa13adfc43b4a2acc918d625c25288d2f3d6867c",
+      "testedExtractionSha256": "edf7249cc3b5b65e0f4c218cfa13adfc43b4a2acc918d625c25288d2f3d6867c",
+      "match": true
+    },
+    {
+      "path": "services/core/models/ReconciliationLease.js",
+      "finalSha256": "3a7032b108cebd4f06b8102ee6d92379dada227b8fd520c97d7526c7b1d6d236",
+      "testedExtractionSha256": "3a7032b108cebd4f06b8102ee6d92379dada227b8fd520c97d7526c7b1d6d236",
+      "match": true
+    },
+    {
+      "path": "services/core/models/ServiceCredential.js",
+      "finalSha256": "62362886526d44af74a92fad7adf92712421c4ddaee2602aa3a0733aab521ab2",
+      "testedExtractionSha256": "62362886526d44af74a92fad7adf92712421c4ddaee2602aa3a0733aab521ab2",
+      "match": true
+    },
+    {
+      "path": "services/core/models/StudyRoom.js",
+      "finalSha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa",
+      "testedExtractionSha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa",
+      "match": true
+    },
+    {
+      "path": "services/core/models/StudySolution.js",
+      "finalSha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27",
+      "testedExtractionSha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27",
+      "match": true
+    },
+    {
+      "path": "services/core/models/User.js",
+      "finalSha256": "9eb5c534558172dc615ae5d0796e49ef20f7b5d7b56817d18dc40f3c09a34798",
+      "testedExtractionSha256": "9eb5c534558172dc615ae5d0796e49ef20f7b5d7b56817d18dc40f3c09a34798",
+      "match": true
+    },
+    {
+      "path": "services/core/models/VerificationChallenge.js",
+      "finalSha256": "7ea76dc0aa53f6e5c579ce97c3cd01469b9fb2f39b6d585222a80d03d816374b",
+      "testedExtractionSha256": "7ea76dc0aa53f6e5c579ce97c3cd01469b9fb2f39b6d585222a80d03d816374b",
+      "match": true
+    },
+    {
+      "path": "services/core/package.json",
+      "finalSha256": "347b9e6573ac325ea49d5ddb3d3d1e1d0470f9ad520b300bd21437c048b313ab",
+      "testedExtractionSha256": "347b9e6573ac325ea49d5ddb3d3d1e1d0470f9ad520b300bd21437c048b313ab",
+      "match": true
+    },
+    {
+      "path": "services/core/realtime/channelHandlers.js",
+      "finalSha256": "9da9f92680853a6b19bbe518b1a6185194149ff14d9fa448c16f18e95ef200e1",
+      "testedExtractionSha256": "9da9f92680853a6b19bbe518b1a6185194149ff14d9fa448c16f18e95ef200e1",
+      "match": true
+    },
+    {
+      "path": "services/core/realtime/index.js",
+      "finalSha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708",
+      "testedExtractionSha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708",
+      "match": true
+    },
+    {
+      "path": "services/core/realtime/studyHandlers.js",
+      "finalSha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01",
+      "testedExtractionSha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/auraEventRoutes.js",
+      "finalSha256": "5768fc8b36b769e5af0e3f0877a54492241d4538d83e54f012c1bfa4414924dd",
+      "testedExtractionSha256": "5768fc8b36b769e5af0e3f0877a54492241d4538d83e54f012c1bfa4414924dd",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/auraRoutes.js",
+      "finalSha256": "e628204e2c8db2f894967ce8635cd4591888ed877e98ab662974bedf55ce9069",
+      "testedExtractionSha256": "e628204e2c8db2f894967ce8635cd4591888ed877e98ab662974bedf55ce9069",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/authRoutes.js",
+      "finalSha256": "672691d566c1117aea61ee5830a51dfc1ed7633da4c98c5f5cac779fdac1d9fa",
+      "testedExtractionSha256": "672691d566c1117aea61ee5830a51dfc1ed7633da4c98c5f5cac779fdac1d9fa",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/calendarRoutes.js",
+      "finalSha256": "9918e2eebfcb62e95e7ff0b1682eef0bb2a2a4a73c65ea47f3389edc31822d1b",
+      "testedExtractionSha256": "9918e2eebfcb62e95e7ff0b1682eef0bb2a2a4a73c65ea47f3389edc31822d1b",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/channelRoutes.js",
+      "finalSha256": "484025464ad43d24c252bc37a82416e04f56b01262f8ccf45cd4c308663bee69",
+      "testedExtractionSha256": "484025464ad43d24c252bc37a82416e04f56b01262f8ccf45cd4c308663bee69",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/coreSessionRoutes.js",
+      "finalSha256": "a8e0b0d958025c287080e6c5123c3870773584a71295fbddb1d59ab702adb70d",
+      "testedExtractionSha256": "a8e0b0d958025c287080e6c5123c3870773584a71295fbddb1d59ab702adb70d",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/externalAccountRoutes.js",
+      "finalSha256": "811f5567fcfc82a12d99eab31de40877a8087b461d27a335ebbf5123b44aa190",
+      "testedExtractionSha256": "811f5567fcfc82a12d99eab31de40877a8087b461d27a335ebbf5123b44aa190",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/googleAuthRoutes.js",
+      "finalSha256": "82ee20d9c55d060bc5729254ddda7126a42b131c9f96f7ca63fa457949eb0425",
+      "testedExtractionSha256": "82ee20d9c55d060bc5729254ddda7126a42b131c9f96f7ca63fa457949eb0425",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/googleCalendarRoutes.js",
+      "finalSha256": "e2696b3688513688b4c38d4809ccd67e15da469506c4ec2be25c0c498d04e78e",
+      "testedExtractionSha256": "e2696b3688513688b4c38d4809ccd67e15da469506c4ec2be25c0c498d04e78e",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/hubRoutes.js",
+      "finalSha256": "7d78463ac815d9cbf499a32ff2b5f3403332dc11eba9dc40335ad6646fac132d",
+      "testedExtractionSha256": "7d78463ac815d9cbf499a32ff2b5f3403332dc11eba9dc40335ad6646fac132d",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/meRoutes.js",
+      "finalSha256": "a325197e6345adc970301e8f61f147d70041958e60e04e64b1059f4051161ee7",
+      "testedExtractionSha256": "a325197e6345adc970301e8f61f147d70041958e60e04e64b1059f4051161ee7",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/messageRoutes.js",
+      "finalSha256": "3c84d8486057c6b5a477784f8da41c287a5bb9017b80feb783433f04ec49c1b3",
+      "testedExtractionSha256": "3c84d8486057c6b5a477784f8da41c287a5bb9017b80feb783433f04ec49c1b3",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/moduleAuthRoutes.js",
+      "finalSha256": "32d7ba298d085b2260779c1e161d3f97d0768ce6f3e5c062f88389c0dbee0197",
+      "testedExtractionSha256": "32d7ba298d085b2260779c1e161d3f97d0768ce6f3e5c062f88389c0dbee0197",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/moduleProgressRoutes.js",
+      "finalSha256": "471f1bd3356dbb50d671b1c5523a22daa67729163eff2c418c1ee22ed7b0820f",
+      "testedExtractionSha256": "471f1bd3356dbb50d671b1c5523a22daa67729163eff2c418c1ee22ed7b0820f",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/postRoutes.js",
+      "finalSha256": "34ff0dfe54f9e4279ee7ddad600ff8d4ce36c2872c37edce3eb204bd68482ac6",
+      "testedExtractionSha256": "34ff0dfe54f9e4279ee7ddad600ff8d4ce36c2872c37edce3eb204bd68482ac6",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/recommendationRoutes.js",
+      "finalSha256": "a03d23288257b104865f927c997f8a4326bd2a225239e35588722f8979852e2b",
+      "testedExtractionSha256": "a03d23288257b104865f927c997f8a4326bd2a225239e35588722f8979852e2b",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/studyRoutes.js",
+      "finalSha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be",
+      "testedExtractionSha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/userRoutes.js",
+      "finalSha256": "3b68eb122a3aa78fc64093bd7647bd1a252cfc2d4501999009456885d89ea7f0",
+      "testedExtractionSha256": "3b68eb122a3aa78fc64093bd7647bd1a252cfc2d4501999009456885d89ea7f0",
+      "match": true
+    },
+    {
+      "path": "services/core/routes/verificationRoutes.js",
+      "finalSha256": "b89b1199b4d9dad4e74eaa104192b9f61095adf5b885e114998e917d74b92d41",
+      "testedExtractionSha256": "b89b1199b4d9dad4e74eaa104192b9f61095adf5b885e114998e917d74b92d41",
+      "match": true
+    },
+    {
+      "path": "services/core/scripts/membershipCutover.js",
+      "finalSha256": "f779ddfa8744df554c31bd272e9206475fed3a3b777530cfa8cb4a77deb6ffbe",
+      "testedExtractionSha256": "f779ddfa8744df554c31bd272e9206475fed3a3b777530cfa8cb4a77deb6ffbe",
+      "match": true
+    },
+    {
+      "path": "services/core/scripts/migrate.js",
+      "finalSha256": "0fb76be5ce17f05ac782a9a912c3ede32fb6cdf9e220eee1560c08d8843d3383",
+      "testedExtractionSha256": "0fb76be5ce17f05ac782a9a912c3ede32fb6cdf9e220eee1560c08d8843d3383",
+      "match": true
+    },
+    {
+      "path": "services/core/scripts/provisionHubs.js",
+      "finalSha256": "f3fbf218f69e0929ea0e58168db628d5b81458f8042e03df863d533eff435b24",
+      "testedExtractionSha256": "f3fbf218f69e0929ea0e58168db628d5b81458f8042e03df863d533eff435b24",
+      "match": true
+    },
+    {
+      "path": "services/core/scripts/provisionModuleService.js",
+      "finalSha256": "ddb9e4a09c1ac1e85daee575f014da07baf2034ec042110a0574e4f6d010fed4",
+      "testedExtractionSha256": "ddb9e4a09c1ac1e85daee575f014da07baf2034ec042110a0574e4f6d010fed4",
+      "match": true
+    },
+    {
+      "path": "services/core/scripts/reconcileRewards.js",
+      "finalSha256": "2f223be22df9f34dad731cfe638daeed2fa7ae1ad1fe847dd77cc435c180c385",
+      "testedExtractionSha256": "2f223be22df9f34dad731cfe638daeed2fa7ae1ad1fe847dd77cc435c180c385",
+      "match": true
+    },
+    {
+      "path": "services/core/scripts/resetDemo.js",
+      "finalSha256": "0bb68f9832310c12f6499027d6b40dd11ac1bede683fe9b1307eec73aca60d3f",
+      "testedExtractionSha256": "0bb68f9832310c12f6499027d6b40dd11ac1bede683fe9b1307eec73aca60d3f",
+      "match": true
+    },
+    {
+      "path": "services/core/scripts/reviewExternalAccount.js",
+      "finalSha256": "8dd57a6993d64315a853659edfd7e5285321bb3d73ef666c88fe2d550302f4cf",
+      "testedExtractionSha256": "8dd57a6993d64315a853659edfd7e5285321bb3d73ef666c88fe2d550302f4cf",
+      "match": true
+    },
+    {
+      "path": "services/core/scripts/seedCalendar.js",
+      "finalSha256": "0e22573032e0e38aaeea83d6d639a3dd83575e5315c3bfa4203173dcbbb092fe",
+      "testedExtractionSha256": "0e22573032e0e38aaeea83d6d639a3dd83575e5315c3bfa4203173dcbbb092fe",
+      "match": true
+    },
+    {
+      "path": "services/core/seed.js",
+      "finalSha256": "f1755dea7f07e48733e484ff04e7bbcd3cb86c09684f8c47e928a17eccbbbf3f",
+      "testedExtractionSha256": "f1755dea7f07e48733e484ff04e7bbcd3cb86c09684f8c47e928a17eccbbbf3f",
+      "match": true
+    },
+    {
+      "path": "services/core/services/achievementService.js",
+      "finalSha256": "83e83bca87212ebe4d8b1c0167f3d97b6860083b0e33fe38e7b1d99b1b7cc3d9",
+      "testedExtractionSha256": "83e83bca87212ebe4d8b1c0167f3d97b6860083b0e33fe38e7b1d99b1b7cc3d9",
+      "match": true
+    },
+    {
+      "path": "services/core/services/answerService.js",
+      "finalSha256": "95bf99274c914dcf38f16aa6efb57d4c9f93bd0e5c79d46355038df60f242c84",
+      "testedExtractionSha256": "95bf99274c914dcf38f16aa6efb57d4c9f93bd0e5c79d46355038df60f242c84",
+      "match": true
+    },
+    {
+      "path": "services/core/services/auraEventService.js",
+      "finalSha256": "f6939865d6b6b862336234ac09acd6e868cc32dab3a3e1c8e3321f25bd0831bb",
+      "testedExtractionSha256": "f6939865d6b6b862336234ac09acd6e868cc32dab3a3e1c8e3321f25bd0831bb",
+      "match": true
+    },
+    {
+      "path": "services/core/services/auraReadService.js",
+      "finalSha256": "9546502aa3d6386214f578ba8c685e9c01f1477ddba7e42578a890551a147405",
+      "testedExtractionSha256": "9546502aa3d6386214f578ba8c685e9c01f1477ddba7e42578a890551a147405",
+      "match": true
+    },
+    {
+      "path": "services/core/services/auraService.js",
+      "finalSha256": "f50031a5514a6a6ede030fb9b95db5a91ef7afc51a67be7d77dbcf3c26d94766",
+      "testedExtractionSha256": "f50031a5514a6a6ede030fb9b95db5a91ef7afc51a67be7d77dbcf3c26d94766",
+      "match": true
+    },
+    {
+      "path": "services/core/services/calendarDates.js",
+      "finalSha256": "b2ae01fe54168eb90770b1989cae4e59f9ad9ef019d607804fa30954ebe2c7fd",
+      "testedExtractionSha256": "b2ae01fe54168eb90770b1989cae4e59f9ad9ef019d607804fa30954ebe2c7fd",
+      "match": true
+    },
+    {
+      "path": "services/core/services/calendarExport.js",
+      "finalSha256": "fcd2ed2c4c2306e4d21aec12984846faf11e2549b742dadec1f206c7f76b0618",
+      "testedExtractionSha256": "fcd2ed2c4c2306e4d21aec12984846faf11e2549b742dadec1f206c7f76b0618",
+      "match": true
+    },
+    {
+      "path": "services/core/services/calendarQuery.js",
+      "finalSha256": "c14ec9490c75da3e652e916dea6fa3b2cbbd4e9f93f23aa2e8234a313f7079f0",
+      "testedExtractionSha256": "c14ec9490c75da3e652e916dea6fa3b2cbbd4e9f93f23aa2e8234a313f7079f0",
+      "match": true
+    },
+    {
+      "path": "services/core/services/calendarTokenVault.js",
+      "finalSha256": "9d5be0ebe39c6a363e596feeec52317f6f4d6b605a591d563858b7bdb837a740",
+      "testedExtractionSha256": "9d5be0ebe39c6a363e596feeec52317f6f4d6b605a591d563858b7bdb837a740",
+      "match": true
+    },
+    {
+      "path": "services/core/services/coreSessionService.js",
+      "finalSha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199",
+      "testedExtractionSha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199",
+      "match": true
+    },
+    {
+      "path": "services/core/services/emailVerification.js",
+      "finalSha256": "bfdabae5383e250785eecc722d3f6caaf49cabd86f0578ea6948af3a887b4776",
+      "testedExtractionSha256": "bfdabae5383e250785eecc722d3f6caaf49cabd86f0578ea6948af3a887b4776",
+      "match": true
+    },
+    {
+      "path": "services/core/services/externalAccountService.js",
+      "finalSha256": "d54522d8a3996d1cffec641fe2b29c1c76355422580379bce66452ab9c1dc555",
+      "testedExtractionSha256": "d54522d8a3996d1cffec641fe2b29c1c76355422580379bce66452ab9c1dc555",
+      "match": true
+    },
+    {
+      "path": "services/core/services/googleCalendarAdapter.js",
+      "finalSha256": "1de81d71e319405aa32c58ea1da912eb63c3705654bc0a6d01bb039e3e112606",
+      "testedExtractionSha256": "1de81d71e319405aa32c58ea1da912eb63c3705654bc0a6d01bb039e3e112606",
+      "match": true
+    },
+    {
+      "path": "services/core/services/googleCalendarOAuth.js",
+      "finalSha256": "6a4ab65afbbf2b2645400cdf6a49743f843a26bcd3e87cc5032d6a96406b43c7",
+      "testedExtractionSha256": "6a4ab65afbbf2b2645400cdf6a49743f843a26bcd3e87cc5032d6a96406b43c7",
+      "match": true
+    },
+    {
+      "path": "services/core/services/googleCalendarSync.js",
+      "finalSha256": "c0b17db81b82cb6a08782e3172eb88c027bb0a83102e1e47f37ac3fa15c0444e",
+      "testedExtractionSha256": "c0b17db81b82cb6a08782e3172eb88c027bb0a83102e1e47f37ac3fa15c0444e",
+      "match": true
+    },
+    {
+      "path": "services/core/services/googleIdentity.js",
+      "finalSha256": "81031238d9ae10db89cf042bfa61fb9f61f31b887b700d1521bfa483cb91834c",
+      "testedExtractionSha256": "81031238d9ae10db89cf042bfa61fb9f61f31b887b700d1521bfa483cb91834c",
+      "match": true
+    },
+    {
+      "path": "services/core/services/hubAccess.js",
+      "finalSha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc",
+      "testedExtractionSha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc",
+      "match": true
+    },
+    {
+      "path": "services/core/services/hubPresentation.js",
+      "finalSha256": "42a127a017b829618412596c753da89e272eea01e5be6564724526241261dcfc",
+      "testedExtractionSha256": "42a127a017b829618412596c753da89e272eea01e5be6564724526241261dcfc",
+      "match": true
+    },
+    {
+      "path": "services/core/services/hubProvisioning.js",
+      "finalSha256": "aebffe70ce83c21fabc9ef73db6b08da6bae952932907272fc6f9629452d5544",
+      "testedExtractionSha256": "aebffe70ce83c21fabc9ef73db6b08da6bae952932907272fc6f9629452d5544",
+      "match": true
+    },
+    {
+      "path": "services/core/services/membershipCutover.js",
+      "finalSha256": "54e9659ac93f59c248485c162125dcf204262c8878895847e6e1c552a1db1bc2",
+      "testedExtractionSha256": "54e9659ac93f59c248485c162125dcf204262c8878895847e6e1c552a1db1bc2",
+      "match": true
+    },
+    {
+      "path": "services/core/services/membershipPolicy.js",
+      "finalSha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748",
+      "testedExtractionSha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748",
+      "match": true
+    },
+    {
+      "path": "services/core/services/messageService.js",
+      "finalSha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d",
+      "testedExtractionSha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d",
+      "match": true
+    },
+    {
+      "path": "services/core/services/moduleReadService.js",
+      "finalSha256": "3dc91239f7e49893b34cb71f22f1973ac0e73112eb07d7b5544acf1cc078cd52",
+      "testedExtractionSha256": "3dc91239f7e49893b34cb71f22f1973ac0e73112eb07d7b5544acf1cc078cd52",
+      "match": true
+    },
+    {
+      "path": "services/core/services/moduleTokenService.js",
+      "finalSha256": "a6bb7e68da787460ab7c3ba6d297c2f411cf7bca52757e30f6b88235f48f48e8",
+      "testedExtractionSha256": "a6bb7e68da787460ab7c3ba6d297c2f411cf7bca52757e30f6b88235f48f48e8",
+      "match": true
+    },
+    {
+      "path": "services/core/services/nativeAuraService.js",
+      "finalSha256": "458016ea60632d8325cce9867a6a34f456cdd251aafdbe6e68e9807ee45e3d6b",
+      "testedExtractionSha256": "458016ea60632d8325cce9867a6a34f456cdd251aafdbe6e68e9807ee45e3d6b",
+      "match": true
+    },
+    {
+      "path": "services/core/services/nativeFactService.js",
+      "finalSha256": "1144023423a836db2b91a2e8ac503b1119a36ff932a88311ff0c4988e5d67bc1",
+      "testedExtractionSha256": "1144023423a836db2b91a2e8ac503b1119a36ff932a88311ff0c4988e5d67bc1",
+      "match": true
+    },
+    {
+      "path": "services/core/services/optionalReadBudget.js",
+      "finalSha256": "23314e2e1c7320374dfc2a94ce74bda39d0fea33e557e058323b18a2180e730f",
+      "testedExtractionSha256": "23314e2e1c7320374dfc2a94ce74bda39d0fea33e557e058323b18a2180e730f",
+      "match": true
+    },
+    {
+      "path": "services/core/services/passwordRecovery.js",
+      "finalSha256": "fdfa4eec639d39462fb1d2a09ff2eca0365e046294aa20b40ab00cf6173698ac",
+      "testedExtractionSha256": "fdfa4eec639d39462fb1d2a09ff2eca0365e046294aa20b40ab00cf6173698ac",
+      "match": true
+    },
+    {
+      "path": "services/core/services/providerBudget.js",
+      "finalSha256": "3a1083b4f740f44e4006ffc3470bcbb815cd08892d5a77d598ec21e18ebb912f",
+      "testedExtractionSha256": "3a1083b4f740f44e4006ffc3470bcbb815cd08892d5a77d598ec21e18ebb912f",
+      "match": true
+    },
+    {
+      "path": "services/core/services/providerRefresh.js",
+      "finalSha256": "cfeecfb35b015c80c3468e863d92dba7a85277f856508d47c3a8e7b8b52f3e0a",
+      "testedExtractionSha256": "cfeecfb35b015c80c3468e863d92dba7a85277f856508d47c3a8e7b8b52f3e0a",
+      "match": true
+    },
+    {
+      "path": "services/core/services/recommendationService.js",
+      "finalSha256": "28569026cf37b404d3c78263c66e555df2eaed1492a437d90e6492081e9f7e89",
+      "testedExtractionSha256": "28569026cf37b404d3c78263c66e555df2eaed1492a437d90e6492081e9f7e89",
+      "match": true
+    },
+    {
+      "path": "services/core/services/reconciliationCoordinator.js",
+      "finalSha256": "b2c6821f9f34961bfca65dc1f04a87bd36843c68dfaf36389c4b7e0d3418ba70",
+      "testedExtractionSha256": "b2c6821f9f34961bfca65dc1f04a87bd36843c68dfaf36389c4b7e0d3418ba70",
+      "match": true
+    },
+    {
+      "path": "services/core/services/scheduleService.js",
+      "finalSha256": "df191fba93326956bb187f74a0b7bd5c6fb9284977b3a38270f61f64fc736db3",
+      "testedExtractionSha256": "df191fba93326956bb187f74a0b7bd5c6fb9284977b3a38270f61f64fc736db3",
+      "match": true
+    },
+    {
+      "path": "services/core/services/streakService.js",
+      "finalSha256": "0f9436823cf673b39b400ed76927d5487824ee548904a0eb3fbb0c94cc3752d9",
+      "testedExtractionSha256": "0f9436823cf673b39b400ed76927d5487824ee548904a0eb3fbb0c94cc3752d9",
+      "match": true
+    },
+    {
+      "path": "services/core/services/studyDeadlineService.js",
+      "finalSha256": "ff1d402aae4f2b65a92f0513e77b7115bbab042bf12b6e98fbdb57e1f12a547c",
+      "testedExtractionSha256": "ff1d402aae4f2b65a92f0513e77b7115bbab042bf12b6e98fbdb57e1f12a547c",
+      "match": true
+    },
+    {
+      "path": "services/core/services/studyFactService.js",
+      "finalSha256": "e41c0aa973567ecbf963fbd614949f4aa927e469b99d21490cc923fabc58d7bc",
+      "testedExtractionSha256": "e41c0aa973567ecbf963fbd614949f4aa927e469b99d21490cc923fabc58d7bc",
+      "match": true
+    },
+    {
+      "path": "services/core/services/studyService.js",
+      "finalSha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a",
+      "testedExtractionSha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a",
+      "match": true
+    },
+    {
+      "path": "services/core/services/verificationMail.js",
+      "finalSha256": "10640613275e0c06ea2094b578b3b6ac7697655c4e406b6e4837432b87db1417",
+      "testedExtractionSha256": "10640613275e0c06ea2094b578b3b6ac7697655c4e406b6e4837432b87db1417",
+      "match": true
+    },
+    {
+      "path": "services/core/services/weakSkillsReadService.js",
+      "finalSha256": "3bb9cdd291d95e924a3a0b4603314009281fb3b75b5b4ea907c3389334735f4c",
+      "testedExtractionSha256": "3bb9cdd291d95e924a3a0b4603314009281fb3b75b5b4ea907c3389334735f4c",
+      "match": true
+    },
+    {
+      "path": "services/core/utils/pagination.js",
+      "finalSha256": "77c47b98902c4b134cc3b1a823869fa1cc7d817cd22000906f359342652a1f14",
+      "testedExtractionSha256": "77c47b98902c4b134cc3b1a823869fa1cc7d817cd22000906f359342652a1f14",
+      "match": true
+    },
+    {
+      "path": "services/core/utils/userDto.js",
+      "finalSha256": "88ddf6c1c0569a813c197fccfdf7b532fe4e92f5cfad32b81bcd11d292f5246d",
+      "testedExtractionSha256": "88ddf6c1c0569a813c197fccfdf7b532fe4e92f5cfad32b81bcd11d292f5246d",
+      "match": true
+    },
+    {
+      "path": "services/core/utils/validation.js",
+      "finalSha256": "cba14a217648965c50b48b3b9c44d651c5d5e118bde4aec5cd1e5054a8c6bada",
+      "testedExtractionSha256": "cba14a217648965c50b48b3b9c44d651c5d5e118bde4aec5cd1e5054a8c6bada",
+      "match": true
+    },
+    {
+      "path": "services/interview/package.json",
+      "finalSha256": "5657095412fd787c7f8bf3c081543b26db712436ddec9df9f987434678b927ae",
+      "testedExtractionSha256": "5657095412fd787c7f8bf3c081543b26db712436ddec9df9f987434678b927ae",
+      "match": true
+    },
+    {
+      "path": "services/learn/package.json",
+      "finalSha256": "31a83bf927eafc0385f328c9540d14b66750d537cfebfc610735874c042dfef6",
+      "testedExtractionSha256": "31a83bf927eafc0385f328c9540d14b66750d537cfebfc610735874c042dfef6",
+      "match": true
+    },
+    {
+      "path": "tests/guards/study-room.test.js",
+      "finalSha256": "932dfe382f81ebb69e4ec82cad3836b6a49cad58b0093d9db192cc3febf28992",
+      "testedExtractionSha256": "932dfe382f81ebb69e4ec82cad3836b6a49cad58b0093d9db192cc3febf28992",
+      "match": true
+    }
+  ]
+}

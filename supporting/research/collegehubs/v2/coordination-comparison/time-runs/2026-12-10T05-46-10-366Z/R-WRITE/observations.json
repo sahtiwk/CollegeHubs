@@ -1,0 +1,152 @@
+[
+  {
+    "trialId": "R-WRITE-1",
+    "arm": "R-WRITE",
+    "repeat": 1,
+    "startedUtc": "2026-12-10T05:46:11.717Z",
+    "firstAccepted": true,
+    "secondAccepted": false,
+    "before": {
+      "_id": "6b1a3ca3a8ee67ce6b14977e",
+      "status": "active",
+      "fence": 0,
+      "endAt": "2026-12-10T05:46:13.214Z",
+      "serverNow": "2026-12-10T05:46:11.723Z"
+    },
+    "firstFence": 1,
+    "afterFirst": {
+      "_id": "6b1a3ca3a8ee67ce6b14977e",
+      "status": "active",
+      "fence": 1,
+      "endAt": "2026-12-10T05:46:13.214Z",
+      "serverNow": "2026-12-10T05:46:11.740Z"
+    },
+    "requestedWaitMs": 1674,
+    "beforeSecond": {
+      "_id": "6b1a3ca3a8ee67ce6b14977e",
+      "status": "active",
+      "fence": 1,
+      "endAt": "2026-12-10T05:46:13.214Z",
+      "serverNow": "2026-12-10T05:46:13.418Z"
+    },
+    "secondError": {
+      "code": "STUDY_CLOSED",
+      "status": 409,
+      "message": "The room deadline has passed"
+    },
+    "afterSecond": {
+      "_id": "6b1a3ca3a8ee67ce6b14977e",
+      "status": "active",
+      "fence": 1,
+      "endAt": "2026-12-10T05:46:13.214Z",
+      "serverNow": "2026-12-10T05:46:13.423Z"
+    },
+    "persisted": {
+      "_id": "6b1a3ca3a8ee67ce6b14977e",
+      "hubId": "6b1a3ca3a8ee67ce6b14977f",
+      "status": "active",
+      "fence": 0,
+      "endAt": "2026-12-10T05:46:13.214Z"
+    }
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "arm": "R-WRITE",
+    "repeat": 2,
+    "startedUtc": "2026-12-10T05:46:13.438Z",
+    "firstAccepted": true,
+    "secondAccepted": false,
+    "before": {
+      "_id": "6b1a3ca5a8ee67ce6b149789",
+      "status": "active",
+      "fence": 0,
+      "endAt": "2026-12-10T05:46:14.937Z",
+      "serverNow": "2026-12-10T05:46:13.440Z"
+    },
+    "firstFence": 1,
+    "afterFirst": {
+      "_id": "6b1a3ca5a8ee67ce6b149789",
+      "status": "active",
+      "fence": 1,
+      "endAt": "2026-12-10T05:46:14.937Z",
+      "serverNow": "2026-12-10T05:46:13.444Z"
+    },
+    "requestedWaitMs": 1693,
+    "beforeSecond": {
+      "_id": "6b1a3ca5a8ee67ce6b149789",
+      "status": "active",
+      "fence": 1,
+      "endAt": "2026-12-10T05:46:14.937Z",
+      "serverNow": "2026-12-10T05:46:15.146Z"
+    },
+    "secondError": {
+      "code": "STUDY_CLOSED",
+      "status": 409,
+      "message": "The room deadline has passed"
+    },
+    "afterSecond": {
+      "_id": "6b1a3ca5a8ee67ce6b149789",
+      "status": "active",
+      "fence": 1,
+      "endAt": "2026-12-10T05:46:14.937Z",
+      "serverNow": "2026-12-10T05:46:15.149Z"
+    },
+    "persisted": {
+      "_id": "6b1a3ca5a8ee67ce6b149789",
+      "hubId": "6b1a3ca5a8ee67ce6b14978a",
+      "status": "active",
+      "fence": 0,
+      "endAt": "2026-12-10T05:46:14.937Z"
+    }
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "arm": "R-WRITE",
+    "repeat": 3,
+    "startedUtc": "2026-12-10T05:46:15.157Z",
+    "firstAccepted": true,
+    "secondAccepted": false,
+    "before": {
+      "_id": "6b1a3ca7a8ee67ce6b149794",
+      "status": "active",
+      "fence": 0,
+      "endAt": "2026-12-10T05:46:16.655Z",
+      "serverNow": "2026-12-10T05:46:15.159Z"
+    },
+    "firstFence": 1,
+    "afterFirst": {
+      "_id": "6b1a3ca7a8ee67ce6b149794",
+      "status": "active",
+      "fence": 1,
+      "endAt": "2026-12-10T05:46:16.655Z",
+      "serverNow": "2026-12-10T05:46:15.161Z"
+    },
+    "requestedWaitMs": 1694,
+    "beforeSecond": {
+      "_id": "6b1a3ca7a8ee67ce6b149794",
+      "status": "active",
+      "fence": 1,
+      "endAt": "2026-12-10T05:46:16.655Z",
+      "serverNow": "2026-12-10T05:46:16.860Z"
+    },
+    "secondError": {
+      "code": "STUDY_CLOSED",
+      "status": 409,
+      "message": "The room deadline has passed"
+    },
+    "afterSecond": {
+      "_id": "6b1a3ca7a8ee67ce6b149794",
+      "status": "active",
+      "fence": 1,
+      "endAt": "2026-12-10T05:46:16.655Z",
+      "serverNow": "2026-12-10T05:46:16.863Z"
+    },
+    "persisted": {
+      "_id": "6b1a3ca7a8ee67ce6b149794",
+      "hubId": "6b1a3ca7a8ee67ce6b149795",
+      "status": "active",
+      "fence": 0,
+      "endAt": "2026-12-10T05:46:16.655Z"
+    }
+  }
+]

@@ -1,0 +1,54 @@
+2026-12-09T16:06:28.460Z fixture-stage connecting
+2026-12-09T16:06:28.948Z fixture-stage scanner-start
+2026-12-09T16:06:28.951Z fixture-stage scanner-ready
+2026-12-09T16:06:32.699Z fixture-stage connecting
+2026-12-09T16:06:33.063Z fixture-stage scanner-start
+2026-12-09T16:06:33.067Z fixture-stage scanner-ready
+2026-12-09T16:06:37.625Z fixture-stage connecting
+2026-12-09T16:06:37.963Z fixture-stage scanner-start
+2026-12-09T16:06:37.966Z fixture-stage scanner-ready
+2026-12-09T16:06:42.735Z fixture-stage connecting
+2026-12-09T16:06:43.018Z fixture-stage scanner-start
+2026-12-09T16:06:43.020Z fixture-stage scanner-ready
+2026-12-09T16:06:46.825Z fixture-stage connecting
+2026-12-09T16:06:47.227Z fixture-stage scanner-start
+2026-12-09T16:06:47.230Z fixture-stage scanner-ready
+2026-12-09T16:06:50.971Z fixture-stage connecting
+2026-12-09T16:06:51.316Z fixture-stage scanner-start
+2026-12-09T16:06:51.320Z fixture-stage scanner-ready
+{"utc":"2026-12-09T16:06:55.994Z","fixtureDiagnostic":true,"kind":"command_heartbeat","started":1110,"completed":1110,"failed":0,"outstanding":[]}
+2026-12-09T16:06:57.253Z fixture-stage connecting
+2026-12-09T16:06:57.568Z fixture-stage scanner-start
+2026-12-09T16:06:57.570Z fixture-stage scanner-ready
+2026-12-09T16:07:01.281Z fixture-stage connecting
+2026-12-09T16:07:01.691Z fixture-stage scanner-start
+2026-12-09T16:07:01.695Z fixture-stage scanner-ready
+2026-12-09T16:07:05.353Z fixture-stage connecting
+2026-12-09T16:07:05.630Z fixture-stage scanner-start
+2026-12-09T16:07:05.633Z fixture-stage scanner-ready
+2026-12-09T16:07:10.634Z fixture-stage connecting
+2026-12-09T16:07:10.973Z fixture-stage scanner-start
+2026-12-09T16:07:10.975Z fixture-stage scanner-ready
+2026-12-09T16:07:13.681Z fixture-stage connecting
+2026-12-09T16:07:14.011Z fixture-stage scanner-start
+2026-12-09T16:07:14.013Z fixture-stage scanner-ready
+2026-12-09T16:07:17.117Z fixture-stage connecting
+2026-12-09T16:07:17.596Z fixture-stage scanner-start
+2026-12-09T16:07:17.598Z fixture-stage scanner-ready
+2026-12-09T16:07:20.071Z fixture-stage connecting
+2026-12-09T16:07:20.361Z fixture-stage scanner-start
+2026-12-09T16:07:20.364Z fixture-stage scanner-ready
+2026-12-09T16:07:23.590Z fixture-stage connecting
+2026-12-09T16:07:24.001Z fixture-stage scanner-start
+2026-12-09T16:07:24.004Z fixture-stage scanner-ready
+2026-12-09T16:07:26.424Z fixture-stage connecting
+2026-12-09T16:07:26.809Z fixture-stage scanner-start
+2026-12-09T16:07:26.813Z fixture-stage scanner-ready
+2026-12-09T16:07:29.805Z fixture-stage connecting
+2026-12-09T16:07:30.170Z fixture-stage scanner-start
+2026-12-09T16:07:30.174Z fixture-stage scanner-ready
+{"utc":"2026-12-09T16:07:34.823Z","fixtureDiagnostic":true,"kind":"command_heartbeat","started":350,"completed":349,"failed":0,"outstanding":[{"command":"find","collection":"hubs","ageMs":1}]}
+{"utc":"2026-12-09T16:07:39.826Z","fixtureDiagnostic":true,"kind":"command_heartbeat","started":721,"completed":721,"failed":0,"outstanding":[]}
+{"utc":"2026-12-09T16:07:44.827Z","fixtureDiagnostic":true,"kind":"command_heartbeat","started":1121,"completed":1121,"failed":0,"outstanding":[]}
+{"utc":"2026-12-09T16:07:49.840Z","fixtureDiagnostic":true,"kind":"command_heartbeat","started":1471,"completed":1471,"failed":0,"outstanding":[]}
+{"utc":"2026-12-09T16:07:54.840Z","fixtureDiagnostic":true,"kind":"command_heartbeat","started":3133,"completed":3132,"failed":0,"outstanding":[{"command":"find","collection":"hubs","ageMs":0}]}

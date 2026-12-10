@@ -1,0 +1,482 @@
+[
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "insert",
+    "requestId": 6,
+    "collection": "studyrooms",
+    "monoMs": 1276.6159
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "insert",
+    "requestId": 6,
+    "durationMs": 5,
+    "monoMs": 1281.1636
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "update",
+    "requestId": 7,
+    "collection": "studyrooms",
+    "monoMs": 1282.4177
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "update",
+    "requestId": 7,
+    "durationMs": 4,
+    "monoMs": 1286.5931
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 8,
+    "collection": "studyrooms",
+    "monoMs": 1291.1899
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 8,
+    "durationMs": 2,
+    "monoMs": 1293.5035
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "findAndModify",
+    "requestId": 9,
+    "collection": "studyrooms",
+    "monoMs": 1301.9603
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "findAndModify",
+    "requestId": 9,
+    "durationMs": 2,
+    "monoMs": 1303.4135
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 10,
+    "collection": "studyrooms",
+    "monoMs": 1308.352
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 10,
+    "durationMs": 1,
+    "monoMs": 1309.9477
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 12,
+    "collection": "studyrooms",
+    "monoMs": 2986.9707
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 12,
+    "durationMs": 2,
+    "monoMs": 2988.8195
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "findAndModify",
+    "requestId": 13,
+    "collection": "studyrooms",
+    "monoMs": 2990.1527
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "findAndModify",
+    "requestId": 13,
+    "durationMs": 1,
+    "monoMs": 2991.3988
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 14,
+    "collection": "studyrooms",
+    "monoMs": 2992.1331
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 14,
+    "durationMs": 1,
+    "monoMs": 2993.1497
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "abortTransaction",
+    "requestId": 15,
+    "collection": null,
+    "monoMs": 2994.2707
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "abortTransaction",
+    "requestId": 15,
+    "durationMs": 1,
+    "monoMs": 2995.8546
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "started",
+    "name": "find",
+    "requestId": 16,
+    "collection": "studyrooms",
+    "monoMs": 2997.507
+  },
+  {
+    "trialId": "R-WRITE-1",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 16,
+    "durationMs": 1,
+    "monoMs": 2998.5158
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "insert",
+    "requestId": 17,
+    "collection": "studyrooms",
+    "monoMs": 3001.0364
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "insert",
+    "requestId": 17,
+    "durationMs": 4,
+    "monoMs": 3005.3157
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "update",
+    "requestId": 18,
+    "collection": "studyrooms",
+    "monoMs": 3005.8234
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "update",
+    "requestId": 18,
+    "durationMs": 3,
+    "monoMs": 3008.3263
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 19,
+    "collection": "studyrooms",
+    "monoMs": 3008.9741
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 19,
+    "durationMs": 1,
+    "monoMs": 3010.0988
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "findAndModify",
+    "requestId": 20,
+    "collection": "studyrooms",
+    "monoMs": 3011.0274
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "findAndModify",
+    "requestId": 20,
+    "durationMs": 1,
+    "monoMs": 3012.3747
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 21,
+    "collection": "studyrooms",
+    "monoMs": 3013.1362
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 21,
+    "durationMs": 1,
+    "monoMs": 3014.2013
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 22,
+    "collection": "studyrooms",
+    "monoMs": 4715.1316
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 22,
+    "durationMs": 1,
+    "monoMs": 4716.1233
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "findAndModify",
+    "requestId": 23,
+    "collection": "studyrooms",
+    "monoMs": 4716.7425
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "findAndModify",
+    "requestId": 23,
+    "durationMs": 1,
+    "monoMs": 4717.3114
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 24,
+    "collection": "studyrooms",
+    "monoMs": 4717.5657
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 24,
+    "durationMs": 1,
+    "monoMs": 4718.0814
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "abortTransaction",
+    "requestId": 25,
+    "collection": null,
+    "monoMs": 4718.2552
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "abortTransaction",
+    "requestId": 25,
+    "durationMs": 0,
+    "monoMs": 4718.6363
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "started",
+    "name": "find",
+    "requestId": 26,
+    "collection": "studyrooms",
+    "monoMs": 4718.9616
+  },
+  {
+    "trialId": "R-WRITE-2",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 26,
+    "durationMs": 0,
+    "monoMs": 4719.3556
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "insert",
+    "requestId": 27,
+    "collection": "studyrooms",
+    "monoMs": 4720.2297
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "insert",
+    "requestId": 27,
+    "durationMs": 3,
+    "monoMs": 4723.9367
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "update",
+    "requestId": 28,
+    "collection": "studyrooms",
+    "monoMs": 4724.1738
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "update",
+    "requestId": 28,
+    "durationMs": 3,
+    "monoMs": 4727.5019
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 29,
+    "collection": "studyrooms",
+    "monoMs": 4727.8587
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 29,
+    "durationMs": 1,
+    "monoMs": 4728.4125
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "findAndModify",
+    "requestId": 30,
+    "collection": "studyrooms",
+    "monoMs": 4728.8629
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "findAndModify",
+    "requestId": 30,
+    "durationMs": 1,
+    "monoMs": 4729.4115
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 31,
+    "collection": "studyrooms",
+    "monoMs": 4729.733
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 31,
+    "durationMs": 1,
+    "monoMs": 4730.1924
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 32,
+    "collection": "studyrooms",
+    "monoMs": 6428.2977
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 32,
+    "durationMs": 1,
+    "monoMs": 6429.6803
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "findAndModify",
+    "requestId": 33,
+    "collection": "studyrooms",
+    "monoMs": 6430.5451
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "findAndModify",
+    "requestId": 33,
+    "durationMs": 1,
+    "monoMs": 6431.7205
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 34,
+    "collection": "studyrooms",
+    "monoMs": 6432.1044
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 34,
+    "durationMs": 1,
+    "monoMs": 6433.0661
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "abortTransaction",
+    "requestId": 35,
+    "collection": null,
+    "monoMs": 6433.8619
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "abortTransaction",
+    "requestId": 35,
+    "durationMs": 1,
+    "monoMs": 6434.84
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "started",
+    "name": "find",
+    "requestId": 36,
+    "collection": "studyrooms",
+    "monoMs": 6435.7932
+  },
+  {
+    "trialId": "R-WRITE-3",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 36,
+    "durationMs": 1,
+    "monoMs": 6436.8032
+  }
+]

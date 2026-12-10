@@ -1,0 +1,14 @@
+--- R-WRITE/studyService.js
++++ C-READ/studyService.js
+@@ -133,9 +133,9 @@
+   return snapshot(claims, id);
+ }
+ async function fence(context, id, session) {
+-  // All draft/submission writes and deadline closure serialize on this same document.
++  // Research candidate: read room eligibility; closure conflicts on solution writes.
+   // The predicate and timestamp run in Mongo, independent of browser/Core wall clocks.
+-  const row = await Room.findOneAndUpdate({ ...scope(context, id), ...live }, [{ $set: { fence: { $add: ['$fence', 1] } } }], { session, new: true });
++  const row = await Room.findOne({ ...scope(context, id), ...live }).session(session);
+   if (!row) fail(409, 'STUDY_CLOSED', 'The room deadline has passed');
+   return row;
+ }

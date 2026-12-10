@@ -17,7 +17,11 @@ The [original service](code/baseline/studyService.js), [revised service](code/re
 
 ## Reanalysis
 
-On a disposable copy, from the archive root, run these commands with Python 3. The first regenerates the batch and request records from all 90 measured jobs. The second regenerates the report. Inspect the original [plan](2026-12-10T09-42-18-642Z/plan.json) and [protocol](2026-12-10T09-42-18-642Z/PROTOCOL.md) for scheduling and workload details. The two pilots were excluded. The report describes the wider local study. This release covers the measured paired run and both restart runs. Other experiments and pilot archives are outside this release. The service files are scoped snapshots and running the application requires its dependencies and checkout. The manifest records SHA-256 for the original published files. Regenerated text line endings may differ across operating systems.
+On a disposable copy, from the archive root, run these commands with Python 3. The first regenerates the batch and request records from all 90 measured jobs. The second regenerates the report. Inspect the original [plan](2026-12-10T09-42-18-642Z/plan.json) and [protocol](2026-12-10T09-42-18-642Z/PROTOCOL.md) for scheduling and workload details. The two pilots were excluded. The report describes the wider local study. This release covers the measured paired run and both restart runs. The supporting directory now publishes the other experiments and excluded pilots. The service files are scoped snapshots and running the application requires its dependencies and checkout. The manifest records SHA-256 for the original published files. Regenerated text line endings may differ across operating systems.
 
     python 2026-12-10T09-42-18-642Z/analyze-performance.py 2026-12-10T09-42-18-642Z
     python report-performance.py 2026-12-10T09-42-18-642Z
+
+## Supporting experiments
+
+[Claim-to-run index and supporting evidence](supporting/README.md) includes boundary, ablation, recovery, browser, backlog, profiling, correctness, pilot and replay records.

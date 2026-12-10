@@ -1,0 +1,3466 @@
+{
+  "COMBINED-REPLAY.md": {
+    "bytes": 1834,
+    "sha256": "773bd565926bd3f2307a7ae718ef0b7212fff54faf993a901ad4172e5a777172"
+  },
+  "LICENSE": {
+    "bytes": 1371,
+    "sha256": "50cc29be362768b10d29a23a965367640a89885308c17e35afd88bdf9c225a16"
+  },
+  "apps/web/package.json": {
+    "bytes": 822,
+    "sha256": "8da9248311c03fae9f567c7c60e7db5881ee3eeaa6350c572bf7dc43411234fa"
+  },
+  "apps/web/src/realtime/study.js": {
+    "bytes": 761,
+    "sha256": "e2a7e9c4c2421ae4b003647d0adbd59ffd74955221ffdbe4b7b364f315c91d0b"
+  },
+  "baseline/LICENSE": {
+    "bytes": 1371,
+    "sha256": "50cc29be362768b10d29a23a965367640a89885308c17e35afd88bdf9c225a16"
+  },
+  "baseline/apps/web/package.json": {
+    "bytes": 822,
+    "sha256": "8da9248311c03fae9f567c7c60e7db5881ee3eeaa6350c572bf7dc43411234fa"
+  },
+  "baseline/apps/web/src/realtime/study.js": {
+    "bytes": 761,
+    "sha256": "e2a7e9c4c2421ae4b003647d0adbd59ffd74955221ffdbe4b7b364f315c91d0b"
+  },
+  "baseline/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "baseline/package.json": {
+    "bytes": 2409,
+    "sha256": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24"
+  },
+  "baseline/packages/contracts/arcade-daily.cjs": {
+    "bytes": 543,
+    "sha256": "fabe4a91570d17fba7547faeffd34791c6f3fbadc22df49ec36f29c65d95468b"
+  },
+  "baseline/packages/contracts/arcade-games.json": {
+    "bytes": 2479,
+    "sha256": "f3e60c05c34d1d2f71f070d4785d1ece53f3ffc4475e4db23ce784919f25d5c9"
+  },
+  "baseline/packages/contracts/channel.cjs": {
+    "bytes": 2544,
+    "sha256": "b26a5eddfff46cdab631fbe61357df2949bb311490392fb265bd254b790b9d31"
+  },
+  "baseline/packages/contracts/day-policy.cjs": {
+    "bytes": 536,
+    "sha256": "e06a765ad38e1452e9cf0df15a03dc2d10b70dd4c792014587572c66082367ac"
+  },
+  "baseline/packages/contracts/delivery-policy.cjs": {
+    "bytes": 499,
+    "sha256": "57be3d57cc50e2d326ab61a82c52c7cff277b3359166bd57c9f73b96d4d6ff60"
+  },
+  "baseline/packages/contracts/feedback-stream.cjs": {
+    "bytes": 3750,
+    "sha256": "5e86eead1685adb6d1b967f81684816660d3c63ec20119db61651259224b32a5"
+  },
+  "baseline/packages/contracts/inference.cjs": {
+    "bytes": 3857,
+    "sha256": "0ae1210e703a78ae7d264f1e639d8868bccd28dbbadabcf17eeb23af9bb3900f"
+  },
+  "baseline/packages/contracts/learn-curricula.json": {
+    "bytes": 3641,
+    "sha256": "a20f2861afc850116fe0598b4775a4aadd37d5607b970d5880dcfc510f0022e2"
+  },
+  "baseline/packages/contracts/learn-topics.cjs": {
+    "bytes": 1367,
+    "sha256": "22aa57f5096a2423257d36ea6307a18ecc7ba2d30e76f84f2f80272b80731b56"
+  },
+  "baseline/packages/contracts/module-events.schema.json": {
+    "bytes": 11293,
+    "sha256": "df79822e3a0d5e89f1845d82771fc52047c75c4aed70351ca896555ecc4ad75d"
+  },
+  "baseline/packages/contracts/module-principal.schema.json": {
+    "bytes": 1943,
+    "sha256": "e5c22bcefd1ae5309b973fd734a491478a5a9d0c283207bc44a11154c024e601"
+  },
+  "baseline/packages/contracts/module-read.cjs": {
+    "bytes": 5893,
+    "sha256": "8359ff26004a99ead7ac9b2c8430363e9a0bf6b71c93612821c43588b2fdf2a8"
+  },
+  "baseline/packages/contracts/module-session.cjs": {
+    "bytes": 1604,
+    "sha256": "9a7bcd440278dc96cf015fa4482eedcef3020279831d399b498247a996a90690"
+  },
+  "baseline/packages/contracts/module-token.cjs": {
+    "bytes": 2808,
+    "sha256": "b0b3e2d68db5e57396a6baee87d672d3f338a1e49e4cc8af70bc8615b3c3b34f"
+  },
+  "baseline/packages/contracts/package.json": {
+    "bytes": 679,
+    "sha256": "41dd5ed123767ce8d4804ee4909198498c598f0b1703b8f2aa14577a07773af9"
+  },
+  "baseline/services/arcade/package.json": {
+    "bytes": 401,
+    "sha256": "4b967549c0d378114f12aa271304247ee73ca9ed87a2d15c68930ff5fa00b28e"
+  },
+  "baseline/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "baseline/services/core/config/achievements.js": {
+    "bytes": 990,
+    "sha256": "9d150ce43149cc7a94a49252a0b6ce9c22f0f3f9163c5531b9b2d80e306d75bf"
+  },
+  "baseline/services/core/config/auraRules.arcade.v1.json": {
+    "bytes": 287,
+    "sha256": "329ecd3ea492920eb79f1b142762ff692c1984d6cdaa551ba1f1727f2ee5b1d5"
+  },
+  "baseline/services/core/config/auraRules.arcade.v2.json": {
+    "bytes": 300,
+    "sha256": "b9d9d17ac1f2ef21c1e73290f45ede28ca389ea0e32ea720ddd0b357fc8a00e9"
+  },
+  "baseline/services/core/config/auraRules.arcade.v3.json": {
+    "bytes": 373,
+    "sha256": "5cdd9de0d9fd9a990bcbb8a867f917089c4be6159d6e709073cda3a61436fac9"
+  },
+  "baseline/services/core/config/auraRules.arcade.v4.json": {
+    "bytes": 505,
+    "sha256": "7baaf7814b6b40df978cc1f059e082b8b112099f3de3e87a8fad77d0c196abfc"
+  },
+  "baseline/services/core/config/auraRules.arcade.v5.json": {
+    "bytes": 718,
+    "sha256": "8984562b71b0552400e98f75128703d0b8426c82602f0430ab35cf3af72fdc86"
+  },
+  "baseline/services/core/config/auraRules.future.v1.json": {
+    "bytes": 337,
+    "sha256": "794944f9703111641cd483b4efedc9eb3003305cffda07180452fef8ceb938e3"
+  },
+  "baseline/services/core/config/auraRules.interview.v1.json": {
+    "bytes": 225,
+    "sha256": "0d7e0b5022c6328b606ca68ddb773700f4397931988c1fa2981210253b299426"
+  },
+  "baseline/services/core/config/auraRules.learn.paths.v1.json": {
+    "bytes": 243,
+    "sha256": "67a56b183119e709b61fa7679a8fac347e99d9c8924917de31dbb3e21bd45a08"
+  },
+  "baseline/services/core/config/auraRules.learn.v1.json": {
+    "bytes": 302,
+    "sha256": "cf2824cb9394c83ef1498929bea858bc75e0ecccd69f9519c67cfc8f048b2474"
+  },
+  "baseline/services/core/config/auraRules.learn.v2.json": {
+    "bytes": 360,
+    "sha256": "824730b43b4116756c7fb2fa63c6b84e90dbf5e755f4307e43588eb663fe3028"
+  },
+  "baseline/services/core/config/auraRules.v1.json": {
+    "bytes": 432,
+    "sha256": "35e8073eedbdc6a99727d388719b7a619c7b8f6dece0d4ad7ee6159d7acbb91a"
+  },
+  "baseline/services/core/config/auth.js": {
+    "bytes": 2455,
+    "sha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615"
+  },
+  "baseline/services/core/config/calendar.seed.json": {
+    "bytes": 469,
+    "sha256": "48ac496cf16e4ca989c1a1b82b3855957d98fac03cf8ecbd4c4555fddd99d9bf"
+  },
+  "baseline/services/core/config/calendarPolicy.js": {
+    "bytes": 3857,
+    "sha256": "3a9ce72b40992d2c527f62cbdabaadefd682e5e3a1dfe26467bb4bc861d5bc3a"
+  },
+  "baseline/services/core/config/calendars/cvr-iv-btech-2026-27.json": {
+    "bytes": 1627,
+    "sha256": "14dbd3c71c13a5a9ee48e1cc8f3c1745d7aa76ee7395b66a03af3d6eab2d27b8"
+  },
+  "baseline/services/core/config/collegeRegistry.js": {
+    "bytes": 1407,
+    "sha256": "d55ed863a2bbf7b495b9abc7da08775d8691d33ec0f8d1499dc51e71a77fb5b5"
+  },
+  "baseline/services/core/config/colleges.seed.json": {
+    "bytes": 1247,
+    "sha256": "b86f91faa0498099dae2a003032d5e862ff2d40b5e512a1ef0d514758fcbb437"
+  },
+  "baseline/services/core/config/externalBonus.js": {
+    "bytes": 549,
+    "sha256": "d83e147de6f29224bb0b2b6a954865e917a6d97bacf16c785b1c82bca275a4f9"
+  },
+  "baseline/services/core/config/externalProviders.js": {
+    "bytes": 1334,
+    "sha256": "d0789c4370877972f5be8caadf38eda4e8225491088c6888cb9961df639501cf"
+  },
+  "baseline/services/core/config/modules.js": {
+    "bytes": 3420,
+    "sha256": "809feb97b4ffba5e074adb213871f990114f5858da25cfd0664209099faaa336"
+  },
+  "baseline/services/core/config/problems.seed.json": {
+    "bytes": 1301,
+    "sha256": "418a4b754bac9b8fb4718b04580a6a3ff2198e2c1d3fc25c16d3bd6a43cc0655"
+  },
+  "baseline/services/core/index.js": {
+    "bytes": 5244,
+    "sha256": "743ba6ea8a71dc32416f53eb2a7bbea3efef6fa1c1f38a868de7572893778917"
+  },
+  "baseline/services/core/integrations/clist.js": {
+    "bytes": 2890,
+    "sha256": "291c5ab9fb2df81addbfdbe229d349d8e1d2fc03dcf05f867ea5636a03ae1668"
+  },
+  "baseline/services/core/integrations/codeforces.js": {
+    "bytes": 2899,
+    "sha256": "0e0ff8b02f182d3135f6f376536948bbe034e868c665207c8579f6b2ef503af8"
+  },
+  "baseline/services/core/integrations/codeforcesStats.js": {
+    "bytes": 2077,
+    "sha256": "9e5aa37da965db5e1425a3bc4b397a020c2266d45e90259b983b8d3c0dacc34c"
+  },
+  "baseline/services/core/middleware/auth.js": {
+    "bytes": 1370,
+    "sha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c"
+  },
+  "baseline/services/core/middleware/authRateLimit.js": {
+    "bytes": 3231,
+    "sha256": "86a8014010abc11afab37d638508633c26bc571a2683ff81e01c46b444e07b8e"
+  },
+  "baseline/services/core/middleware/serviceAuth.js": {
+    "bytes": 764,
+    "sha256": "38e809ec9224ca152b9a253f5f5f58d9a1829226bc4d12e83118143fa2911472"
+  },
+  "baseline/services/core/migrations/0001_baseline.js": {
+    "bytes": 169,
+    "sha256": "660a4e559268c4856ee596e362007481d31288fc68be38942e36bbfa1fc0ec6d"
+  },
+  "baseline/services/core/migrations/0002_membership_notice.js": {
+    "bytes": 935,
+    "sha256": "cced8a78692fbd3ef414994b6ed2e5e5612b1079b0c53748340bef3c7da55e9e"
+  },
+  "baseline/services/core/migrations/0003_core_sessions.js": {
+    "bytes": 599,
+    "sha256": "43bd94758d09974a282ae4fa8cdb40f1db3d5586ffe6c3c1ee2fb60647bed7f3"
+  },
+  "baseline/services/core/migrations/0004_achievements.js": {
+    "bytes": 1006,
+    "sha256": "0e2eb25072649e065f2c026c7534a08f62e5dc1deddc11037f0c5d16355b4af2"
+  },
+  "baseline/services/core/migrations/runner.js": {
+    "bytes": 4174,
+    "sha256": "6285fb2c1e412732bf880957837a35ad1d24fc120b040db25f5aebcb131ea93a"
+  },
+  "baseline/services/core/models/AchievementAward.js": {
+    "bytes": 839,
+    "sha256": "53fd7f056f5b304614dae68d5b30ae0cfcb33102fdf3ce8803b857bd2e74993c"
+  },
+  "baseline/services/core/models/AuraBalance.js": {
+    "bytes": 656,
+    "sha256": "1696241bcfc7c5a60c339cebfbb5cff952d365ec3913d15432e26e09816849a8"
+  },
+  "baseline/services/core/models/AuraDayCounter.js": {
+    "bytes": 808,
+    "sha256": "f2f2dddb7695ce206ea78d85d42ae08e4f3d8a4f703bc229f03857713f59f0df"
+  },
+  "baseline/services/core/models/AuraEvent.js": {
+    "bytes": 1472,
+    "sha256": "320c03e6bc273fa11a38c53c97859204d6cbc79b2b4d596b729a0343f2381374"
+  },
+  "baseline/services/core/models/AuraRuleSet.js": {
+    "bytes": 428,
+    "sha256": "280dc1f8d4ef408e55dad346918111f4726b49b8dda0a8da99b3cdaa1a1f58c3"
+  },
+  "baseline/services/core/models/AuthSession.js": {
+    "bytes": 614,
+    "sha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f"
+  },
+  "baseline/services/core/models/AuthThrottle.js": {
+    "bytes": 313,
+    "sha256": "e4355f8fbfbe00d6b7dad301817c82fce1e4086661178280098d0e7804f5498f"
+  },
+  "baseline/services/core/models/CalendarEvent.js": {
+    "bytes": 1134,
+    "sha256": "687306165a3e393f61e29792944b3d81ccb23d63a4f8fe41dc172534416a3e57"
+  },
+  "baseline/services/core/models/Channel.js": {
+    "bytes": 820,
+    "sha256": "af4d5093e222adf2bbe1b60cabc51bd8332e06b0c68ab9a1b5557582c1fd7180"
+  },
+  "baseline/services/core/models/College.js": {
+    "bytes": 2180,
+    "sha256": "bbb9dde627c99f3eba5e3afc15623cb25cc1f0c2ad590f52c0acb2df6e96c903"
+  },
+  "baseline/services/core/models/Contest.js": {
+    "bytes": 1030,
+    "sha256": "6b20bb25d2ba14b286668f3cde059dae6188f37ca4d1d238c020ee7990fc5553"
+  },
+  "baseline/services/core/models/DailyActivity.js": {
+    "bytes": 652,
+    "sha256": "068303db0a62959e579aa7695b441866feaa56c2801a31d07568051b1c4dc822"
+  },
+  "baseline/services/core/models/ExternalAccount.js": {
+    "bytes": 1135,
+    "sha256": "4b344d18415c03fb69b7dafbd82c46900d2ca2cabb78fb42ba5f7da789707c51"
+  },
+  "baseline/services/core/models/ExternalSnapshot.js": {
+    "bytes": 730,
+    "sha256": "f27ee751b9eddef96649917ee1895786f0f77c1d3bc97f7f254fdfe17f596ca7"
+  },
+  "baseline/services/core/models/GoogleCalendarConnection.js": {
+    "bytes": 830,
+    "sha256": "e18bb0ae40028f997de6dbf9976376508f767b4e73a6a39e1a55847c6f4d67b7"
+  },
+  "baseline/services/core/models/Hub.js": {
+    "bytes": 1075,
+    "sha256": "c041c200a0edcfc12c227ceafc78b4b37af0d1cad8acca81e5c81e0d5bc617e1"
+  },
+  "baseline/services/core/models/Message.js": {
+    "bytes": 1173,
+    "sha256": "c05d25489a4df497d2466b07c3437399361329bc0b644801bba4ef11b7bc040f"
+  },
+  "baseline/services/core/models/MigrationCheckpoint.js": {
+    "bytes": 442,
+    "sha256": "ea1eb765fad9cb2e805b617c8666f935fc64929481970bceda67a3997180eba1"
+  },
+  "baseline/services/core/models/ModuleGrant.js": {
+    "bytes": 1966,
+    "sha256": "2ed8bfb49cab6cdd88da816e4c64722ffeff0b3aff53d45e81183af4417ea7cd"
+  },
+  "baseline/services/core/models/NativeFact.js": {
+    "bytes": 1177,
+    "sha256": "5fd74bca5a860b48bc70e9dae3c4b8d422c3fa8d292327ab4333bb3242546dc8"
+  },
+  "baseline/services/core/models/PasswordReset.js": {
+    "bytes": 536,
+    "sha256": "9b80d77e31d7f472de5cc6b6ca4087039ad7f2e7d594c76e663588a6427ad48d"
+  },
+  "baseline/services/core/models/PeerReview.js": {
+    "bytes": 628,
+    "sha256": "dd44ab51e8d6c90e511113a7253424529c46f6d879a7bbdc2f5139fbc6650381"
+  },
+  "baseline/services/core/models/Post.js": {
+    "bytes": 868,
+    "sha256": "21b5c3fcab71edddc4fe23f5022d35bed7f4f6d2901e1a898ef00f264b5847fa"
+  },
+  "baseline/services/core/models/Problem.js": {
+    "bytes": 633,
+    "sha256": "2212403f462e38fda8fd822638e93ae448e41a138eab2fc4f1ffa1e335f95d10"
+  },
+  "baseline/services/core/models/ProviderRequestLease.js": {
+    "bytes": 250,
+    "sha256": "edf7249cc3b5b65e0f4c218cfa13adfc43b4a2acc918d625c25288d2f3d6867c"
+  },
+  "baseline/services/core/models/ReconciliationLease.js": {
+    "bytes": 446,
+    "sha256": "3a7032b108cebd4f06b8102ee6d92379dada227b8fd520c97d7526c7b1d6d236"
+  },
+  "baseline/services/core/models/ServiceCredential.js": {
+    "bytes": 891,
+    "sha256": "62362886526d44af74a92fad7adf92712421c4ddaee2602aa3a0733aab521ab2"
+  },
+  "baseline/services/core/models/StudyRoom.js": {
+    "bytes": 1349,
+    "sha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa"
+  },
+  "baseline/services/core/models/StudySolution.js": {
+    "bytes": 1054,
+    "sha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "baseline/services/core/models/User.js": {
+    "bytes": 4042,
+    "sha256": "9eb5c534558172dc615ae5d0796e49ef20f7b5d7b56817d18dc40f3c09a34798"
+  },
+  "baseline/services/core/models/VerificationChallenge.js": {
+    "bytes": 768,
+    "sha256": "7ea76dc0aa53f6e5c579ce97c3cd01469b9fb2f39b6d585222a80d03d816374b"
+  },
+  "baseline/services/core/package.json": {
+    "bytes": 935,
+    "sha256": "347b9e6573ac325ea49d5ddb3d3d1e1d0470f9ad520b300bd21437c048b313ab"
+  },
+  "baseline/services/core/realtime/channelHandlers.js": {
+    "bytes": 1669,
+    "sha256": "9da9f92680853a6b19bbe518b1a6185194149ff14d9fa448c16f18e95ef200e1"
+  },
+  "baseline/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "baseline/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "baseline/services/core/routes/auraEventRoutes.js": {
+    "bytes": 1271,
+    "sha256": "5768fc8b36b769e5af0e3f0877a54492241d4538d83e54f012c1bfa4414924dd"
+  },
+  "baseline/services/core/routes/auraRoutes.js": {
+    "bytes": 1869,
+    "sha256": "e628204e2c8db2f894967ce8635cd4591888ed877e98ab662974bedf55ce9069"
+  },
+  "baseline/services/core/routes/authRoutes.js": {
+    "bytes": 3323,
+    "sha256": "672691d566c1117aea61ee5830a51dfc1ed7633da4c98c5f5cac779fdac1d9fa"
+  },
+  "baseline/services/core/routes/calendarRoutes.js": {
+    "bytes": 1745,
+    "sha256": "9918e2eebfcb62e95e7ff0b1682eef0bb2a2a4a73c65ea47f3389edc31822d1b"
+  },
+  "baseline/services/core/routes/channelRoutes.js": {
+    "bytes": 957,
+    "sha256": "484025464ad43d24c252bc37a82416e04f56b01262f8ccf45cd4c308663bee69"
+  },
+  "baseline/services/core/routes/coreSessionRoutes.js": {
+    "bytes": 916,
+    "sha256": "a8e0b0d958025c287080e6c5123c3870773584a71295fbddb1d59ab702adb70d"
+  },
+  "baseline/services/core/routes/externalAccountRoutes.js": {
+    "bytes": 1241,
+    "sha256": "811f5567fcfc82a12d99eab31de40877a8087b461d27a335ebbf5123b44aa190"
+  },
+  "baseline/services/core/routes/googleAuthRoutes.js": {
+    "bytes": 5308,
+    "sha256": "82ee20d9c55d060bc5729254ddda7126a42b131c9f96f7ca63fa457949eb0425"
+  },
+  "baseline/services/core/routes/googleCalendarRoutes.js": {
+    "bytes": 1950,
+    "sha256": "e2696b3688513688b4c38d4809ccd67e15da469506c4ec2be25c0c498d04e78e"
+  },
+  "baseline/services/core/routes/hubRoutes.js": {
+    "bytes": 1429,
+    "sha256": "7d78463ac815d9cbf499a32ff2b5f3403332dc11eba9dc40335ad6646fac132d"
+  },
+  "baseline/services/core/routes/meRoutes.js": {
+    "bytes": 3189,
+    "sha256": "a325197e6345adc970301e8f61f147d70041958e60e04e64b1059f4051161ee7"
+  },
+  "baseline/services/core/routes/messageRoutes.js": {
+    "bytes": 811,
+    "sha256": "3c84d8486057c6b5a477784f8da41c287a5bb9017b80feb783433f04ec49c1b3"
+  },
+  "baseline/services/core/routes/moduleAuthRoutes.js": {
+    "bytes": 2685,
+    "sha256": "32d7ba298d085b2260779c1e161d3f97d0768ce6f3e5c062f88389c0dbee0197"
+  },
+  "baseline/services/core/routes/moduleProgressRoutes.js": {
+    "bytes": 984,
+    "sha256": "471f1bd3356dbb50d671b1c5523a22daa67729163eff2c418c1ee22ed7b0820f"
+  },
+  "baseline/services/core/routes/postRoutes.js": {
+    "bytes": 2345,
+    "sha256": "34ff0dfe54f9e4279ee7ddad600ff8d4ce36c2872c37edce3eb204bd68482ac6"
+  },
+  "baseline/services/core/routes/recommendationRoutes.js": {
+    "bytes": 1987,
+    "sha256": "a03d23288257b104865f927c997f8a4326bd2a225239e35588722f8979852e2b"
+  },
+  "baseline/services/core/routes/studyRoutes.js": {
+    "bytes": 1669,
+    "sha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be"
+  },
+  "baseline/services/core/routes/userRoutes.js": {
+    "bytes": 2361,
+    "sha256": "3b68eb122a3aa78fc64093bd7647bd1a252cfc2d4501999009456885d89ea7f0"
+  },
+  "baseline/services/core/routes/verificationRoutes.js": {
+    "bytes": 1351,
+    "sha256": "b89b1199b4d9dad4e74eaa104192b9f61095adf5b885e114998e917d74b92d41"
+  },
+  "baseline/services/core/scripts/membershipCutover.js": {
+    "bytes": 1292,
+    "sha256": "f779ddfa8744df554c31bd272e9206475fed3a3b777530cfa8cb4a77deb6ffbe"
+  },
+  "baseline/services/core/scripts/migrate.js": {
+    "bytes": 1134,
+    "sha256": "0fb76be5ce17f05ac782a9a912c3ede32fb6cdf9e220eee1560c08d8843d3383"
+  },
+  "baseline/services/core/scripts/provisionHubs.js": {
+    "bytes": 1102,
+    "sha256": "f3fbf218f69e0929ea0e58168db628d5b81458f8042e03df863d533eff435b24"
+  },
+  "baseline/services/core/scripts/provisionModuleService.js": {
+    "bytes": 2130,
+    "sha256": "ddb9e4a09c1ac1e85daee575f014da07baf2034ec042110a0574e4f6d010fed4"
+  },
+  "baseline/services/core/scripts/reconcileRewards.js": {
+    "bytes": 829,
+    "sha256": "2f223be22df9f34dad731cfe638daeed2fa7ae1ad1fe847dd77cc435c180c385"
+  },
+  "baseline/services/core/scripts/resetDemo.js": {
+    "bytes": 5250,
+    "sha256": "0bb68f9832310c12f6499027d6b40dd11ac1bede683fe9b1307eec73aca60d3f"
+  },
+  "baseline/services/core/scripts/reviewExternalAccount.js": {
+    "bytes": 1058,
+    "sha256": "8dd57a6993d64315a853659edfd7e5285321bb3d73ef666c88fe2d550302f4cf"
+  },
+  "baseline/services/core/scripts/seedCalendar.js": {
+    "bytes": 1678,
+    "sha256": "0e22573032e0e38aaeea83d6d639a3dd83575e5315c3bfa4203173dcbbb092fe"
+  },
+  "baseline/services/core/seed.js": {
+    "bytes": 202,
+    "sha256": "f1755dea7f07e48733e484ff04e7bbcd3cb86c09684f8c47e928a17eccbbbf3f"
+  },
+  "baseline/services/core/services/achievementService.js": {
+    "bytes": 2967,
+    "sha256": "83e83bca87212ebe4d8b1c0167f3d97b6860083b0e33fe38e7b1d99b1b7cc3d9"
+  },
+  "baseline/services/core/services/answerService.js": {
+    "bytes": 2983,
+    "sha256": "95bf99274c914dcf38f16aa6efb57d4c9f93bd0e5c79d46355038df60f242c84"
+  },
+  "baseline/services/core/services/auraEventService.js": {
+    "bytes": 17370,
+    "sha256": "f6939865d6b6b862336234ac09acd6e868cc32dab3a3e1c8e3321f25bd0831bb"
+  },
+  "baseline/services/core/services/auraReadService.js": {
+    "bytes": 4730,
+    "sha256": "9546502aa3d6386214f578ba8c685e9c01f1477ddba7e42578a890551a147405"
+  },
+  "baseline/services/core/services/auraService.js": {
+    "bytes": 541,
+    "sha256": "f50031a5514a6a6ede030fb9b95db5a91ef7afc51a67be7d77dbcf3c26d94766"
+  },
+  "baseline/services/core/services/calendarDates.js": {
+    "bytes": 793,
+    "sha256": "b2ae01fe54168eb90770b1989cae4e59f9ad9ef019d607804fa30954ebe2c7fd"
+  },
+  "baseline/services/core/services/calendarExport.js": {
+    "bytes": 2109,
+    "sha256": "fcd2ed2c4c2306e4d21aec12984846faf11e2549b742dadec1f206c7f76b0618"
+  },
+  "baseline/services/core/services/calendarQuery.js": {
+    "bytes": 2532,
+    "sha256": "c14ec9490c75da3e652e916dea6fa3b2cbbd4e9f93f23aa2e8234a313f7079f0"
+  },
+  "baseline/services/core/services/calendarTokenVault.js": {
+    "bytes": 1104,
+    "sha256": "9d5be0ebe39c6a363e596feeec52317f6f4d6b605a591d563858b7bdb837a740"
+  },
+  "baseline/services/core/services/coreSessionService.js": {
+    "bytes": 5832,
+    "sha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199"
+  },
+  "baseline/services/core/services/emailVerification.js": {
+    "bytes": 5849,
+    "sha256": "bfdabae5383e250785eecc722d3f6caaf49cabd86f0578ea6948af3a887b4776"
+  },
+  "baseline/services/core/services/externalAccountService.js": {
+    "bytes": 9105,
+    "sha256": "d54522d8a3996d1cffec641fe2b29c1c76355422580379bce66452ab9c1dc555"
+  },
+  "baseline/services/core/services/googleCalendarAdapter.js": {
+    "bytes": 4552,
+    "sha256": "1de81d71e319405aa32c58ea1da912eb63c3705654bc0a6d01bb039e3e112606"
+  },
+  "baseline/services/core/services/googleCalendarOAuth.js": {
+    "bytes": 1938,
+    "sha256": "6a4ab65afbbf2b2645400cdf6a49743f843a26bcd3e87cc5032d6a96406b43c7"
+  },
+  "baseline/services/core/services/googleCalendarSync.js": {
+    "bytes": 8471,
+    "sha256": "c0b17db81b82cb6a08782e3172eb88c027bb0a83102e1e47f37ac3fa15c0444e"
+  },
+  "baseline/services/core/services/googleIdentity.js": {
+    "bytes": 1488,
+    "sha256": "81031238d9ae10db89cf042bfa61fb9f61f31b887b700d1521bfa483cb91834c"
+  },
+  "baseline/services/core/services/hubAccess.js": {
+    "bytes": 2111,
+    "sha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc"
+  },
+  "baseline/services/core/services/hubPresentation.js": {
+    "bytes": 727,
+    "sha256": "42a127a017b829618412596c753da89e272eea01e5be6564724526241261dcfc"
+  },
+  "baseline/services/core/services/hubProvisioning.js": {
+    "bytes": 6619,
+    "sha256": "aebffe70ce83c21fabc9ef73db6b08da6bae952932907272fc6f9629452d5544"
+  },
+  "baseline/services/core/services/membershipCutover.js": {
+    "bytes": 1714,
+    "sha256": "54e9659ac93f59c248485c162125dcf204262c8878895847e6e1c552a1db1bc2"
+  },
+  "baseline/services/core/services/membershipPolicy.js": {
+    "bytes": 814,
+    "sha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748"
+  },
+  "baseline/services/core/services/messageService.js": {
+    "bytes": 7208,
+    "sha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d"
+  },
+  "baseline/services/core/services/moduleReadService.js": {
+    "bytes": 4899,
+    "sha256": "3dc91239f7e49893b34cb71f22f1973ac0e73112eb07d7b5544acf1cc078cd52"
+  },
+  "baseline/services/core/services/moduleTokenService.js": {
+    "bytes": 6085,
+    "sha256": "a6bb7e68da787460ab7c3ba6d297c2f411cf7bca52757e30f6b88235f48f48e8"
+  },
+  "baseline/services/core/services/nativeAuraService.js": {
+    "bytes": 5080,
+    "sha256": "458016ea60632d8325cce9867a6a34f456cdd251aafdbe6e68e9807ee45e3d6b"
+  },
+  "baseline/services/core/services/nativeFactService.js": {
+    "bytes": 2402,
+    "sha256": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960"
+  },
+  "baseline/services/core/services/optionalReadBudget.js": {
+    "bytes": 191,
+    "sha256": "23314e2e1c7320374dfc2a94ce74bda39d0fea33e557e058323b18a2180e730f"
+  },
+  "baseline/services/core/services/passwordRecovery.js": {
+    "bytes": 2667,
+    "sha256": "fdfa4eec639d39462fb1d2a09ff2eca0365e046294aa20b40ab00cf6173698ac"
+  },
+  "baseline/services/core/services/providerBudget.js": {
+    "bytes": 517,
+    "sha256": "3a1083b4f740f44e4006ffc3470bcbb815cd08892d5a77d598ec21e18ebb912f"
+  },
+  "baseline/services/core/services/providerRefresh.js": {
+    "bytes": 1673,
+    "sha256": "cfeecfb35b015c80c3468e863d92dba7a85277f856508d47c3a8e7b8b52f3e0a"
+  },
+  "baseline/services/core/services/recommendationService.js": {
+    "bytes": 4840,
+    "sha256": "28569026cf37b404d3c78263c66e555df2eaed1492a437d90e6492081e9f7e89"
+  },
+  "baseline/services/core/services/reconciliationCoordinator.js": {
+    "bytes": 2873,
+    "sha256": "b2c6821f9f34961bfca65dc1f04a87bd36843c68dfaf36389c4b7e0d3418ba70"
+  },
+  "baseline/services/core/services/scheduleService.js": {
+    "bytes": 5566,
+    "sha256": "df191fba93326956bb187f74a0b7bd5c6fb9284977b3a38270f61f64fc736db3"
+  },
+  "baseline/services/core/services/streakService.js": {
+    "bytes": 1018,
+    "sha256": "0f9436823cf673b39b400ed76927d5487824ee548904a0eb3fbb0c94cc3752d9"
+  },
+  "baseline/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "baseline/services/core/services/studyFactService.js": {
+    "bytes": 1544,
+    "sha256": "0c189d1a09d08917b1342beaf1124920aea1ac44324a4b22a2cff8acf3270625"
+  },
+  "baseline/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "baseline/services/core/services/verificationMail.js": {
+    "bytes": 4125,
+    "sha256": "10640613275e0c06ea2094b578b3b6ac7697655c4e406b6e4837432b87db1417"
+  },
+  "baseline/services/core/services/weakSkillsReadService.js": {
+    "bytes": 2381,
+    "sha256": "3bb9cdd291d95e924a3a0b4603314009281fb3b75b5b4ea907c3389334735f4c"
+  },
+  "baseline/services/core/utils/pagination.js": {
+    "bytes": 2247,
+    "sha256": "77c47b98902c4b134cc3b1a823869fa1cc7d817cd22000906f359342652a1f14"
+  },
+  "baseline/services/core/utils/userDto.js": {
+    "bytes": 2115,
+    "sha256": "88ddf6c1c0569a813c197fccfdf7b532fe4e92f5cfad32b81bcd11d292f5246d"
+  },
+  "baseline/services/core/utils/validation.js": {
+    "bytes": 2981,
+    "sha256": "cba14a217648965c50b48b3b9c44d651c5d5e118bde4aec5cd1e5054a8c6bada"
+  },
+  "baseline/services/interview/package.json": {
+    "bytes": 461,
+    "sha256": "5657095412fd787c7f8bf3c081543b26db712436ddec9df9f987434678b927ae"
+  },
+  "baseline/services/learn/package.json": {
+    "bytes": 520,
+    "sha256": "31a83bf927eafc0385f328c9540d14b66750d537cfebfc610735874c042dfef6"
+  },
+  "baseline/tests/guards/study-room.test.js": {
+    "bytes": 22293,
+    "sha256": "ed6cf3d22c4a66f9014abc3b72ed54cd29d4d1beba3a1228e829aae8534e6fff"
+  },
+  "docs/THIRD_PARTY.md": {
+    "bytes": 7226,
+    "sha256": "c19b3f1aca16ff5837bc8a6539496060192afa44f9bfb9e88694fbff7d5f6fc2"
+  },
+  "docs/open-source-manifest.md": {
+    "bytes": 5469,
+    "sha256": "58cb262137a02b1bb7c923a79069faf070a792bb8908e87c51fe89b55f7879bc"
+  },
+  "docs/transition-dependencies.md": {
+    "bytes": 22760,
+    "sha256": "7f5ee389607878a3cd7495045d42ae15ec5a2a1a85f79890bbdb0bb4f1338f2a"
+  },
+  "manuscript/CollegeHubs_Integrated_Research_Draft.pdf": {
+    "bytes": 116397,
+    "sha256": "909874b71ccf1cdca6d807d7b17623cfc5e77c43eb7b7835dae0861289c1111a"
+  },
+  "manuscript/CollegeHubs_Integrated_Research_Draft.tex": {
+    "bytes": 43032,
+    "sha256": "b632f8151ba55521deac0367483a96e2a5733267a152b9f291a5725eee59a9a5"
+  },
+  "manuscript/CollegeHubs_Integrated_Research_Draft.txt": {
+    "bytes": 41598,
+    "sha256": "b2bdd178661eefb222ff324d667e8d16ff23362e96bedfec77739cb9895cce49"
+  },
+  "manuscript/baseline-profile-cost.pdf": {
+    "bytes": 18741,
+    "sha256": "0d4476e058a0fe74a6dd8579cfbe3489938d4c4ef3e88374e7192a88c3227f5e"
+  },
+  "manuscript/svproc.cls": {
+    "bytes": 44207,
+    "sha256": "ddfc1f23edfbb51f13bb6a6e427b63c41cc9a965f08a3bc65e83c81ee9ae9560"
+  },
+  "package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "package.json": {
+    "bytes": 2409,
+    "sha256": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24"
+  },
+  "packages/contracts/arcade-daily.cjs": {
+    "bytes": 543,
+    "sha256": "fabe4a91570d17fba7547faeffd34791c6f3fbadc22df49ec36f29c65d95468b"
+  },
+  "packages/contracts/arcade-games.json": {
+    "bytes": 2479,
+    "sha256": "f3e60c05c34d1d2f71f070d4785d1ece53f3ffc4475e4db23ce784919f25d5c9"
+  },
+  "packages/contracts/channel.cjs": {
+    "bytes": 2544,
+    "sha256": "b26a5eddfff46cdab631fbe61357df2949bb311490392fb265bd254b790b9d31"
+  },
+  "packages/contracts/day-policy.cjs": {
+    "bytes": 536,
+    "sha256": "e06a765ad38e1452e9cf0df15a03dc2d10b70dd4c792014587572c66082367ac"
+  },
+  "packages/contracts/delivery-policy.cjs": {
+    "bytes": 499,
+    "sha256": "57be3d57cc50e2d326ab61a82c52c7cff277b3359166bd57c9f73b96d4d6ff60"
+  },
+  "packages/contracts/feedback-stream.cjs": {
+    "bytes": 3750,
+    "sha256": "5e86eead1685adb6d1b967f81684816660d3c63ec20119db61651259224b32a5"
+  },
+  "packages/contracts/inference.cjs": {
+    "bytes": 3857,
+    "sha256": "0ae1210e703a78ae7d264f1e639d8868bccd28dbbadabcf17eeb23af9bb3900f"
+  },
+  "packages/contracts/learn-curricula.json": {
+    "bytes": 3641,
+    "sha256": "a20f2861afc850116fe0598b4775a4aadd37d5607b970d5880dcfc510f0022e2"
+  },
+  "packages/contracts/learn-topics.cjs": {
+    "bytes": 1367,
+    "sha256": "22aa57f5096a2423257d36ea6307a18ecc7ba2d30e76f84f2f80272b80731b56"
+  },
+  "packages/contracts/module-events.schema.json": {
+    "bytes": 11293,
+    "sha256": "df79822e3a0d5e89f1845d82771fc52047c75c4aed70351ca896555ecc4ad75d"
+  },
+  "packages/contracts/module-principal.schema.json": {
+    "bytes": 1943,
+    "sha256": "e5c22bcefd1ae5309b973fd734a491478a5a9d0c283207bc44a11154c024e601"
+  },
+  "packages/contracts/module-read.cjs": {
+    "bytes": 5893,
+    "sha256": "8359ff26004a99ead7ac9b2c8430363e9a0bf6b71c93612821c43588b2fdf2a8"
+  },
+  "packages/contracts/module-session.cjs": {
+    "bytes": 1604,
+    "sha256": "9a7bcd440278dc96cf015fa4482eedcef3020279831d399b498247a996a90690"
+  },
+  "packages/contracts/module-token.cjs": {
+    "bytes": 2808,
+    "sha256": "b0b3e2d68db5e57396a6baee87d672d3f338a1e49e4cc8af70bc8615b3c3b34f"
+  },
+  "packages/contracts/package.json": {
+    "bytes": 679,
+    "sha256": "41dd5ed123767ce8d4804ee4909198498c598f0b1703b8f2aa14577a07773af9"
+  },
+  "research/collegehubs/experiments/README.md": {
+    "bytes": 4306,
+    "sha256": "9b045aa9fbacde79dd21093cbacb39aa609da07a7a18e6410c0097d818763716"
+  },
+  "research/collegehubs/experiments/guards-2026-12-08T11-40-13-306Z.tap": {
+    "bytes": 2762,
+    "sha256": "516b00002cf7d518cebd54af728ebf827eebb05e06917c849ea4f7841537e301"
+  },
+  "research/collegehubs/experiments/guards-2026-12-08T11-40-13-306Z.tap.json": {
+    "bytes": 141,
+    "sha256": "bc6b6803bf35502cc74dba83903796c8e68ec013f06fb44ebed3453cb96f2c85"
+  },
+  "research/collegehubs/experiments/run-guards.cjs": {
+    "bytes": 834,
+    "sha256": "3c5ce78f7a00071a199c313e73cb11e2406e9c0243172e2f5641c63eb6de9f52"
+  },
+  "research/collegehubs/experiments/run.cjs": {
+    "bytes": 14416,
+    "sha256": "787185b47e049867e6df9e9d33cec7fd3376cd91e9e6e254c712280e460060fb"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/environment.json": {
+    "bytes": 1724,
+    "sha256": "dfc63700922a5422f3f6d59c3d65e14de2f00efcd67c6bd6c3a519049659b9e2"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/failure.json": {
+    "bytes": 1543,
+    "sha256": "725af5da58ee38d6b02808076cdeb3641dc6786540182d94fe4c430809476679"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/run.cjs": {
+    "bytes": 13834,
+    "sha256": "8bb6d31edc83a9f3c3c1511c65cb967c3a125e8b219a59503d942187ce8c7dfc"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/source/package.json": {
+    "bytes": 2409,
+    "sha256": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/source/services/core/models/StudyRoom.js": {
+    "bytes": 1349,
+    "sha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/source/services/core/models/StudySolution.js": {
+    "bytes": 1054,
+    "sha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/source/services/core/services/nativeFactService.js": {
+    "bytes": 2402,
+    "sha256": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/source/tests/guards/study-room.test.js": {
+    "bytes": 22293,
+    "sha256": "ed6cf3d22c4a66f9014abc3b72ed54cd29d4d1beba3a1228e829aae8534e6fff"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/summary.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/without_close_transaction.js": {
+    "bytes": 18866,
+    "sha256": "4fe131f60892019ec7673d83011de2a31b28548f1581bd0991141361008b00dc"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/without_final_fence.js": {
+    "bytes": 18815,
+    "sha256": "4c6caedacc13b6cbdbeab0ef35d23d26355490e0a72a1e79aa28d4e5ac92e851"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-23-26-881Z/without_revision_cas.js": {
+    "bytes": 18742,
+    "sha256": "e7bdfb397c284e293643ea435dc5724caed43bb2b416f108c50719eab85ac803"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/completion.json": {
+    "bytes": 84,
+    "sha256": "c90ef53857de5b13458dd47dd13686492fbd4e4f9542375a6c19cb24730677bd"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/environment.json": {
+    "bytes": 1724,
+    "sha256": "66db9b606e0fb2c9671a3f2aa647b2b7494ac59f457bc483d66bfef3570a5453"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "a2d05348611c31699a61d1726a29cc066282fd03b15a0e1d94a4ff9504e93590"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/observations.jsonl": {
+    "bytes": 320096,
+    "sha256": "d401b74ff1ad9ef86cba6088ada18671efab3a8cd5b9040b59389af4d941de5c"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/run.cjs": {
+    "bytes": 14416,
+    "sha256": "787185b47e049867e6df9e9d33cec7fd3376cd91e9e6e254c712280e460060fb"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/source/package.json": {
+    "bytes": 2409,
+    "sha256": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/source/services/core/models/StudyRoom.js": {
+    "bytes": 1349,
+    "sha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/source/services/core/models/StudySolution.js": {
+    "bytes": 1054,
+    "sha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/source/services/core/services/nativeFactService.js": {
+    "bytes": 2402,
+    "sha256": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/source/tests/guards/study-room.test.js": {
+    "bytes": 22293,
+    "sha256": "ed6cf3d22c4a66f9014abc3b72ed54cd29d4d1beba3a1228e829aae8534e6fff"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/summary.json": {
+    "bytes": 30831,
+    "sha256": "e8b5dc9cc81de18e0aec13f12191a5a079817ebe9e399531fdd28576bc22c373"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/without_close_transaction.js": {
+    "bytes": 18866,
+    "sha256": "4fe131f60892019ec7673d83011de2a31b28548f1581bd0991141361008b00dc"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/without_final_fence.js": {
+    "bytes": 18815,
+    "sha256": "4c6caedacc13b6cbdbeab0ef35d23d26355490e0a72a1e79aa28d4e5ac92e851"
+  },
+  "research/collegehubs/experiments/runs/2026-12-08T06-30-37-936Z/without_revision_cas.js": {
+    "bytes": 18742,
+    "sha256": "e7bdfb397c284e293643ea435dc5724caed43bb2b416f108c50719eab85ac803"
+  },
+  "research/collegehubs/v2/CLAIM_MAP.md": {
+    "bytes": 5770,
+    "sha256": "9c30f2e584faef47c2cb4bce2b8f4b9687443d4e8f3c533c28babd61fc784e37"
+  },
+  "research/collegehubs/v2/PROTOCOL.md": {
+    "bytes": 5317,
+    "sha256": "f1b849f209fec3cfa9e7cde6e8060b7fe88d9b412b1e86d227aa6205e355bf35"
+  },
+  "research/collegehubs/v2/README.md": {
+    "bytes": 9089,
+    "sha256": "4315fa27cd77c713c09f1b1e56cd6564ed66efc58d7e5f7b6b2bc0fc9186901d"
+  },
+  "research/collegehubs/v2/REPLAY.md": {
+    "bytes": 2857,
+    "sha256": "7b796e272d4e21200164c897a05972063aa83236d13874ccbf05511914491278"
+  },
+  "research/collegehubs/v2/REPLAY_VALIDATION.json": {
+    "bytes": 1158,
+    "sha256": "993c7dd58a4c37c6731c5428a70ae22a2543aed7692612961178254657140258"
+  },
+  "research/collegehubs/v2/audit_provenance.py": {
+    "bytes": 2079,
+    "sha256": "75dcd79476e178384205c5d0b9a72b7940a89cf88ce3c72f57c7ab62c12cfc98"
+  },
+  "research/collegehubs/v2/award-backlog/PROTOCOL.md": {
+    "bytes": 4221,
+    "sha256": "ceef94795a9e6fdd394f46b8cdabe76cb665f831b5fbb5bee85ddfbc5a8df26a"
+  },
+  "research/collegehubs/v2/award-backlog/RESULTS.md": {
+    "bytes": 4829,
+    "sha256": "880605bce540b157f0d4c1ae1b418f0c3d79bd6ac4a0e3a1d61529d19ca81a18"
+  },
+  "research/collegehubs/v2/award-backlog/analyze.py": {
+    "bytes": 3144,
+    "sha256": "f9f409cf6b58be86aca1bf2948fd95ca64cbd08095ff016d900cb9a116a9cf22"
+  },
+  "research/collegehubs/v2/award-backlog/backlog-results.pdf": {
+    "bytes": 20162,
+    "sha256": "fba4c99d881cd973c35c5d67a3986743f16320c5ccca6cefe68923c027cd9910"
+  },
+  "research/collegehubs/v2/award-backlog/backlog-results.png": {
+    "bytes": 70650,
+    "sha256": "52e9ab6c13af6827bf212c958b29e6abb8584c2a2163ee446e585a193ed7087d"
+  },
+  "research/collegehubs/v2/award-backlog/continue.py": {
+    "bytes": 2359,
+    "sha256": "e76fd29e79361f080c23e03b888cc894caeadc1a41411f213a2c58fbe045192d"
+  },
+  "research/collegehubs/v2/award-backlog/make_restart.py": {
+    "bytes": 2278,
+    "sha256": "271a777acb8efed28ed02e5bead5a47cb1ec990b501a3b1c2bb7231642e0910f"
+  },
+  "research/collegehubs/v2/award-backlog/report.py": {
+    "bytes": 8347,
+    "sha256": "ae628c53b333037c4e480ed980bbb1504925ec7c39873ec212ed3c4b42941004"
+  },
+  "research/collegehubs/v2/award-backlog/restart-default.cjs": {
+    "bytes": 10611,
+    "sha256": "3cc5ef755bff3bd9a03058e1b3f1064a7617d2bdfaec78d0d3b8a137d03031d6"
+  },
+  "research/collegehubs/v2/award-backlog/restart-results.pdf": {
+    "bytes": 15025,
+    "sha256": "a4a1fa4aa394ec09d23ed1173aed5ef19dd57f81514bade159e00705bb99e03a"
+  },
+  "research/collegehubs/v2/award-backlog/restart-results.png": {
+    "bytes": 49387,
+    "sha256": "895cd34c68301e6281ed4ce43f48bf7e6cfd6787211d6c4a58e99bd5192e928e"
+  },
+  "research/collegehubs/v2/award-backlog/restart-runs/2026-12-09T16-22-20-437Z/PROTOCOL.md": {
+    "bytes": 4221,
+    "sha256": "ceef94795a9e6fdd394f46b8cdabe76cb665f831b5fbb5bee85ddfbc5a8df26a"
+  },
+  "research/collegehubs/v2/award-backlog/restart-runs/2026-12-09T16-22-20-437Z/analysis.json": {
+    "bytes": 1280,
+    "sha256": "9ef5013673fb79378397dce46c6d2e291d4eeaf5f60c1e568485cd1434c5aca0"
+  },
+  "research/collegehubs/v2/award-backlog/restart-runs/2026-12-09T16-22-20-437Z/database-parameters.json": {
+    "bytes": 303,
+    "sha256": "4f6eeed3ea862e8f73693aa7d0169e289629a330bb2fc1660a9c59b3f5e8409f"
+  },
+  "research/collegehubs/v2/award-backlog/restart-runs/2026-12-09T16-22-20-437Z/environment.json": {
+    "bytes": 1489,
+    "sha256": "511c8b46dd7af7e695613433ae77a5085a160b04a476bbff45660d29af7cd91c"
+  },
+  "research/collegehubs/v2/award-backlog/restart-runs/2026-12-09T16-22-20-437Z/observations.jsonl": {
+    "bytes": 2715,
+    "sha256": "ca3cdd5627e2b1b7c93ef0ae60e9b044783a969a54411a692c023453dc67ab1c"
+  },
+  "research/collegehubs/v2/award-backlog/restart-runs/2026-12-09T16-22-20-437Z/run.cjs": {
+    "bytes": 10611,
+    "sha256": "3cc5ef755bff3bd9a03058e1b3f1064a7617d2bdfaec78d0d3b8a137d03031d6"
+  },
+  "research/collegehubs/v2/award-backlog/run.cjs": {
+    "bytes": 9511,
+    "sha256": "dccdeb9108c17240f56aa6ca04eb11ab5e7295e32c64fb71265082a7f3b25768"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/PROTOCOL.md": {
+    "bytes": 4221,
+    "sha256": "ceef94795a9e6fdd394f46b8cdabe76cb665f831b5fbb5bee85ddfbc5a8df26a"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/analysis.json": {
+    "bytes": 2683,
+    "sha256": "057b238441d264c93b296d12d6413732e34939fba4760ca9cdc0fb5cc5ca23ec"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/completion.json": {
+    "bytes": 49,
+    "sha256": "c75277cb05790a80cc3df1bc312fa4eb6414f79dd9f8d970631c9252ef17a628"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/database-parameters.json": {
+    "bytes": 303,
+    "sha256": "80424ec4718442c951bab6d3296cc983de160b8ccb678f44d76f76419606894b"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/environment.json": {
+    "bytes": 1164,
+    "sha256": "f6f0b558b4c1ef1747710d0db9b0f5c76c868eaf7d2d1d469a9787b1a83a9de9"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/observations.jsonl": {
+    "bytes": 1031224,
+    "sha256": "57bb89d7003f059b7c49dc46d452fb9766e4eb987e6d7ed7b9189d55d043353b"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/run.cjs": {
+    "bytes": 9511,
+    "sha256": "dccdeb9108c17240f56aa6ca04eb11ab5e7295e32c64fb71265082a7f3b25768"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/source/services/core/config/auraRules.v1.json": {
+    "bytes": 432,
+    "sha256": "35e8073eedbdc6a99727d388719b7a619c7b8f6dece0d4ad7ee6159d7acbb91a"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/source/services/core/index.js": {
+    "bytes": 5381,
+    "sha256": "380a9288511b47e5b4299e6bed5c21dd00f2db5a276364d2b7fdc72b8f34a972"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/source/services/core/services/nativeAuraService.js": {
+    "bytes": 5080,
+    "sha256": "458016ea60632d8325cce9867a6a34f456cdd251aafdbe6e68e9807ee45e3d6b"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/source/services/core/services/nativeFactService.js": {
+    "bytes": 2747,
+    "sha256": "1144023423a836db2b91a2e8ac503b1119a36ff932a88311ff0c4988e5d67bc1"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1318,
+    "sha256": "ff1d402aae4f2b65a92f0513e77b7115bbab042bf12b6e98fbdb57e1f12a547c"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/source/services/core/services/studyFactService.js": {
+    "bytes": 2428,
+    "sha256": "e41c0aa973567ecbf963fbd614949f4aa927e469b99d21490cc923fabc58d7bc"
+  },
+  "research/collegehubs/v2/award-backlog/runs/2026-12-09T16-17-44-253Z/source/services/core/services/studyService.js": {
+    "bytes": 18672,
+    "sha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a"
+  },
+  "research/collegehubs/v2/award-backlog/validation.json": {
+    "bytes": 370,
+    "sha256": "40b5e688b3a3659449a1e7ba76313a66bebea79125efbeeae4934c0bf9363456"
+  },
+  "research/collegehubs/v2/boundary/PROTOCOL.md": {
+    "bytes": 4197,
+    "sha256": "2615ce9231d99ae58e28b2c794e781452eb914bdee04e31cd05eebb22b29ed1e"
+  },
+  "research/collegehubs/v2/boundary/SWEEP_PROTOCOL.md": {
+    "bytes": 2577,
+    "sha256": "a7aee471d9de632fc7eddd4709d1217a6fc31846ea021b0160b040704faa108e"
+  },
+  "research/collegehubs/v2/boundary/analyze.py": {
+    "bytes": 6302,
+    "sha256": "63f2742d2f473b0fa957f23a11cee221634f9e95eabce3c88c762d8bbe039b9e"
+  },
+  "research/collegehubs/v2/boundary/analyze_sweep.py": {
+    "bytes": 2311,
+    "sha256": "970a7b3d40b5543f8c86848f5123a83308ddc5305283d2c2c158e6892b75325e"
+  },
+  "research/collegehubs/v2/boundary/run.cjs": {
+    "bytes": 13315,
+    "sha256": "aedd4e969ff3db344b418d1b0bef3f4e1834990eda6f036c9b396e38748e7282"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-49-35-475Z/PROTOCOL.md": {
+    "bytes": 4197,
+    "sha256": "2615ce9231d99ae58e28b2c794e781452eb914bdee04e31cd05eebb22b29ed1e"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-49-35-475Z/environment.json": {
+    "bytes": 1400,
+    "sha256": "7c69c86b5de011b8ddc1430b0d56684736a59a99f38c28d6e736ea0ace80d334"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-49-35-475Z/events.jsonl": {
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-49-35-475Z/failure.json": {
+    "bytes": 1543,
+    "sha256": "668b99a2f60847235642393e0dd7fae9784c3313d636642bc68c95c378bf1840"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-49-35-475Z/observations.jsonl": {
+    "bytes": 1,
+    "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-49-35-475Z/run.cjs": {
+    "bytes": 13315,
+    "sha256": "aedd4e969ff3db344b418d1b0bef3f4e1834990eda6f036c9b396e38748e7282"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-49-35-475Z/studyService.instrumented.js": {
+    "bytes": 19152,
+    "sha256": "f6cdafea7d811785a5ad30a3645c55b469f46f64e8fdbda73b111ffb86afa663"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-49-35-475Z/studyService.original.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/PROTOCOL.md": {
+    "bytes": 4197,
+    "sha256": "2615ce9231d99ae58e28b2c794e781452eb914bdee04e31cd05eebb22b29ed1e"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/analysis.json": {
+    "bytes": 27668,
+    "sha256": "4676f049b23230cc46550b34e5a5f8a709b6f0d4b78e6ddd1f32f9e5a9568415"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/completion.json": {
+    "bytes": 97,
+    "sha256": "bb7da503eb66266da01200f579e7a0301780cc66e736a9b60313cedf0bf9705c"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/environment.json": {
+    "bytes": 1400,
+    "sha256": "e11a3cb0b63962fab0d323ad8031d71d97cc557b68eb6ddad989033ebd951921"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/events.jsonl": {
+    "bytes": 2741457,
+    "sha256": "d7d1f131e1d70f390d83ffaf4e47ba4587b18096445565ec5a0e4300fa408b52"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "8a4d6e0779826f9091a9678b5b5be390559e9758d5ace797d6d7437d39bbaac8"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/observations.jsonl": {
+    "bytes": 1004185,
+    "sha256": "40b24e9144530acb6327351e1a4d04332678cbd56c7230e9713170f5759a7299"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/run.cjs": {
+    "bytes": 13315,
+    "sha256": "aedd4e969ff3db344b418d1b0bef3f4e1834990eda6f036c9b396e38748e7282"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/studyService.instrumented.js": {
+    "bytes": 19152,
+    "sha256": "f6cdafea7d811785a5ad30a3645c55b469f46f64e8fdbda73b111ffb86afa663"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-08T16-50-35-145Z/studyService.original.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/PROTOCOL.md": {
+    "bytes": 4197,
+    "sha256": "2615ce9231d99ae58e28b2c794e781452eb914bdee04e31cd05eebb22b29ed1e"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/analysis.json": {
+    "bytes": 27638,
+    "sha256": "8bf2143789c070805b69efe966aec16b699bcbc19b89c379e07b7701a29c1141"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/completion.json": {
+    "bytes": 97,
+    "sha256": "05aa3a0f1827479195c06dada7633f2c1b3a8b6d0f225062e8f050b5e4924df4"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/environment.json": {
+    "bytes": 1675,
+    "sha256": "7ba02528af64b6e8c10668432e836f857fd93a9ef194188c75d50adddb5bf6f2"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/events.jsonl": {
+    "bytes": 2842954,
+    "sha256": "1ea90aadd1d830dc76673edd5c21959fe5a3b307ed840d60a14612c417462537"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "9396b65d435715e46b70b3eadc321bf9ff086cd612913ed0aea9ce8ceeb5bec2"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/observations.jsonl": {
+    "bytes": 1004320,
+    "sha256": "96d3b4dcf93076572c2aea324d84f5a874b5081a27d0489d302546d97f067d72"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/run.cjs": {
+    "bytes": 13315,
+    "sha256": "aedd4e969ff3db344b418d1b0bef3f4e1834990eda6f036c9b396e38748e7282"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/studyService.instrumented.js": {
+    "bytes": 18953,
+    "sha256": "cc132103e753af03664dcbb9d2f7b18e3e203bd36f1bd9e57e511fe5ac852417"
+  },
+  "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z/studyService.original.js": {
+    "bytes": 18672,
+    "sha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/SWEEP_PROTOCOL.md": {
+    "bytes": 2577,
+    "sha256": "a7aee471d9de632fc7eddd4709d1217a6fc31846ea021b0160b040704faa108e"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/analysis.json": {
+    "bytes": 3031,
+    "sha256": "d98ad44c3cb7c1b8ccfb30785d0b3ac1df8db3fc758e7b393d44a9a6c2e417d4"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/completion.json": {
+    "bytes": 95,
+    "sha256": "6dc32006bd7d01ca5e6ba8f81c86c74c8d298ffd518ad90d8d161e519510d9cc"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/environment.json": {
+    "bytes": 605,
+    "sha256": "43e82202ca3051dad2eaef631310ff31257072fff44dd546632adffcceced147"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/events.jsonl": {
+    "bytes": 60360,
+    "sha256": "27b879e7eb0a8b6c10287b799c41151207dfda10df441ab37902c8f9e7ae7252"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "9436efe90da645f6cd88d209abd17ccbb829d0dba31f2add609ceac97f7b2b9c"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/studyService.instrumented.js": {
+    "bytes": 19203,
+    "sha256": "f5d2a4d45db1f1116000ea3e18a801602a02a34815bb1e36388a8e507f02743e"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/studyService.original.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/sweep.cjs": {
+    "bytes": 9876,
+    "sha256": "8bf76e8a68495990590aae8c5f922fb7fe373a841adbf1bf63064ef475bd01a1"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/transformations.json": {
+    "bytes": 1295,
+    "sha256": "c91bd7e141e4d0100e267ebfb5acc6447314f04de2a1172950431b7c65fa64b0"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T05-34-54-615Z/trials.jsonl": {
+    "bytes": 26190,
+    "sha256": "3987066e700ff80a9352d3aae99d9b99ccfaa82d8fbbf4cb07056ee02bfc1c10"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/SWEEP_PROTOCOL.md": {
+    "bytes": 2577,
+    "sha256": "a7aee471d9de632fc7eddd4709d1217a6fc31846ea021b0160b040704faa108e"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/completion.json": {
+    "bytes": 95,
+    "sha256": "5a5cc8d3dfb52fb19ea1092afe48904949082a7940b9f8888e69c42564265e9b"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/environment.json": {
+    "bytes": 605,
+    "sha256": "76bb67e971d24dff514f48522b27f2c8d89570492c278a9375be0a983bd74102"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/events.jsonl": {
+    "bytes": 60358,
+    "sha256": "c97d3d31edd8562e691ffb9ba61d4ed0175873bbd4b3132f5399f52b888cbf67"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "3f19ac88b7b720e200a92ef1b29bb71ddd94be6fcb06656df760ea5c2c2caae2"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/studyService.instrumented.js": {
+    "bytes": 19004,
+    "sha256": "f202b4506bf2c658737ea828c77818413b0d43cd5445f5f34faf8ef19c35b05e"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/studyService.original.js": {
+    "bytes": 18672,
+    "sha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/sweep.cjs": {
+    "bytes": 9876,
+    "sha256": "8bf76e8a68495990590aae8c5f922fb7fe373a841adbf1bf63064ef475bd01a1"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/transformations.json": {
+    "bytes": 1295,
+    "sha256": "c91bd7e141e4d0100e267ebfb5acc6447314f04de2a1172950431b7c65fa64b0"
+  },
+  "research/collegehubs/v2/boundary/sweep-runs/2026-12-09T15-57-56-643Z/trials.jsonl": {
+    "bytes": 26226,
+    "sha256": "adc0d201046cd3b6851dfac4330e846d26f3822f54b85f2e6d73e42313a562e9"
+  },
+  "research/collegehubs/v2/boundary/sweep.cjs": {
+    "bytes": 9876,
+    "sha256": "8bf76e8a68495990590aae8c5f922fb7fe373a841adbf1bf63064ef475bd01a1"
+  },
+  "research/collegehubs/v2/browser/PROTOCOL.md": {
+    "bytes": 3309,
+    "sha256": "cd2fa317982c21e7558c31e4ab6fe06bd579c2df2abe1e8a304a07691e23caa1"
+  },
+  "research/collegehubs/v2/browser/analyze.py": {
+    "bytes": 1950,
+    "sha256": "20201ca500f897f14d5f655bbcca83aa05d21f7e5fa435d5bc8264a9c0a773ae"
+  },
+  "research/collegehubs/v2/browser/run.cjs": {
+    "bytes": 12916,
+    "sha256": "32c8fe9a047775cee70548b02f39948aef0ce5c72b78dbe42f631c1dc98a2f85"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/PROTOCOL.md": {
+    "bytes": 2635,
+    "sha256": "f73defe72594ec1ae70c1a84e190e38fac8dbf8a75530549da8aeb98f2e9080e"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/browser.json": {
+    "bytes": 56,
+    "sha256": "81e1fb3353beab61a14531b4a19542fbcc18d163fc04c8169597b2ad6409a99b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/database.json": {
+    "bytes": 2243,
+    "sha256": "88806083a5c7112be9e247d19c6d0387ea0cf09e25e2ec53d94c8ffd46b87d1d"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/environment.json": {
+    "bytes": 1586,
+    "sha256": "e241d58913fa7f601c962e001dc6ec4c68d83170a39f063b7d2c9dc177bbc8f3"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/failure.json": {
+    "bytes": 475,
+    "sha256": "9566ea72d17e3801286d7a7c6271d2f4b3ff12ab5a19e46f173c1677f1b32631"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/run.cjs": {
+    "bytes": 11791,
+    "sha256": "a5eca749557c5c963afab57d0ca6285cadf7f60efec24be207ebd81a6eb202c5"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/apps/web/src/api.js": {
+    "bytes": 7250,
+    "sha256": "491ca30985cfe6aca6494dbe4ad93f15fc9e9fb573e585ce62f2d925d2147d8b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/apps/web/src/auth/drafts.js": {
+    "bytes": 1190,
+    "sha256": "64aed3d530bba8d567906f5ffb01b6e0d19594a94e1209fee9bdf21d1401e376"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/apps/web/src/hooks/useStudyRoom.js": {
+    "bytes": 3433,
+    "sha256": "d5c0ee671ccf2b27ffdf600d3126faf9dcf3e85760755a746605dbe0d62fcdda"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/apps/web/vite.config.js": {
+    "bytes": 3416,
+    "sha256": "6534e512a45cb3f286f2453afc9c3b03bc1b031710ff9b0f457c911620929598"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T05-36-33-682Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/PROTOCOL.md": {
+    "bytes": 2635,
+    "sha256": "f73defe72594ec1ae70c1a84e190e38fac8dbf8a75530549da8aeb98f2e9080e"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/browser.json": {
+    "bytes": 56,
+    "sha256": "81e1fb3353beab61a14531b4a19542fbcc18d163fc04c8169597b2ad6409a99b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/database.json": {
+    "bytes": 2243,
+    "sha256": "afb0b476188af7549cf919242fa87d32e210f881d4e01c92de7619f81a716215"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/environment.json": {
+    "bytes": 1586,
+    "sha256": "1a1d73236bd2e3a8589c66eec95558a76aaea2e03a89701cd63e8791a6c3b01a"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/failure-host.png": {
+    "bytes": 8119,
+    "sha256": "3cdacbdef8665fdb5e2b2ca799b4e6d0cdaeb43c8040b71f8d5a4fc7bddd972b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/failure-peer.png": {
+    "bytes": 2740,
+    "sha256": "fb32313e11bc8ffbd5310a1660e630b64cedb4622f8462a5eae2d5464ac8279e"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/failure.json": {
+    "bytes": 708,
+    "sha256": "52992919601310633c7824e2638304bd9aded95d2e57f8cc399ca2e28533b1dd"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/observations.jsonl": {
+    "bytes": 242,
+    "sha256": "371f353d9f4af493065aed8e257eb903a61e9318e5002cc61f7ee7c13a75694f"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/run.cjs": {
+    "bytes": 12697,
+    "sha256": "a303fda5d857e5cd4597cec25ce9d9cd34f955559c282d1ff41c5cc1958f700c"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/apps/web/src/api.js": {
+    "bytes": 7250,
+    "sha256": "491ca30985cfe6aca6494dbe4ad93f15fc9e9fb573e585ce62f2d925d2147d8b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/apps/web/src/auth/drafts.js": {
+    "bytes": 1190,
+    "sha256": "64aed3d530bba8d567906f5ffb01b6e0d19594a94e1209fee9bdf21d1401e376"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/apps/web/src/hooks/useStudyRoom.js": {
+    "bytes": 3433,
+    "sha256": "d5c0ee671ccf2b27ffdf600d3126faf9dcf3e85760755a746605dbe0d62fcdda"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/apps/web/vite.config.js": {
+    "bytes": 3416,
+    "sha256": "6534e512a45cb3f286f2453afc9c3b03bc1b031710ff9b0f457c911620929598"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-03-583Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/PROTOCOL.md": {
+    "bytes": 2635,
+    "sha256": "f73defe72594ec1ae70c1a84e190e38fac8dbf8a75530549da8aeb98f2e9080e"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/browser.json": {
+    "bytes": 56,
+    "sha256": "81e1fb3353beab61a14531b4a19542fbcc18d163fc04c8169597b2ad6409a99b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/database.json": {
+    "bytes": 2243,
+    "sha256": "f2db90d8f1cba2a79c96c6f6ca9c8e2fea6f48ceaccf8525a10ee317852827f3"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/environment.json": {
+    "bytes": 1586,
+    "sha256": "05eb886c258ab2b1cc284d71c8a7a96bd2b51c11b0fe767a73492bec216b90ed"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/failure-editor.png": {
+    "bytes": 123131,
+    "sha256": "93926131cf6145f92735eb029ef11bc59f83ae747254e09a547aed36de2aebc7"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/failure-host.png": {
+    "bytes": 153858,
+    "sha256": "bef4d4f0306f54faff90cb6ccb33e4068873118bf663c1ab9edbcd1e2a99308c"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/failure-peer.png": {
+    "bytes": 123503,
+    "sha256": "6197a2044618be7f81cb7bbccee5451de37da223be16d36c67c33c979525f6f9"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/failure.json": {
+    "bytes": 499,
+    "sha256": "04b43b65577d20164b5069385962b702781503a27caed44442e1a5f18e670961"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/observations.jsonl": {
+    "bytes": 3853,
+    "sha256": "648d4c9dd33f6e761a07323029d8b21ab7607c70967c3af8eaf601e7bdf9984a"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/run.cjs": {
+    "bytes": 12727,
+    "sha256": "56d4bb39ce31204ef8a8e52763cefc45db33cb020c07219b53d5eb7f2b3e68ba"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/apps/web/src/api.js": {
+    "bytes": 7250,
+    "sha256": "491ca30985cfe6aca6494dbe4ad93f15fc9e9fb573e585ce62f2d925d2147d8b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/apps/web/src/auth/drafts.js": {
+    "bytes": 1190,
+    "sha256": "64aed3d530bba8d567906f5ffb01b6e0d19594a94e1209fee9bdf21d1401e376"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/apps/web/src/hooks/useStudyRoom.js": {
+    "bytes": 3433,
+    "sha256": "d5c0ee671ccf2b27ffdf600d3126faf9dcf3e85760755a746605dbe0d62fcdda"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/apps/web/vite.config.js": {
+    "bytes": 3416,
+    "sha256": "6534e512a45cb3f286f2453afc9c3b03bc1b031710ff9b0f457c911620929598"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-37-39-409Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/PROTOCOL.md": {
+    "bytes": 2635,
+    "sha256": "f73defe72594ec1ae70c1a84e190e38fac8dbf8a75530549da8aeb98f2e9080e"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/browser.json": {
+    "bytes": 56,
+    "sha256": "81e1fb3353beab61a14531b4a19542fbcc18d163fc04c8169597b2ad6409a99b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/database.json": {
+    "bytes": 2243,
+    "sha256": "e07418144c5d902d892ef412881eb07ddfb7efd4b7f95fb7b1fb33ec0abafc2b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/environment.json": {
+    "bytes": 1586,
+    "sha256": "06fa9e2ff339a0ed42909b3ae947622222357753438ffbf6b4a935777e595474"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/failure-editor.png": {
+    "bytes": 137066,
+    "sha256": "53c18a0dcefc795490e2bfb34fb6ec7e399c4b6f6a6d0526b0484a6bbc430437"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/failure-host.png": {
+    "bytes": 159428,
+    "sha256": "81c228aa170e5b4b98e2ae4f2a7879a857edd853c168adabc18fcf91d55f8707"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/failure-peer.png": {
+    "bytes": 137066,
+    "sha256": "53c18a0dcefc795490e2bfb34fb6ec7e399c4b6f6a6d0526b0484a6bbc430437"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/failure.json": {
+    "bytes": 671,
+    "sha256": "a2cfd8e2d768aefc498ef6a8b16dbf709c358010b9167683c533db870334aae7"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/observations.jsonl": {
+    "bytes": 4704,
+    "sha256": "f623bac75e443cd480a734703fb29dae7eec0f1bd4f51ace12c016bf7b6e6502"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/run.cjs": {
+    "bytes": 12816,
+    "sha256": "29cb15149de7233917542a95dd56afa2f6afd99c9e8d12eb37e9b7c54eb7fdab"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/apps/web/src/api.js": {
+    "bytes": 7250,
+    "sha256": "491ca30985cfe6aca6494dbe4ad93f15fc9e9fb573e585ce62f2d925d2147d8b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/apps/web/src/auth/drafts.js": {
+    "bytes": 1190,
+    "sha256": "64aed3d530bba8d567906f5ffb01b6e0d19594a94e1209fee9bdf21d1401e376"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/apps/web/src/hooks/useStudyRoom.js": {
+    "bytes": 3433,
+    "sha256": "d5c0ee671ccf2b27ffdf600d3126faf9dcf3e85760755a746605dbe0d62fcdda"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/apps/web/vite.config.js": {
+    "bytes": 3416,
+    "sha256": "6534e512a45cb3f286f2453afc9c3b03bc1b031710ff9b0f457c911620929598"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-38-30-976Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/PROTOCOL.md": {
+    "bytes": 2635,
+    "sha256": "f73defe72594ec1ae70c1a84e190e38fac8dbf8a75530549da8aeb98f2e9080e"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/analysis.json": {
+    "bytes": 546,
+    "sha256": "f5e90cc43508898669f4611e72c310c7abb693fc8528eae358e206a504d3ce89"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/browser.json": {
+    "bytes": 56,
+    "sha256": "81e1fb3353beab61a14531b4a19542fbcc18d163fc04c8169597b2ad6409a99b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/closure_sync-1-recovered.png": {
+    "bytes": 4281,
+    "sha256": "0809c920b33bb6134b2ff85ef084cf4a819f4c1faf1538830b1d161085948c07"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/closure_sync-1-uncertain.png": {
+    "bytes": 137213,
+    "sha256": "8dfc2edfee620de5648d3be301c35a78ad754a588231c32a477a57c452908bb4"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/closure_sync-2-recovered.png": {
+    "bytes": 152905,
+    "sha256": "f651d5932e824499547a3e1910aedb38f1eb45f87dcfbeecfa7fa3c5f773f36f"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/closure_sync-2-uncertain.png": {
+    "bytes": 137371,
+    "sha256": "831d72220478cf3c88da9e0f52df4a46f4b2a653461fe24738c43401939fbdfd"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/closure_sync-3-recovered.png": {
+    "bytes": 148974,
+    "sha256": "de1fc875a4df041440a3c4454288c0540df58aae1316b04dcc919bfab9357d19"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/closure_sync-3-uncertain.png": {
+    "bytes": 137370,
+    "sha256": "86948afc9f148fd96aefff008486f12546b14db6b14996140878f63613812db6"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/completion.json": {
+    "bytes": 84,
+    "sha256": "9e369a6c567cf4c287b710c30bc1dca4150b232e887c4c8eda261b182f8e428a"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/database.json": {
+    "bytes": 2243,
+    "sha256": "7b238225a5577d1668f8f1630d192cb9b1f1123549a41b98cfc2006b56f9c9e6"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/environment.json": {
+    "bytes": 1586,
+    "sha256": "e5a427c4ee239a5e4a0d0b141f81ab40f63dd6bb751bc9c670f1f572ca570149"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/new_revision-1-recovered.png": {
+    "bytes": 144480,
+    "sha256": "ecdb7fecfbb4f3ff457daaf7c0da8e44f00ff091859f63c7414e85630e727c62"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/new_revision-1-uncertain.png": {
+    "bytes": 137390,
+    "sha256": "14d2737dc8436ad4e6ea6a1b002e493a9dd127a77e61ac7fff9863b3215d1845"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/new_revision-2-recovered.png": {
+    "bytes": 165416,
+    "sha256": "bce501c1efb06426978204e4907a5c66149fcd931cd1cfac2b093ed1e58e58de"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/new_revision-2-uncertain.png": {
+    "bytes": 137428,
+    "sha256": "e83d403a480691f7a0c6e08f83e3bb4a6ec76a98ea925f429899bd0bb6e681c3"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/new_revision-3-recovered.png": {
+    "bytes": 166702,
+    "sha256": "7fb83ebaaca6039fbcfd82eb6e03d285dac7829a872c2b102d2fff0a41a0512c"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/new_revision-3-uncertain.png": {
+    "bytes": 137418,
+    "sha256": "77c0a19887acb9cbff3ee98f00d10795dee65fa34ecb127139377a027a4f7594"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/observations.jsonl": {
+    "bytes": 34126,
+    "sha256": "44cc2c73ab6bb08d66be0143ac109d49abd27f17f51ae5e8568e15821ef7b7c6"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/retry-1-recovered.png": {
+    "bytes": 125605,
+    "sha256": "1a69ad89849d311147b2817b928795948094ff76ffa83be961e112c966ede066"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/retry-1-uncertain.png": {
+    "bytes": 137102,
+    "sha256": "a8b1ebc97ee2bbc6a6c49391a9e7568ccf3d421a5ad221f333f578a018de212f"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/retry-2-recovered.png": {
+    "bytes": 125764,
+    "sha256": "573fa85bccf86a7f25bb393847ec3b1286e0eaedd86f96b6d11d8034fc4ca329"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/retry-2-uncertain.png": {
+    "bytes": 137251,
+    "sha256": "d2d28445201c3fa0697bcfee3568410a13da4737327f31432cbd6947d3647268"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/retry-3-recovered.png": {
+    "bytes": 125547,
+    "sha256": "8775c91a61ca88aac9cc3dff331f3deeea7c934e212bba6cd1c593cf7bb2471c"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/retry-3-uncertain.png": {
+    "bytes": 137249,
+    "sha256": "e8d0c4bb5ab44b74a1f77ce2aab97988db741fc91d5a5531efd9483bc14027cf"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/run.cjs": {
+    "bytes": 12916,
+    "sha256": "32c8fe9a047775cee70548b02f39948aef0ce5c72b78dbe42f631c1dc98a2f85"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/apps/web/src/api.js": {
+    "bytes": 7250,
+    "sha256": "491ca30985cfe6aca6494dbe4ad93f15fc9e9fb573e585ce62f2d925d2147d8b"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/apps/web/src/auth/drafts.js": {
+    "bytes": 1190,
+    "sha256": "64aed3d530bba8d567906f5ffb01b6e0d19594a94e1209fee9bdf21d1401e376"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/apps/web/src/hooks/useStudyRoom.js": {
+    "bytes": 3433,
+    "sha256": "d5c0ee671ccf2b27ffdf600d3126faf9dcf3e85760755a746605dbe0d62fcdda"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/apps/web/vite.config.js": {
+    "bytes": 3416,
+    "sha256": "6534e512a45cb3f286f2453afc9c3b03bc1b031710ff9b0f457c911620929598"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/v2/browser/runs/2026-12-09T10-39-11-696Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/build_combined.py": {
+    "bytes": 5005,
+    "sha256": "b845245835f6e38b4f3452d347be2dce8cb67740eb87f4ee2e73e247437d594f"
+  },
+  "research/collegehubs/v2/build_release.py": {
+    "bytes": 2411,
+    "sha256": "11a4c91c6c3cf78b72421862f338666bdec58fa1c243f183e539bf5092331ad1"
+  },
+  "research/collegehubs/v2/combined-replay/FINAL_RUNTIME_COMPARISON.json": {
+    "bytes": 95962,
+    "sha256": "dd5c9e3e6e88659ce6de1d68c2879d304eae0df3431bc104ebfc6f453c4dfdc8"
+  },
+  "research/collegehubs/v2/combined-replay/RESULTS.md": {
+    "bytes": 1331,
+    "sha256": "a170951385af3f421e04cd8e591e3477355593e553509d29d4ce9091183595b8"
+  },
+  "research/collegehubs/v2/combined-replay/guards.tap": {
+    "bytes": 2759,
+    "sha256": "26b7b778b30e9149d95a6cea0b0124d6d2a6714a79d570980ec9d4e8bf877d0e"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/SWEEP_PROTOCOL.md": {
+    "bytes": 2577,
+    "sha256": "a7aee471d9de632fc7eddd4709d1217a6fc31846ea021b0160b040704faa108e"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/completion.json": {
+    "bytes": 95,
+    "sha256": "88394337565d4d3c1a508b35c4beb655c5be42acb7682485d41bc190ccfa63ee"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/environment.json": {
+    "bytes": 605,
+    "sha256": "fe39165f8db9d66cc7483edca425638a654db32f5f5d2602407f67ca9f3425ec"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/events.jsonl": {
+    "bytes": 60341,
+    "sha256": "6ceadaf6e9dc4bfd4e32c6f5005e31fc9cf04648d26ebcae7399287fee44a65d"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "6a5c7160ab993587bd0bc568c3d8c4efdaec9e2cdd39aa5f389b5578ca15b821"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/studyService.instrumented.js": {
+    "bytes": 19004,
+    "sha256": "f202b4506bf2c658737ea828c77818413b0d43cd5445f5f34faf8ef19c35b05e"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/studyService.original.js": {
+    "bytes": 18672,
+    "sha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/sweep.cjs": {
+    "bytes": 9876,
+    "sha256": "8bf76e8a68495990590aae8c5f922fb7fe373a841adbf1bf63064ef475bd01a1"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/transformations.json": {
+    "bytes": 1295,
+    "sha256": "c91bd7e141e4d0100e267ebfb5acc6447314f04de2a1172950431b7c65fa64b0"
+  },
+  "research/collegehubs/v2/combined-replay/sweep/trials.jsonl": {
+    "bytes": 26195,
+    "sha256": "6cbfa0da8045a8ff5432749842ecfe65a9110e20bd84d16b98e56ac72d1c9e05"
+  },
+  "research/collegehubs/v2/combined-replay/validation.json": {
+    "bytes": 621,
+    "sha256": "9d89729a5b82e76bc9fa3f7585a21067a242d8646e0c1bc63ddd23c26d4d51a2"
+  },
+  "research/collegehubs/v2/compare_final_runtime.py": {
+    "bytes": 1274,
+    "sha256": "2a77859129d8be2026f3ae0a727bfb189ad5cc40fd481fd09209d50cb2d2d397"
+  },
+  "research/collegehubs/v2/deadline-followup/ANALYSIS_NOTES.md": {
+    "bytes": 1438,
+    "sha256": "3d6f695a123fc1394544b36f1cd50dbc2c5723ac0c998986b6c799f5b97ec262"
+  },
+  "research/collegehubs/v2/deadline-followup/PROTOCOL.md": {
+    "bytes": 4039,
+    "sha256": "da30c4e2822053f1be2adee6f3e852da216f457cbe7cb5c17605822d4203fe3e"
+  },
+  "research/collegehubs/v2/deadline-followup/RESULTS.md": {
+    "bytes": 5537,
+    "sha256": "49a7423462779c43ab2de816fbb3d0680729a389c3cc80649f6b5a86a5479dc0"
+  },
+  "research/collegehubs/v2/deadline-followup/analyze_browser.py": {
+    "bytes": 2716,
+    "sha256": "c7c546955da8111c2a6be5a633abb647656a7808da946a1b2537b2e423476f54"
+  },
+  "research/collegehubs/v2/deadline-followup/analyze_timing.py": {
+    "bytes": 6712,
+    "sha256": "c42d76d8029db5b917b57d8414e28db6795a0093807b6c52edaceff89172dc11"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/PROTOCOL.md": {
+    "bytes": 4039,
+    "sha256": "da30c4e2822053f1be2adee6f3e852da216f457cbe7cb5c17605822d4203fe3e"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/analysis.json": {
+    "bytes": 556,
+    "sha256": "2a6ad62ec8950e4ac671425459e98c51312f6977c73735157a518f844e47d5e8"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/browser.cjs": {
+    "bytes": 12511,
+    "sha256": "d134ec349b3f312e9f26e0e3b7445cbae75a8052870f6e0bb3295792f1e7c0da"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/browser.json": {
+    "bytes": 56,
+    "sha256": "81e1fb3353beab61a14531b4a19542fbcc18d163fc04c8169597b2ad6409a99b"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/completion.json": {
+    "bytes": 84,
+    "sha256": "42659aef1d93e8b1567554dedde2dd563a25cd13771f6c5c1ed2617d53db9af8"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/database.json": {
+    "bytes": 2243,
+    "sha256": "2af791d84920a5887d9aa9dd6e69e37e62e3e69d554982c60a26dfbbac97f2d7"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/deadline-1-refused.png": {
+    "bytes": 190694,
+    "sha256": "dad8d3b03f282e8de118b4141a255318bec021ba92c0c2e7289bbb6a5e8e78eb"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/deadline-1-reloaded.png": {
+    "bytes": 175768,
+    "sha256": "de2ffebee284635e9bd8e5710f02079251c76041e6382331dc34d3593808638b"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/deadline-2-refused.png": {
+    "bytes": 208881,
+    "sha256": "09af9e03c4902b1e841eae2ab8eee635611b3aa0637fc8ce680429118f752770"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/deadline-2-reloaded.png": {
+    "bytes": 175904,
+    "sha256": "9e367ca1a2af9ab9edbf777a23176bf3292700495c47211aa41a1d6f86d7c639"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/deadline-3-refused.png": {
+    "bytes": 208265,
+    "sha256": "1cee2bcbc397b35f91136891b1880709b71f687426072accc83cab713aedeb5d"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/deadline-3-reloaded.png": {
+    "bytes": 175925,
+    "sha256": "306d0fa667e66421889a241e25b2d066e3923be9488995b386cbd846deb2eed5"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/environment.json": {
+    "bytes": 1600,
+    "sha256": "b89ae68cb8566ace70262f03f378bdc0dc5f77f3e1145e097eefa74e5156fb7d"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/observations.jsonl": {
+    "bytes": 16193,
+    "sha256": "bcf2d18589b137219a15e6644f71c3fbb4494cd2471ee0437e1195b1fdb4b1e1"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/apps/web/src/api.js": {
+    "bytes": 7250,
+    "sha256": "491ca30985cfe6aca6494dbe4ad93f15fc9e9fb573e585ce62f2d925d2147d8b"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/apps/web/src/auth/drafts.js": {
+    "bytes": 1190,
+    "sha256": "64aed3d530bba8d567906f5ffb01b6e0d19594a94e1209fee9bdf21d1401e376"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/apps/web/src/hooks/useStudyRoom.js": {
+    "bytes": 3433,
+    "sha256": "d5c0ee671ccf2b27ffdf600d3126faf9dcf3e85760755a746605dbe0d62fcdda"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/apps/web/vite.config.js": {
+    "bytes": 3416,
+    "sha256": "6534e512a45cb3f286f2453afc9c3b03bc1b031710ff9b0f457c911620929598"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1318,
+    "sha256": "ff1d402aae4f2b65a92f0513e77b7115bbab042bf12b6e98fbdb57e1f12a547c"
+  },
+  "research/collegehubs/v2/deadline-followup/browser-runs/2026-12-09T20-57-07-140Z/source/services/core/services/studyService.js": {
+    "bytes": 18672,
+    "sha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a"
+  },
+  "research/collegehubs/v2/deadline-followup/browser.cjs": {
+    "bytes": 12511,
+    "sha256": "d134ec349b3f312e9f26e0e3b7445cbae75a8052870f6e0bb3295792f1e7c0da"
+  },
+  "research/collegehubs/v2/deadline-followup/browser_trial.js": {
+    "bytes": 4417,
+    "sha256": "92b9254b7948777956ebc999fb74726340d9dc6944fd39b45d875a660c521b60"
+  },
+  "research/collegehubs/v2/deadline-followup/make_browser.py": {
+    "bytes": 919,
+    "sha256": "f1d2777f2c6763fc15ae3bb0a18279bb9a78dcf164cd17f249d368ec48c2bb82"
+  },
+  "research/collegehubs/v2/deadline-followup/make_timing.py": {
+    "bytes": 1645,
+    "sha256": "259af1de772346874b9345634667a44e42a318b40ec1c7803061fc38c2f64af8"
+  },
+  "research/collegehubs/v2/deadline-followup/report.py": {
+    "bytes": 6955,
+    "sha256": "e0f2520d6cfb71abb7a9b82bd21466c4005e304860a769cd1fb4a56d8d6e6343"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-analysis-console.json": {
+    "bytes": 7374,
+    "sha256": "2d853c9d9d8048e65a60fc18b35ee1a2dbc709911d799fd012b4d8b7ba354ebf"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/PROTOCOL.md": {
+    "bytes": 3500,
+    "sha256": "2ca9506aaf5cd18d2edb2daed9d1f5bcb91186459ae185b99acbdd03754b5f55"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/analysis.json": {
+    "bytes": 84848,
+    "sha256": "ae4b795a4de6681c7c79095542a957b321cec732088dffc05237d187a1296089"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/completion.json": {
+    "bytes": 95,
+    "sha256": "a33c0831a5c31b5fb50f327145e0428d197e0826fc4ac54c0d34d10ff9488c99"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/environment.json": {
+    "bytes": 1687,
+    "sha256": "058626a30b830698680b52020d5aa6ac84c48f6df632055e7fd2e1f537e84e07"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/events.jsonl": {
+    "bytes": 1068148,
+    "sha256": "effd32ffe907dbccab6ef58dd81aa6f5a76f722e7e173412a9cbf501d0c855cb"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "5d128bcaeec7edb32bdc4483576e273d7ba50ac6b76a6523c0ee494308f22f7b"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/observations.jsonl": {
+    "bytes": 391515,
+    "sha256": "e73b828afb4b2022e24df6027e9debf2e1d93ae66c37b162789417ace0ab57fb"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/run.cjs": {
+    "bytes": 14221,
+    "sha256": "7b9f06a24e43a0a5b843d93a709fd1c4298a5646b32176c6e57636ee6f792825"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/studyService.instrumented.js": {
+    "bytes": 18953,
+    "sha256": "cc132103e753af03664dcbb9d2f7b18e3e203bd36f1bd9e57e511fe5ac852417"
+  },
+  "research/collegehubs/v2/deadline-followup/timing-runs/2026-12-09T20-54-44-201Z/studyService.original.js": {
+    "bytes": 18672,
+    "sha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a"
+  },
+  "research/collegehubs/v2/deadline-followup/timing.cjs": {
+    "bytes": 14221,
+    "sha256": "7b9f06a24e43a0a5b843d93a709fd1c4298a5646b32176c6e57636ee6f792825"
+  },
+  "research/collegehubs/v2/deadline-followup/validation.json": {
+    "bytes": 280,
+    "sha256": "8eadb5f33a65b1ff86573c27bb06024c9c1226c3e78ed58f3a805accdb372edc"
+  },
+  "research/collegehubs/v2/literature/evidence-ledger.md": {
+    "bytes": 9624,
+    "sha256": "bec2c5313b8a22e154ca47fbcbc008c8c9f1381b94f93b3b9e936f8fed5e0dc3"
+  },
+  "research/collegehubs/v2/literature/fetch_primary.py": {
+    "bytes": 990,
+    "sha256": "9a2ecd8ce2bf693651f4082372f40994d7d022540af0de690fcbbcbbc514a6cf"
+  },
+  "research/collegehubs/v2/profiling/PROTOCOL.md": {
+    "bytes": 3186,
+    "sha256": "a8c8dd20b61a16188ec96b2c4720d54366979df59a99248a2d45169eb94ba7dc"
+  },
+  "research/collegehubs/v2/profiling/analyze.py": {
+    "bytes": 2230,
+    "sha256": "d9153b58b2cb8bc24dec62015ae0524ad05aaf85eed0b1659af043fa4071ce32"
+  },
+  "research/collegehubs/v2/profiling/run.cjs": {
+    "bytes": 11309,
+    "sha256": "ddc9f9fc15dc7705bb99d85b8ea5b7010cdc4cd2cb4c0cf273a4f9d8062b4204"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/PROTOCOL.md": {
+    "bytes": 3186,
+    "sha256": "a8c8dd20b61a16188ec96b2c4720d54366979df59a99248a2d45169eb94ba7dc"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/analysis.json": {
+    "bytes": 5541,
+    "sha256": "b8bfdbded73ed188b0c3a25b8a8409c171ef7d54d87da891bf803a1dbc64523a"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/burst-16x2-1-verification.json": {
+    "bytes": 10690,
+    "sha256": "3c6678084ab78a1e7314b16f934cbaa24e30b448e813e714f779e5540a39ef1e"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/burst-16x2-2-verification.json": {
+    "bytes": 10690,
+    "sha256": "4bb215bf1cffa1c5704fab6e84e7d12bf3f36e26b23e02a2644c0c8c2c4e5fda"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/burst-16x2-3-verification.json": {
+    "bytes": 10690,
+    "sha256": "9a9e265c5cfd01724643382fbebd1b8928bec20f6c07663c9d40ee222f3e1f89"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/burst-4x8-1-verification.json": {
+    "bytes": 10690,
+    "sha256": "daf89dbaab59c876dc24a8df77a61dd511e0b533507509cff15d1b772d5f1ef7"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/burst-4x8-2-verification.json": {
+    "bytes": 10690,
+    "sha256": "497afcf15e95542179b454b14ef667ae237417f3a60f1d1193e65090d6071df4"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/burst-4x8-3-verification.json": {
+    "bytes": 10690,
+    "sha256": "caa790e25820d2e8813548a81289b8a59b3012d44a74823720b6a2da633c0877"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/burst-8x4-1-verification.json": {
+    "bytes": 10690,
+    "sha256": "40751dc7d9804a2cc09734daa9a788d96788da6c682374b6b93522e600978bd0"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/burst-8x4-2-verification.json": {
+    "bytes": 10690,
+    "sha256": "97bd2dc2bc142527fa03594b63349dc04c48967bab2b189ee10fd5ccecfa5343"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/burst-8x4-3-verification.json": {
+    "bytes": 10690,
+    "sha256": "7635c1a06fed45b06c9fe3785649fd0c646b863e5bd7a05b1d822e91c7675644"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/completion.json": {
+    "bytes": 91,
+    "sha256": "05910b9abd78dea9836adf1e3ec981312467083eed17b6458d6da852c38d08b2"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/database.json": {
+    "bytes": 2243,
+    "sha256": "09458197c587617ebf060f98f6e97be81539474d7df581d5605b1abc8d0b14e9"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/environment.json": {
+    "bytes": 1164,
+    "sha256": "2aac8fc7523d8cad9db050101e6642b43f1d4b55439170074cb5531ad4e0f963"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/observations.jsonl": {
+    "bytes": 1625014,
+    "sha256": "4a8e3e3801633acc01ab0b415f2221462889e63637d8a4ca5e1489b79a901112"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/paced-1000-missed.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/paced-1000-verification.json": {
+    "bytes": 10754,
+    "sha256": "d2a9249dca6a7fe03d770cb998bbf127b77c9ecba91c2ed2e59045829ab95476"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/paced-2000-missed.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/paced-2000-verification.json": {
+    "bytes": 10754,
+    "sha256": "f51a3f637e793f5e1b6540eba4278fa9ef2ab7f6597f1ff30f66318d1ace8ce4"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/paced-667-missed.json": {
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/paced-667-verification.json": {
+    "bytes": 10754,
+    "sha256": "b7bed6f2137a2e7c600064df2901a3aa14875fc74447d6b3211e96a98c528c34"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/run.cjs": {
+    "bytes": 11309,
+    "sha256": "ddc9f9fc15dc7705bb99d85b8ea5b7010cdc4cd2cb4c0cf273a4f9d8062b4204"
+  },
+  "research/collegehubs/v2/profiling/runs/2026-12-09T05-28-55-134Z/summary.json": {
+    "bytes": 2130244,
+    "sha256": "6f5a8d8e69bf982fc48b55c1832e6a5509a85a1eba33c07f04c4bb3d0e8ea2ab"
+  },
+  "research/collegehubs/v2/provenance-audit.json": {
+    "bytes": 4683,
+    "sha256": "07b46cc87351133400742ff017bbf9d1f5a3852432cc6e74ec654d7fa580e152"
+  },
+  "research/collegehubs/v2/recovery/PROTOCOL.md": {
+    "bytes": 7315,
+    "sha256": "33194c486baa4af5c3a84dec69d20105dc786b8d958876c21900dca6245e679e"
+  },
+  "research/collegehubs/v2/recovery/analyze.py": {
+    "bytes": 6415,
+    "sha256": "fc5ea3354eea43d1255443c0101d82e57690bd850648b4874f041b8d14b74c98"
+  },
+  "research/collegehubs/v2/recovery/run.cjs": {
+    "bytes": 23688,
+    "sha256": "52a8bf1106a4c4f7519a75765df48b8ce488c6d069b0bb854e7af1b03a668c29"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/PROTOCOL.md": {
+    "bytes": 5336,
+    "sha256": "de1bc4fc6763e328b04b67687807ac79f58401726bc7b9886fe86f679e35129e"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/analysis.json": {
+    "bytes": 3733,
+    "sha256": "edf6581a3d183401dc63ff612394e5d7c8538d976a4e5a0cdc50c2389da93a2b"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/checks.json": {
+    "bytes": 1016,
+    "sha256": "3e8249d2bf00a477dd581fd35a8268b390a371c994bdf37ab7c3070cd874e58a"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/environment.json": {
+    "bytes": 2798,
+    "sha256": "ab04b4c92f1c735bd3c12d84325f4b82f3ba3bdef08ce7a1b53184121f73e849"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/failure.json": {
+    "bytes": 349,
+    "sha256": "a0fb1ab8f93d9d023c841f61546f4ff0cbaf8ea92110c509ceef2aa2f289d6b2"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "8617001c5eddb37c7df709dc610406c1fb518d8bdc989bda5ad12eb6b3e80749"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/observations.jsonl": {
+    "bytes": 129857,
+    "sha256": "e7fc4bbde9672f5215a7c652942f3d757ee2193c3c7bdbde2ee470f47d078a44"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/run.cjs": {
+    "bytes": 22252,
+    "sha256": "762c9e78375421db5f7437e952644dd2e13cb5c08eb06e285bf58c59a171f07a"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/server.cjs": {
+    "bytes": 1474,
+    "sha256": "1465404d4890c31f9b4a6ff7e3f984918cedbf8c16e26efd2ca50477a647886c"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/config/auth.js": {
+    "bytes": 2455,
+    "sha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/middleware/auth.js": {
+    "bytes": 1370,
+    "sha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/models/AuthSession.js": {
+    "bytes": 614,
+    "sha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/models/StudyRoom.js": {
+    "bytes": 1349,
+    "sha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/models/StudySolution.js": {
+    "bytes": 1054,
+    "sha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/routes/studyRoutes.js": {
+    "bytes": 1669,
+    "sha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/services/coreSessionService.js": {
+    "bytes": 5832,
+    "sha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/services/hubAccess.js": {
+    "bytes": 2111,
+    "sha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/services/membershipPolicy.js": {
+    "bytes": 814,
+    "sha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/services/messageService.js": {
+    "bytes": 7208,
+    "sha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/services/nativeFactService.js": {
+    "bytes": 2402,
+    "sha256": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/services/studyFactService.js": {
+    "bytes": 1544,
+    "sha256": "0c189d1a09d08917b1342beaf1124920aea1ac44324a4b22a2cff8acf3270625"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-30-53-023Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/PROTOCOL.md": {
+    "bytes": 5336,
+    "sha256": "de1bc4fc6763e328b04b67687807ac79f58401726bc7b9886fe86f679e35129e"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/analysis.json": {
+    "bytes": 2800,
+    "sha256": "f28f8c78c933df11d4898a49a865a8bb2a333ab862764c3408a6cb9479910ad0"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/checks.json": {
+    "bytes": 612,
+    "sha256": "37b4908c492c3c5079ee98b9b04debea6003abc77ebca5d258759e150ab24757"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/environment.json": {
+    "bytes": 2798,
+    "sha256": "66393591330099641a3675a922a287dbbc9cb48df8559664330084cbbf7b6671"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/failure.json": {
+    "bytes": 349,
+    "sha256": "e7559591cec4a8119aca3bbf2a2821c48dbad02007087b7d0c5698ba7a956578"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "849da39179b725c7ea876d3835825cad11def19bfdcf284c860b078899175c78"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/observations.jsonl": {
+    "bytes": 89425,
+    "sha256": "ccdaba3052ce3cad43340b32ae83dfd8beb48b94271bf6148b98425d24fe3c28"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/run.cjs": {
+    "bytes": 22431,
+    "sha256": "1fc23c81b396ab129dec71c0e8f8eb73743b633752fe52aaf15ce3873b3f8b88"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/server-stderr.txt": {
+    "bytes": 571,
+    "sha256": "f57c07362c05d8db59b3ea7838813e8e3f6313af89c4b6defdde747a7c4f563f"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/server.cjs": {
+    "bytes": 1693,
+    "sha256": "5881a84fb65498d77ff196573db22bcdbd07b1e199526a8feffb1021bfd7aa1a"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/config/auth.js": {
+    "bytes": 2455,
+    "sha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/middleware/auth.js": {
+    "bytes": 1370,
+    "sha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/models/AuthSession.js": {
+    "bytes": 614,
+    "sha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/models/StudyRoom.js": {
+    "bytes": 1349,
+    "sha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/models/StudySolution.js": {
+    "bytes": 1054,
+    "sha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/routes/studyRoutes.js": {
+    "bytes": 1669,
+    "sha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/services/coreSessionService.js": {
+    "bytes": 5832,
+    "sha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/services/hubAccess.js": {
+    "bytes": 2111,
+    "sha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/services/membershipPolicy.js": {
+    "bytes": 814,
+    "sha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/services/messageService.js": {
+    "bytes": 7208,
+    "sha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/services/nativeFactService.js": {
+    "bytes": 2402,
+    "sha256": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/services/studyFactService.js": {
+    "bytes": 1544,
+    "sha256": "0c189d1a09d08917b1342beaf1124920aea1ac44324a4b22a2cff8acf3270625"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-33-03-431Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/PROTOCOL.md": {
+    "bytes": 6353,
+    "sha256": "5cf6f1655ab391966cb4bec3aee59c3162da12ee77d06d2cfbd9c67460203bfc"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/analysis.json": {
+    "bytes": 4208,
+    "sha256": "7a2decd68ac23e5a12a1c000932fde804285f06b79ffd981ac9baeee26133947"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/checks.json": {
+    "bytes": 1222,
+    "sha256": "c5f00ff19659d1c0f61e7694b6028476704976cd674443ddcafc399e9b875e2e"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/environment.json": {
+    "bytes": 2798,
+    "sha256": "73cebaab8d9ca7bb33e2ad87693121c36f31d4048316a3e95f955264d9da3299"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/failure.json": {
+    "bytes": 349,
+    "sha256": "d4e1a5ae8fdc82964dca792ed9bf3b553a55cc5d68455962a5e02eb320f872c0"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "93e1fee9a92dc5fbebdd3bc31b534450a0bfd3cc1a669483c827bfda7017f851"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/observations.jsonl": {
+    "bytes": 185380,
+    "sha256": "dc2a40b9fd81d99d343436264f805d580bce7f0d000c939ddf507de06ada12ea"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/run.cjs": {
+    "bytes": 23636,
+    "sha256": "66206ea404cf0fa2d17d3661e1786a3bd6d08a7df1c10f69dee76d9be5986c67"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/server-stderr.txt": {
+    "bytes": 2428765,
+    "sha256": "3ca7d49d2265f8187ae8700ae42c7780e49711819fc560bfb72b354729e8fd43"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/server.cjs": {
+    "bytes": 2959,
+    "sha256": "9592fb6866318c19293e85e24d49eb0840622d4a91825444e84020f8aba0e0e6"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/config/auth.js": {
+    "bytes": 2455,
+    "sha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/middleware/auth.js": {
+    "bytes": 1370,
+    "sha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/models/AuthSession.js": {
+    "bytes": 614,
+    "sha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/models/StudyRoom.js": {
+    "bytes": 1349,
+    "sha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/models/StudySolution.js": {
+    "bytes": 1054,
+    "sha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/routes/studyRoutes.js": {
+    "bytes": 1669,
+    "sha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/services/coreSessionService.js": {
+    "bytes": 5832,
+    "sha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/services/hubAccess.js": {
+    "bytes": 2111,
+    "sha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/services/membershipPolicy.js": {
+    "bytes": 814,
+    "sha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/services/messageService.js": {
+    "bytes": 7208,
+    "sha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/services/nativeFactService.js": {
+    "bytes": 2402,
+    "sha256": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/services/studyFactService.js": {
+    "bytes": 1544,
+    "sha256": "0c189d1a09d08917b1342beaf1124920aea1ac44324a4b22a2cff8acf3270625"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T05-37-46-307Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/PROTOCOL.md": {
+    "bytes": 6969,
+    "sha256": "f9b028374b5aa797f4c29235aea2e173a27404ea996ece257510b672dcb6e2f5"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/analysis.json": {
+    "bytes": 9722,
+    "sha256": "5342c14cab48949202e74d70dc163ba884238c3fa97d904946c877340cd77073"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/checks.json": {
+    "bytes": 22251,
+    "sha256": "83e63ae655f088a346653c26968b6a553237cf265b6a902e29f3166f67644b5d"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/completion.json": {
+    "bytes": 118,
+    "sha256": "79881625b74ffa606d2d8e98fe349e0a382700aa65034f511be52870be675013"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/environment.json": {
+    "bytes": 2798,
+    "sha256": "09cf61c644705f98b1067d97f5feec285ff62438996726d1473f02745568de01"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "6e9b17e60549ae36d29e7466cd1770f8d16c31409c552bd7864cc189964c8f8b"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/observations.jsonl": {
+    "bytes": 526363,
+    "sha256": "3d46c23748cedff6e747f0185aaa3db1d7dabc87ff58906c5de433c78ed1ce48"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/run.cjs": {
+    "bytes": 23688,
+    "sha256": "52a8bf1106a4c4f7519a75765df48b8ce488c6d069b0bb854e7af1b03a668c29"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/server-stderr.txt": {
+    "bytes": 4246,
+    "sha256": "31760a478bb8562f6450779251e0f0b48c43774443a076de3187720c0a03c455"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/server.cjs": {
+    "bytes": 2959,
+    "sha256": "9592fb6866318c19293e85e24d49eb0840622d4a91825444e84020f8aba0e0e6"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/config/auth.js": {
+    "bytes": 2455,
+    "sha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/middleware/auth.js": {
+    "bytes": 1370,
+    "sha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/models/AuthSession.js": {
+    "bytes": 614,
+    "sha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/models/StudyRoom.js": {
+    "bytes": 1349,
+    "sha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/models/StudySolution.js": {
+    "bytes": 1054,
+    "sha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/routes/studyRoutes.js": {
+    "bytes": 1669,
+    "sha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/services/coreSessionService.js": {
+    "bytes": 5832,
+    "sha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/services/hubAccess.js": {
+    "bytes": 2111,
+    "sha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/services/membershipPolicy.js": {
+    "bytes": 814,
+    "sha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/services/messageService.js": {
+    "bytes": 7208,
+    "sha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/services/nativeFactService.js": {
+    "bytes": 2402,
+    "sha256": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1472,
+    "sha256": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/services/studyFactService.js": {
+    "bytes": 1544,
+    "sha256": "0c189d1a09d08917b1342beaf1124920aea1ac44324a4b22a2cff8acf3270625"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T10-35-18-476Z/source/services/core/services/studyService.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/PROTOCOL.md": {
+    "bytes": 7315,
+    "sha256": "33194c486baa4af5c3a84dec69d20105dc786b8d958876c21900dca6245e679e"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/analysis.json": {
+    "bytes": 9719,
+    "sha256": "9e1da783a7e4002d6278c603ff0b1a394119a811bba63d235a73954bbe9c7c58"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/checks.json": {
+    "bytes": 22251,
+    "sha256": "83e63ae655f088a346653c26968b6a553237cf265b6a902e29f3166f67644b5d"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/completion.json": {
+    "bytes": 118,
+    "sha256": "deb1f3e88578af18613134102cecabe3c50a61d2d9d6fff0a5be70c3c08d34c8"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/environment.json": {
+    "bytes": 3073,
+    "sha256": "a56a659ae42429835864ce2a1f2e810a7859ac591c07b1d8907be2a28da375e0"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "c0a139ec9beec3555b6b57d24d93293ec7eb25dfb61e34680b19c3f56b46bd4a"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/observations.jsonl": {
+    "bytes": 526598,
+    "sha256": "c79b1d832bb5beacf86371352604e28807f668af6d05c9fcf4a5705ee8b206c2"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/run.cjs": {
+    "bytes": 23688,
+    "sha256": "52a8bf1106a4c4f7519a75765df48b8ce488c6d069b0bb854e7af1b03a668c29"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/server-stderr.txt": {
+    "bytes": 3470,
+    "sha256": "05501e1ceb31faf8211caf9922d474c1ef29d419213fd4b447cbec2d25518f5d"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/server.cjs": {
+    "bytes": 2959,
+    "sha256": "9592fb6866318c19293e85e24d49eb0840622d4a91825444e84020f8aba0e0e6"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/package-lock.json": {
+    "bytes": 197529,
+    "sha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/config/auth.js": {
+    "bytes": 2455,
+    "sha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/middleware/auth.js": {
+    "bytes": 1370,
+    "sha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/models/AuthSession.js": {
+    "bytes": 614,
+    "sha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/models/StudyRoom.js": {
+    "bytes": 1349,
+    "sha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/models/StudySolution.js": {
+    "bytes": 1054,
+    "sha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/routes/studyRoutes.js": {
+    "bytes": 1669,
+    "sha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/services/coreSessionService.js": {
+    "bytes": 5832,
+    "sha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/services/hubAccess.js": {
+    "bytes": 2111,
+    "sha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/services/membershipPolicy.js": {
+    "bytes": 814,
+    "sha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/services/messageService.js": {
+    "bytes": 7208,
+    "sha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/services/nativeFactService.js": {
+    "bytes": 2747,
+    "sha256": "1144023423a836db2b91a2e8ac503b1119a36ff932a88311ff0c4988e5d67bc1"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/services/studyDeadlineService.js": {
+    "bytes": 1318,
+    "sha256": "ff1d402aae4f2b65a92f0513e77b7115bbab042bf12b6e98fbdb57e1f12a547c"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/services/studyFactService.js": {
+    "bytes": 2428,
+    "sha256": "e41c0aa973567ecbf963fbd614949f4aa927e469b99d21490cc923fabc58d7bc"
+  },
+  "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z/source/services/core/services/studyService.js": {
+    "bytes": 18672,
+    "sha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a"
+  },
+  "research/collegehubs/v2/recovery/server.cjs": {
+    "bytes": 2959,
+    "sha256": "9592fb6866318c19293e85e24d49eb0840622d4a91825444e84020f8aba0e0e6"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/SWEEP_PROTOCOL.md": {
+    "bytes": 2577,
+    "sha256": "a7aee471d9de632fc7eddd4709d1217a6fc31846ea021b0160b040704faa108e"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/analysis.json": {
+    "bytes": 3031,
+    "sha256": "045cb584c62e48350b6bb06668925df6bc1270f1a7d57c60a7b486fe12977487"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/completion.json": {
+    "bytes": 95,
+    "sha256": "254ec37a4b24bbbd65705ffbe713301a3c6a0c83966642d9db29907e3555c0c2"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/environment.json": {
+    "bytes": 605,
+    "sha256": "499e1e7138fa18c5434bb281c140367a7a526703b4ee012ee382b4c3e9eeab06"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/events.jsonl": {
+    "bytes": 60353,
+    "sha256": "f1471c815867c45693b275a36605eca12c962c8289b6caad35ec4b87ad3686e8"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/mongodb-build.json": {
+    "bytes": 2243,
+    "sha256": "50affe7302f3a0a99ca5220c068430a23d5e0955ac429b220bf2a4b1b47aaa9b"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/studyService.instrumented.js": {
+    "bytes": 19203,
+    "sha256": "f5d2a4d45db1f1116000ea3e18a801602a02a34815bb1e36388a8e507f02743e"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/studyService.original.js": {
+    "bytes": 18871,
+    "sha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/sweep.cjs": {
+    "bytes": 9876,
+    "sha256": "8bf76e8a68495990590aae8c5f922fb7fe373a841adbf1bf63064ef475bd01a1"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/transformations.json": {
+    "bytes": 1295,
+    "sha256": "c91bd7e141e4d0100e267ebfb5acc6447314f04de2a1172950431b7c65fa64b0"
+  },
+  "research/collegehubs/v2/replay-validation/2026-12-09T10-42-15-767Z/trials.jsonl": {
+    "bytes": 26194,
+    "sha256": "65171acdec40686fab9480ab025564e262e9de40ee3920befcc9ca8e6400d61b"
+  },
+  "research/collegehubs/v2/replay-validation/replay-analysis.log": {
+    "bytes": 6066,
+    "sha256": "936f2c6d4357d06667c19b770771625710e433d40ddedda11959b89b75f2b820"
+  },
+  "research/collegehubs/v2/replay-validation/replay-guard.tap": {
+    "bytes": 1230,
+    "sha256": "02a5d4927f4e438ef8b5f33abe922655998030d6d9861bd7760b614f80b6af12"
+  },
+  "research/collegehubs/v2/replay-validation/replay-install.log": {
+    "bytes": 339,
+    "sha256": "44a4c1c908ede2a7d92c485b8b156779730dfa8a68d4f7c2b984813e2d205453"
+  },
+  "research/collegehubs/v2/replay-validation/replay-sweep.log": {
+    "bytes": 1821,
+    "sha256": "fad625dce6148940ca2902f4937472e2a9cae06dba23bef455abddb55c83c530"
+  },
+  "research/collegehubs/v2/restart-fix/PROTOCOL.md": {
+    "bytes": 2185,
+    "sha256": "e59c80a1ac7488df9cf2792bf3d67635473a12bb5ae2ada13c8ba76ae8f30bac"
+  },
+  "research/collegehubs/v2/restart-fix/RESULTS.md": {
+    "bytes": 4124,
+    "sha256": "c725a42593b79680b97d2b0c7c52d39c009f90d2389bc7958e45b92034bbad96"
+  },
+  "research/collegehubs/v2/restart-fix/analyze.py": {
+    "bytes": 1354,
+    "sha256": "51467da7a83a0d0887457862c8eef7a6d5e304a706c12f32dd1c309687adf762"
+  },
+  "research/collegehubs/v2/restart-fix/implementation.patch": {
+    "bytes": 15724,
+    "sha256": "17e1df5178a4a5286a17324c37842bc4824223c806a6d50e9702e8ec11236bb2"
+  },
+  "research/collegehubs/v2/restart-fix/run.cjs": {
+    "bytes": 9319,
+    "sha256": "2acfa8088a611a433bcd82c20840928bb7bf058c253b65bcefb2c3515f9d85fc"
+  },
+  "research/collegehubs/v2/restart-fix/runs/2026-12-09T12-12-24-413Z/analysis.json": {
+    "bytes": 1277,
+    "sha256": "dcb87347ba30743c2b7ba1f5b8451f1081a0fdd327033cb5cce9234f7ae35fcf"
+  },
+  "research/collegehubs/v2/restart-fix/runs/2026-12-09T12-12-24-413Z/environment.json": {
+    "bytes": 1460,
+    "sha256": "3e60e0a6485543b9797b122441036b15add28cb2549255865f6435fa1a364ab0"
+  },
+  "research/collegehubs/v2/restart-fix/runs/2026-12-09T12-12-24-413Z/observations.jsonl": {
+    "bytes": 1062,
+    "sha256": "f8b8746c81a6aa5f925bc59b17e9947a7c7b96d0ef090797e8703420ac1efd46"
+  },
+  "research/collegehubs/v2/restart-fix/runs/2026-12-09T12-12-24-413Z/run.cjs": {
+    "bytes": 9319,
+    "sha256": "2acfa8088a611a433bcd82c20840928bb7bf058c253b65bcefb2c3515f9d85fc"
+  },
+  "research/collegehubs/v2/revised-validation/CONTRACT_MATRIX.md": {
+    "bytes": 3145,
+    "sha256": "d89daa01a75b3c6d92d8707814a961328ba24250c8e42e791a9dc268984eb334"
+  },
+  "research/collegehubs/v2/revised-validation/PROTOCOL.md": {
+    "bytes": 2394,
+    "sha256": "85c2f6356715837c22cb587aaac82a00dde363e2975fa406ec2ea5c639c5318f"
+  },
+  "research/collegehubs/v2/revised-validation/REPORTING_AMENDMENT.md": {
+    "bytes": 923,
+    "sha256": "c1ed526e1c1533db40b3800ae61b856cbc8005b1305b8a9133dcbe78cf34a6a7"
+  },
+  "research/collegehubs/v2/revised-validation/RESULTS.md": {
+    "bytes": 3492,
+    "sha256": "74189f76597fbffa19ae96fc88275fabe194e87c5895586ea67bf11f84ffbfde"
+  },
+  "research/collegehubs/v2/revised-validation/REVIEW_ACTIONS.md": {
+    "bytes": 3306,
+    "sha256": "4d2a08053f6e3a35343556c6f200c4f97693d4cc4865c7ec563885142b1d80db"
+  },
+  "research/collegehubs/v2/revised-validation/baseline-profile-cost.json": {
+    "bytes": 3756,
+    "sha256": "483fb05893a559235f8d6ef98125b54624dd368dabdbd717f1580a98dd9c389c"
+  },
+  "research/collegehubs/v2/revised-validation/baseline-profile-cost.pdf": {
+    "bytes": 18741,
+    "sha256": "0d4476e058a0fe74a6dd8579cfbe3489938d4c4ef3e88374e7192a88c3227f5e"
+  },
+  "research/collegehubs/v2/revised-validation/baseline-profile-cost.png": {
+    "bytes": 127327,
+    "sha256": "d18eb0cd32890863f69532296ccbc787c06395bc7a62f70cb5c8b871fe9d6461"
+  },
+  "research/collegehubs/v2/revised-validation/collect.py": {
+    "bytes": 1805,
+    "sha256": "f454e30e227561d9aacf6ecbf1fd7797736e744c3a8362f00ba23bc94a809e0f"
+  },
+  "research/collegehubs/v2/revised-validation/finish.py": {
+    "bytes": 3099,
+    "sha256": "d09c4112585203ce780b01e6a65a6dfe86897cebdbb351af428d2d80c4214625"
+  },
+  "research/collegehubs/v2/revised-validation/freeze.py": {
+    "bytes": 1348,
+    "sha256": "97a6f365ac6de7ed95b044faf389a30e8ae7b9322a5874bf360b7b758a94b87c"
+  },
+  "research/collegehubs/v2/revised-validation/guards-initial.txt": {
+    "bytes": 1213,
+    "sha256": "7af0bfa866ea6bbc061aab73ff7140ce295354a6a886490b8518dd3505a14f0d"
+  },
+  "research/collegehubs/v2/revised-validation/guards.tap": {
+    "bytes": 2763,
+    "sha256": "c09d854c434e09f60d2a609c72ca0f9d0b189e9b82239efe9ef7a0cb2910f7a4"
+  },
+  "research/collegehubs/v2/revised-validation/implementation.patch": {
+    "bytes": 15724,
+    "sha256": "17e1df5178a4a5286a17324c37842bc4824223c806a6d50e9702e8ec11236bb2"
+  },
+  "research/collegehubs/v2/revised-validation/profile_cost.py": {
+    "bytes": 2638,
+    "sha256": "2d12e93d795a68958c1b1f918fe160cac23106eca091344ad98c72dea3552230"
+  },
+  "research/collegehubs/v2/revised-validation/report.py": {
+    "bytes": 5187,
+    "sha256": "d53ff796a542f6ca56390c8a5b33abbd44c36aeee7cc466298ac9dce9b33ee34"
+  },
+  "research/collegehubs/v2/revised-validation/source-manifest.json": {
+    "bytes": 16131,
+    "sha256": "eee350627a1322d55fd7d3db8835067ab4d643ecd00113152b9b1cfea6dd18bd"
+  },
+  "research/collegehubs/v2/revised-validation/source-snapshot.zip": {
+    "bytes": 220125,
+    "sha256": "ffc813d6fca6e4167d1f6f0577e98b448b4076be77e7112afe804b243d28d3d3"
+  },
+  "research/collegehubs/v2/revised-validation/sweep-analysis.json": {
+    "bytes": 1801,
+    "sha256": "01970544d92dd8f5a95e1a79f7904f81a3685666cee4cbe9f9a8f9fa8b76d0cb"
+  },
+  "research/collegehubs/v2/revised-validation/validation.json": {
+    "bytes": 6337,
+    "sha256": "a70b78e038ca4eb971a3a57e1514596f9b862554a427bf7e0b361bf9b3b94f38"
+  },
+  "research/collegehubs/v2/verify_combined_replay.py": {
+    "bytes": 3747,
+    "sha256": "ca21752e5b99fe4107bed2cf86213506778f093e1869d0ffaca7c83d33075d95"
+  },
+  "research/collegehubs/v2/write_draft.py": {
+    "bytes": 24635,
+    "sha256": "2e28194f399a1392e857922ceab573a72a2d8039c3ace462ec0f7834faa2e800"
+  },
+  "research/collegehubs/v2/write_integrated.py": {
+    "bytes": 29060,
+    "sha256": "bd16eaf01320238726c263fb89ddcd4f44c64b2b2451e77c62b3c8078b2a5aa8"
+  },
+  "services/arcade/package.json": {
+    "bytes": 401,
+    "sha256": "4b967549c0d378114f12aa271304247ee73ca9ed87a2d15c68930ff5fa00b28e"
+  },
+  "services/core/app.js": {
+    "bytes": 6118,
+    "sha256": "ed49e9f2d44d26101a45038e5b6b3d93b67d6f8fba9c03abf3623db7410daca2"
+  },
+  "services/core/config/achievements.js": {
+    "bytes": 990,
+    "sha256": "9d150ce43149cc7a94a49252a0b6ce9c22f0f3f9163c5531b9b2d80e306d75bf"
+  },
+  "services/core/config/auraRules.arcade.v1.json": {
+    "bytes": 287,
+    "sha256": "329ecd3ea492920eb79f1b142762ff692c1984d6cdaa551ba1f1727f2ee5b1d5"
+  },
+  "services/core/config/auraRules.arcade.v2.json": {
+    "bytes": 300,
+    "sha256": "b9d9d17ac1f2ef21c1e73290f45ede28ca389ea0e32ea720ddd0b357fc8a00e9"
+  },
+  "services/core/config/auraRules.arcade.v3.json": {
+    "bytes": 373,
+    "sha256": "5cdd9de0d9fd9a990bcbb8a867f917089c4be6159d6e709073cda3a61436fac9"
+  },
+  "services/core/config/auraRules.arcade.v4.json": {
+    "bytes": 505,
+    "sha256": "7baaf7814b6b40df978cc1f059e082b8b112099f3de3e87a8fad77d0c196abfc"
+  },
+  "services/core/config/auraRules.arcade.v5.json": {
+    "bytes": 718,
+    "sha256": "8984562b71b0552400e98f75128703d0b8426c82602f0430ab35cf3af72fdc86"
+  },
+  "services/core/config/auraRules.future.v1.json": {
+    "bytes": 337,
+    "sha256": "794944f9703111641cd483b4efedc9eb3003305cffda07180452fef8ceb938e3"
+  },
+  "services/core/config/auraRules.interview.v1.json": {
+    "bytes": 225,
+    "sha256": "0d7e0b5022c6328b606ca68ddb773700f4397931988c1fa2981210253b299426"
+  },
+  "services/core/config/auraRules.learn.paths.v1.json": {
+    "bytes": 243,
+    "sha256": "67a56b183119e709b61fa7679a8fac347e99d9c8924917de31dbb3e21bd45a08"
+  },
+  "services/core/config/auraRules.learn.v1.json": {
+    "bytes": 302,
+    "sha256": "cf2824cb9394c83ef1498929bea858bc75e0ecccd69f9519c67cfc8f048b2474"
+  },
+  "services/core/config/auraRules.learn.v2.json": {
+    "bytes": 360,
+    "sha256": "824730b43b4116756c7fb2fa63c6b84e90dbf5e755f4307e43588eb663fe3028"
+  },
+  "services/core/config/auraRules.v1.json": {
+    "bytes": 432,
+    "sha256": "35e8073eedbdc6a99727d388719b7a619c7b8f6dece0d4ad7ee6159d7acbb91a"
+  },
+  "services/core/config/auth.js": {
+    "bytes": 2455,
+    "sha256": "94bacf7e6721b17ab6fad58c7747ea813156ecf2891b08299905f8d515001615"
+  },
+  "services/core/config/calendar.seed.json": {
+    "bytes": 469,
+    "sha256": "48ac496cf16e4ca989c1a1b82b3855957d98fac03cf8ecbd4c4555fddd99d9bf"
+  },
+  "services/core/config/calendarPolicy.js": {
+    "bytes": 3857,
+    "sha256": "3a9ce72b40992d2c527f62cbdabaadefd682e5e3a1dfe26467bb4bc861d5bc3a"
+  },
+  "services/core/config/calendars/cvr-iv-btech-2026-27.json": {
+    "bytes": 1627,
+    "sha256": "14dbd3c71c13a5a9ee48e1cc8f3c1745d7aa76ee7395b66a03af3d6eab2d27b8"
+  },
+  "services/core/config/collegeRegistry.js": {
+    "bytes": 1407,
+    "sha256": "d55ed863a2bbf7b495b9abc7da08775d8691d33ec0f8d1499dc51e71a77fb5b5"
+  },
+  "services/core/config/colleges.seed.json": {
+    "bytes": 1247,
+    "sha256": "b86f91faa0498099dae2a003032d5e862ff2d40b5e512a1ef0d514758fcbb437"
+  },
+  "services/core/config/externalBonus.js": {
+    "bytes": 549,
+    "sha256": "d83e147de6f29224bb0b2b6a954865e917a6d97bacf16c785b1c82bca275a4f9"
+  },
+  "services/core/config/externalProviders.js": {
+    "bytes": 1334,
+    "sha256": "d0789c4370877972f5be8caadf38eda4e8225491088c6888cb9961df639501cf"
+  },
+  "services/core/config/modules.js": {
+    "bytes": 3420,
+    "sha256": "809feb97b4ffba5e074adb213871f990114f5858da25cfd0664209099faaa336"
+  },
+  "services/core/config/problems.seed.json": {
+    "bytes": 1301,
+    "sha256": "418a4b754bac9b8fb4718b04580a6a3ff2198e2c1d3fc25c16d3bd6a43cc0655"
+  },
+  "services/core/index.js": {
+    "bytes": 5381,
+    "sha256": "380a9288511b47e5b4299e6bed5c21dd00f2db5a276364d2b7fdc72b8f34a972"
+  },
+  "services/core/integrations/clist.js": {
+    "bytes": 2890,
+    "sha256": "291c5ab9fb2df81addbfdbe229d349d8e1d2fc03dcf05f867ea5636a03ae1668"
+  },
+  "services/core/integrations/codeforces.js": {
+    "bytes": 2899,
+    "sha256": "0e0ff8b02f182d3135f6f376536948bbe034e868c665207c8579f6b2ef503af8"
+  },
+  "services/core/integrations/codeforcesStats.js": {
+    "bytes": 2077,
+    "sha256": "9e5aa37da965db5e1425a3bc4b397a020c2266d45e90259b983b8d3c0dacc34c"
+  },
+  "services/core/middleware/auth.js": {
+    "bytes": 1370,
+    "sha256": "5280a31e9395034e78a6036e2fd8c19449a7d1389036a7739194101c1d0b7e5c"
+  },
+  "services/core/middleware/authRateLimit.js": {
+    "bytes": 3231,
+    "sha256": "86a8014010abc11afab37d638508633c26bc571a2683ff81e01c46b444e07b8e"
+  },
+  "services/core/middleware/serviceAuth.js": {
+    "bytes": 764,
+    "sha256": "38e809ec9224ca152b9a253f5f5f58d9a1829226bc4d12e83118143fa2911472"
+  },
+  "services/core/migrations/0001_baseline.js": {
+    "bytes": 169,
+    "sha256": "660a4e559268c4856ee596e362007481d31288fc68be38942e36bbfa1fc0ec6d"
+  },
+  "services/core/migrations/0002_membership_notice.js": {
+    "bytes": 935,
+    "sha256": "cced8a78692fbd3ef414994b6ed2e5e5612b1079b0c53748340bef3c7da55e9e"
+  },
+  "services/core/migrations/0003_core_sessions.js": {
+    "bytes": 599,
+    "sha256": "43bd94758d09974a282ae4fa8cdb40f1db3d5586ffe6c3c1ee2fb60647bed7f3"
+  },
+  "services/core/migrations/0004_achievements.js": {
+    "bytes": 1006,
+    "sha256": "0e2eb25072649e065f2c026c7534a08f62e5dc1deddc11037f0c5d16355b4af2"
+  },
+  "services/core/migrations/runner.js": {
+    "bytes": 4174,
+    "sha256": "6285fb2c1e412732bf880957837a35ad1d24fc120b040db25f5aebcb131ea93a"
+  },
+  "services/core/models/AchievementAward.js": {
+    "bytes": 839,
+    "sha256": "53fd7f056f5b304614dae68d5b30ae0cfcb33102fdf3ce8803b857bd2e74993c"
+  },
+  "services/core/models/AuraBalance.js": {
+    "bytes": 656,
+    "sha256": "1696241bcfc7c5a60c339cebfbb5cff952d365ec3913d15432e26e09816849a8"
+  },
+  "services/core/models/AuraDayCounter.js": {
+    "bytes": 808,
+    "sha256": "f2f2dddb7695ce206ea78d85d42ae08e4f3d8a4f703bc229f03857713f59f0df"
+  },
+  "services/core/models/AuraEvent.js": {
+    "bytes": 1472,
+    "sha256": "320c03e6bc273fa11a38c53c97859204d6cbc79b2b4d596b729a0343f2381374"
+  },
+  "services/core/models/AuraRuleSet.js": {
+    "bytes": 428,
+    "sha256": "280dc1f8d4ef408e55dad346918111f4726b49b8dda0a8da99b3cdaa1a1f58c3"
+  },
+  "services/core/models/AuthSession.js": {
+    "bytes": 614,
+    "sha256": "1eb766520839aece8871da6bc75030884ec1b3904fa9ae04109ddc170e394b8f"
+  },
+  "services/core/models/AuthThrottle.js": {
+    "bytes": 313,
+    "sha256": "e4355f8fbfbe00d6b7dad301817c82fce1e4086661178280098d0e7804f5498f"
+  },
+  "services/core/models/CalendarEvent.js": {
+    "bytes": 1134,
+    "sha256": "687306165a3e393f61e29792944b3d81ccb23d63a4f8fe41dc172534416a3e57"
+  },
+  "services/core/models/Channel.js": {
+    "bytes": 820,
+    "sha256": "af4d5093e222adf2bbe1b60cabc51bd8332e06b0c68ab9a1b5557582c1fd7180"
+  },
+  "services/core/models/College.js": {
+    "bytes": 2180,
+    "sha256": "bbb9dde627c99f3eba5e3afc15623cb25cc1f0c2ad590f52c0acb2df6e96c903"
+  },
+  "services/core/models/Contest.js": {
+    "bytes": 1030,
+    "sha256": "6b20bb25d2ba14b286668f3cde059dae6188f37ca4d1d238c020ee7990fc5553"
+  },
+  "services/core/models/DailyActivity.js": {
+    "bytes": 652,
+    "sha256": "068303db0a62959e579aa7695b441866feaa56c2801a31d07568051b1c4dc822"
+  },
+  "services/core/models/ExternalAccount.js": {
+    "bytes": 1135,
+    "sha256": "4b344d18415c03fb69b7dafbd82c46900d2ca2cabb78fb42ba5f7da789707c51"
+  },
+  "services/core/models/ExternalSnapshot.js": {
+    "bytes": 730,
+    "sha256": "f27ee751b9eddef96649917ee1895786f0f77c1d3bc97f7f254fdfe17f596ca7"
+  },
+  "services/core/models/GoogleCalendarConnection.js": {
+    "bytes": 830,
+    "sha256": "e18bb0ae40028f997de6dbf9976376508f767b4e73a6a39e1a55847c6f4d67b7"
+  },
+  "services/core/models/Hub.js": {
+    "bytes": 1075,
+    "sha256": "c041c200a0edcfc12c227ceafc78b4b37af0d1cad8acca81e5c81e0d5bc617e1"
+  },
+  "services/core/models/Message.js": {
+    "bytes": 1173,
+    "sha256": "c05d25489a4df497d2466b07c3437399361329bc0b644801bba4ef11b7bc040f"
+  },
+  "services/core/models/MigrationCheckpoint.js": {
+    "bytes": 442,
+    "sha256": "ea1eb765fad9cb2e805b617c8666f935fc64929481970bceda67a3997180eba1"
+  },
+  "services/core/models/ModuleGrant.js": {
+    "bytes": 1966,
+    "sha256": "2ed8bfb49cab6cdd88da816e4c64722ffeff0b3aff53d45e81183af4417ea7cd"
+  },
+  "services/core/models/NativeFact.js": {
+    "bytes": 1177,
+    "sha256": "5fd74bca5a860b48bc70e9dae3c4b8d422c3fa8d292327ab4333bb3242546dc8"
+  },
+  "services/core/models/PasswordReset.js": {
+    "bytes": 536,
+    "sha256": "9b80d77e31d7f472de5cc6b6ca4087039ad7f2e7d594c76e663588a6427ad48d"
+  },
+  "services/core/models/PeerReview.js": {
+    "bytes": 628,
+    "sha256": "dd44ab51e8d6c90e511113a7253424529c46f6d879a7bbdc2f5139fbc6650381"
+  },
+  "services/core/models/Post.js": {
+    "bytes": 868,
+    "sha256": "21b5c3fcab71edddc4fe23f5022d35bed7f4f6d2901e1a898ef00f264b5847fa"
+  },
+  "services/core/models/Problem.js": {
+    "bytes": 633,
+    "sha256": "2212403f462e38fda8fd822638e93ae448e41a138eab2fc4f1ffa1e335f95d10"
+  },
+  "services/core/models/ProviderRequestLease.js": {
+    "bytes": 250,
+    "sha256": "edf7249cc3b5b65e0f4c218cfa13adfc43b4a2acc918d625c25288d2f3d6867c"
+  },
+  "services/core/models/ReconciliationLease.js": {
+    "bytes": 446,
+    "sha256": "3a7032b108cebd4f06b8102ee6d92379dada227b8fd520c97d7526c7b1d6d236"
+  },
+  "services/core/models/ServiceCredential.js": {
+    "bytes": 891,
+    "sha256": "62362886526d44af74a92fad7adf92712421c4ddaee2602aa3a0733aab521ab2"
+  },
+  "services/core/models/StudyRoom.js": {
+    "bytes": 1349,
+    "sha256": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa"
+  },
+  "services/core/models/StudySolution.js": {
+    "bytes": 1054,
+    "sha256": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27"
+  },
+  "services/core/models/User.js": {
+    "bytes": 4042,
+    "sha256": "9eb5c534558172dc615ae5d0796e49ef20f7b5d7b56817d18dc40f3c09a34798"
+  },
+  "services/core/models/VerificationChallenge.js": {
+    "bytes": 768,
+    "sha256": "7ea76dc0aa53f6e5c579ce97c3cd01469b9fb2f39b6d585222a80d03d816374b"
+  },
+  "services/core/package.json": {
+    "bytes": 935,
+    "sha256": "347b9e6573ac325ea49d5ddb3d3d1e1d0470f9ad520b300bd21437c048b313ab"
+  },
+  "services/core/realtime/channelHandlers.js": {
+    "bytes": 1669,
+    "sha256": "9da9f92680853a6b19bbe518b1a6185194149ff14d9fa448c16f18e95ef200e1"
+  },
+  "services/core/realtime/index.js": {
+    "bytes": 2678,
+    "sha256": "49e492fdc1a0bd12ca261495a7891f01a5f17cbade25cbf3ea0a439d615aa708"
+  },
+  "services/core/realtime/studyHandlers.js": {
+    "bytes": 1849,
+    "sha256": "80460965f5ccf98b24ec45ac138e7f75cc238109e43becf52f103553e0ad5a01"
+  },
+  "services/core/routes/auraEventRoutes.js": {
+    "bytes": 1271,
+    "sha256": "5768fc8b36b769e5af0e3f0877a54492241d4538d83e54f012c1bfa4414924dd"
+  },
+  "services/core/routes/auraRoutes.js": {
+    "bytes": 1869,
+    "sha256": "e628204e2c8db2f894967ce8635cd4591888ed877e98ab662974bedf55ce9069"
+  },
+  "services/core/routes/authRoutes.js": {
+    "bytes": 3323,
+    "sha256": "672691d566c1117aea61ee5830a51dfc1ed7633da4c98c5f5cac779fdac1d9fa"
+  },
+  "services/core/routes/calendarRoutes.js": {
+    "bytes": 1745,
+    "sha256": "9918e2eebfcb62e95e7ff0b1682eef0bb2a2a4a73c65ea47f3389edc31822d1b"
+  },
+  "services/core/routes/channelRoutes.js": {
+    "bytes": 957,
+    "sha256": "484025464ad43d24c252bc37a82416e04f56b01262f8ccf45cd4c308663bee69"
+  },
+  "services/core/routes/coreSessionRoutes.js": {
+    "bytes": 916,
+    "sha256": "a8e0b0d958025c287080e6c5123c3870773584a71295fbddb1d59ab702adb70d"
+  },
+  "services/core/routes/externalAccountRoutes.js": {
+    "bytes": 1241,
+    "sha256": "811f5567fcfc82a12d99eab31de40877a8087b461d27a335ebbf5123b44aa190"
+  },
+  "services/core/routes/googleAuthRoutes.js": {
+    "bytes": 5308,
+    "sha256": "82ee20d9c55d060bc5729254ddda7126a42b131c9f96f7ca63fa457949eb0425"
+  },
+  "services/core/routes/googleCalendarRoutes.js": {
+    "bytes": 1950,
+    "sha256": "e2696b3688513688b4c38d4809ccd67e15da469506c4ec2be25c0c498d04e78e"
+  },
+  "services/core/routes/hubRoutes.js": {
+    "bytes": 1429,
+    "sha256": "7d78463ac815d9cbf499a32ff2b5f3403332dc11eba9dc40335ad6646fac132d"
+  },
+  "services/core/routes/meRoutes.js": {
+    "bytes": 3189,
+    "sha256": "a325197e6345adc970301e8f61f147d70041958e60e04e64b1059f4051161ee7"
+  },
+  "services/core/routes/messageRoutes.js": {
+    "bytes": 811,
+    "sha256": "3c84d8486057c6b5a477784f8da41c287a5bb9017b80feb783433f04ec49c1b3"
+  },
+  "services/core/routes/moduleAuthRoutes.js": {
+    "bytes": 2685,
+    "sha256": "32d7ba298d085b2260779c1e161d3f97d0768ce6f3e5c062f88389c0dbee0197"
+  },
+  "services/core/routes/moduleProgressRoutes.js": {
+    "bytes": 984,
+    "sha256": "471f1bd3356dbb50d671b1c5523a22daa67729163eff2c418c1ee22ed7b0820f"
+  },
+  "services/core/routes/postRoutes.js": {
+    "bytes": 2345,
+    "sha256": "34ff0dfe54f9e4279ee7ddad600ff8d4ce36c2872c37edce3eb204bd68482ac6"
+  },
+  "services/core/routes/recommendationRoutes.js": {
+    "bytes": 1987,
+    "sha256": "a03d23288257b104865f927c997f8a4326bd2a225239e35588722f8979852e2b"
+  },
+  "services/core/routes/studyRoutes.js": {
+    "bytes": 1669,
+    "sha256": "8a2782f3693254e86fd966c9c49c9ae25a1f6640a5846e67a21c54d8efdc83be"
+  },
+  "services/core/routes/userRoutes.js": {
+    "bytes": 2361,
+    "sha256": "3b68eb122a3aa78fc64093bd7647bd1a252cfc2d4501999009456885d89ea7f0"
+  },
+  "services/core/routes/verificationRoutes.js": {
+    "bytes": 1351,
+    "sha256": "b89b1199b4d9dad4e74eaa104192b9f61095adf5b885e114998e917d74b92d41"
+  },
+  "services/core/scripts/membershipCutover.js": {
+    "bytes": 1292,
+    "sha256": "f779ddfa8744df554c31bd272e9206475fed3a3b777530cfa8cb4a77deb6ffbe"
+  },
+  "services/core/scripts/migrate.js": {
+    "bytes": 1134,
+    "sha256": "0fb76be5ce17f05ac782a9a912c3ede32fb6cdf9e220eee1560c08d8843d3383"
+  },
+  "services/core/scripts/provisionHubs.js": {
+    "bytes": 1102,
+    "sha256": "f3fbf218f69e0929ea0e58168db628d5b81458f8042e03df863d533eff435b24"
+  },
+  "services/core/scripts/provisionModuleService.js": {
+    "bytes": 2130,
+    "sha256": "ddb9e4a09c1ac1e85daee575f014da07baf2034ec042110a0574e4f6d010fed4"
+  },
+  "services/core/scripts/reconcileRewards.js": {
+    "bytes": 829,
+    "sha256": "2f223be22df9f34dad731cfe638daeed2fa7ae1ad1fe847dd77cc435c180c385"
+  },
+  "services/core/scripts/resetDemo.js": {
+    "bytes": 5250,
+    "sha256": "0bb68f9832310c12f6499027d6b40dd11ac1bede683fe9b1307eec73aca60d3f"
+  },
+  "services/core/scripts/reviewExternalAccount.js": {
+    "bytes": 1058,
+    "sha256": "8dd57a6993d64315a853659edfd7e5285321bb3d73ef666c88fe2d550302f4cf"
+  },
+  "services/core/scripts/seedCalendar.js": {
+    "bytes": 1678,
+    "sha256": "0e22573032e0e38aaeea83d6d639a3dd83575e5315c3bfa4203173dcbbb092fe"
+  },
+  "services/core/seed.js": {
+    "bytes": 202,
+    "sha256": "f1755dea7f07e48733e484ff04e7bbcd3cb86c09684f8c47e928a17eccbbbf3f"
+  },
+  "services/core/services/achievementService.js": {
+    "bytes": 2967,
+    "sha256": "83e83bca87212ebe4d8b1c0167f3d97b6860083b0e33fe38e7b1d99b1b7cc3d9"
+  },
+  "services/core/services/answerService.js": {
+    "bytes": 2983,
+    "sha256": "95bf99274c914dcf38f16aa6efb57d4c9f93bd0e5c79d46355038df60f242c84"
+  },
+  "services/core/services/auraEventService.js": {
+    "bytes": 17370,
+    "sha256": "f6939865d6b6b862336234ac09acd6e868cc32dab3a3e1c8e3321f25bd0831bb"
+  },
+  "services/core/services/auraReadService.js": {
+    "bytes": 4730,
+    "sha256": "9546502aa3d6386214f578ba8c685e9c01f1477ddba7e42578a890551a147405"
+  },
+  "services/core/services/auraService.js": {
+    "bytes": 541,
+    "sha256": "f50031a5514a6a6ede030fb9b95db5a91ef7afc51a67be7d77dbcf3c26d94766"
+  },
+  "services/core/services/calendarDates.js": {
+    "bytes": 793,
+    "sha256": "b2ae01fe54168eb90770b1989cae4e59f9ad9ef019d607804fa30954ebe2c7fd"
+  },
+  "services/core/services/calendarExport.js": {
+    "bytes": 2109,
+    "sha256": "fcd2ed2c4c2306e4d21aec12984846faf11e2549b742dadec1f206c7f76b0618"
+  },
+  "services/core/services/calendarQuery.js": {
+    "bytes": 2532,
+    "sha256": "c14ec9490c75da3e652e916dea6fa3b2cbbd4e9f93f23aa2e8234a313f7079f0"
+  },
+  "services/core/services/calendarTokenVault.js": {
+    "bytes": 1104,
+    "sha256": "9d5be0ebe39c6a363e596feeec52317f6f4d6b605a591d563858b7bdb837a740"
+  },
+  "services/core/services/coreSessionService.js": {
+    "bytes": 5832,
+    "sha256": "d9312987259f65259bd9111a0f05a984447cb9a6803034c82b44bfdebed74199"
+  },
+  "services/core/services/emailVerification.js": {
+    "bytes": 5849,
+    "sha256": "bfdabae5383e250785eecc722d3f6caaf49cabd86f0578ea6948af3a887b4776"
+  },
+  "services/core/services/externalAccountService.js": {
+    "bytes": 9105,
+    "sha256": "d54522d8a3996d1cffec641fe2b29c1c76355422580379bce66452ab9c1dc555"
+  },
+  "services/core/services/googleCalendarAdapter.js": {
+    "bytes": 4552,
+    "sha256": "1de81d71e319405aa32c58ea1da912eb63c3705654bc0a6d01bb039e3e112606"
+  },
+  "services/core/services/googleCalendarOAuth.js": {
+    "bytes": 1938,
+    "sha256": "6a4ab65afbbf2b2645400cdf6a49743f843a26bcd3e87cc5032d6a96406b43c7"
+  },
+  "services/core/services/googleCalendarSync.js": {
+    "bytes": 8471,
+    "sha256": "c0b17db81b82cb6a08782e3172eb88c027bb0a83102e1e47f37ac3fa15c0444e"
+  },
+  "services/core/services/googleIdentity.js": {
+    "bytes": 1488,
+    "sha256": "81031238d9ae10db89cf042bfa61fb9f61f31b887b700d1521bfa483cb91834c"
+  },
+  "services/core/services/hubAccess.js": {
+    "bytes": 2111,
+    "sha256": "0fa2abba7080b1af7c305d4534c9de2e95d3aba9589592cdd6fc9b144c3278bc"
+  },
+  "services/core/services/hubPresentation.js": {
+    "bytes": 727,
+    "sha256": "42a127a017b829618412596c753da89e272eea01e5be6564724526241261dcfc"
+  },
+  "services/core/services/hubProvisioning.js": {
+    "bytes": 6619,
+    "sha256": "aebffe70ce83c21fabc9ef73db6b08da6bae952932907272fc6f9629452d5544"
+  },
+  "services/core/services/membershipCutover.js": {
+    "bytes": 1714,
+    "sha256": "54e9659ac93f59c248485c162125dcf204262c8878895847e6e1c552a1db1bc2"
+  },
+  "services/core/services/membershipPolicy.js": {
+    "bytes": 814,
+    "sha256": "44a9dcf58a34049ecb15d4f07154c9b873325ed24a09d7f196e6a2b1fa83e748"
+  },
+  "services/core/services/messageService.js": {
+    "bytes": 7208,
+    "sha256": "40e641f56024fd811bb13e559485113b2a61ce3019bd1b612cd80eaee368198d"
+  },
+  "services/core/services/moduleReadService.js": {
+    "bytes": 4899,
+    "sha256": "3dc91239f7e49893b34cb71f22f1973ac0e73112eb07d7b5544acf1cc078cd52"
+  },
+  "services/core/services/moduleTokenService.js": {
+    "bytes": 6085,
+    "sha256": "a6bb7e68da787460ab7c3ba6d297c2f411cf7bca52757e30f6b88235f48f48e8"
+  },
+  "services/core/services/nativeAuraService.js": {
+    "bytes": 5080,
+    "sha256": "458016ea60632d8325cce9867a6a34f456cdd251aafdbe6e68e9807ee45e3d6b"
+  },
+  "services/core/services/nativeFactService.js": {
+    "bytes": 2747,
+    "sha256": "1144023423a836db2b91a2e8ac503b1119a36ff932a88311ff0c4988e5d67bc1"
+  },
+  "services/core/services/optionalReadBudget.js": {
+    "bytes": 191,
+    "sha256": "23314e2e1c7320374dfc2a94ce74bda39d0fea33e557e058323b18a2180e730f"
+  },
+  "services/core/services/passwordRecovery.js": {
+    "bytes": 2667,
+    "sha256": "fdfa4eec639d39462fb1d2a09ff2eca0365e046294aa20b40ab00cf6173698ac"
+  },
+  "services/core/services/providerBudget.js": {
+    "bytes": 517,
+    "sha256": "3a1083b4f740f44e4006ffc3470bcbb815cd08892d5a77d598ec21e18ebb912f"
+  },
+  "services/core/services/providerRefresh.js": {
+    "bytes": 1673,
+    "sha256": "cfeecfb35b015c80c3468e863d92dba7a85277f856508d47c3a8e7b8b52f3e0a"
+  },
+  "services/core/services/recommendationService.js": {
+    "bytes": 4840,
+    "sha256": "28569026cf37b404d3c78263c66e555df2eaed1492a437d90e6492081e9f7e89"
+  },
+  "services/core/services/reconciliationCoordinator.js": {
+    "bytes": 2873,
+    "sha256": "b2c6821f9f34961bfca65dc1f04a87bd36843c68dfaf36389c4b7e0d3418ba70"
+  },
+  "services/core/services/scheduleService.js": {
+    "bytes": 5566,
+    "sha256": "df191fba93326956bb187f74a0b7bd5c6fb9284977b3a38270f61f64fc736db3"
+  },
+  "services/core/services/streakService.js": {
+    "bytes": 1018,
+    "sha256": "0f9436823cf673b39b400ed76927d5487824ee548904a0eb3fbb0c94cc3752d9"
+  },
+  "services/core/services/studyDeadlineService.js": {
+    "bytes": 1318,
+    "sha256": "ff1d402aae4f2b65a92f0513e77b7115bbab042bf12b6e98fbdb57e1f12a547c"
+  },
+  "services/core/services/studyFactService.js": {
+    "bytes": 2428,
+    "sha256": "e41c0aa973567ecbf963fbd614949f4aa927e469b99d21490cc923fabc58d7bc"
+  },
+  "services/core/services/studyService.js": {
+    "bytes": 18672,
+    "sha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a"
+  },
+  "services/core/services/verificationMail.js": {
+    "bytes": 4125,
+    "sha256": "10640613275e0c06ea2094b578b3b6ac7697655c4e406b6e4837432b87db1417"
+  },
+  "services/core/services/weakSkillsReadService.js": {
+    "bytes": 2381,
+    "sha256": "3bb9cdd291d95e924a3a0b4603314009281fb3b75b5b4ea907c3389334735f4c"
+  },
+  "services/core/utils/pagination.js": {
+    "bytes": 2247,
+    "sha256": "77c47b98902c4b134cc3b1a823869fa1cc7d817cd22000906f359342652a1f14"
+  },
+  "services/core/utils/userDto.js": {
+    "bytes": 2115,
+    "sha256": "88ddf6c1c0569a813c197fccfdf7b532fe4e92f5cfad32b81bcd11d292f5246d"
+  },
+  "services/core/utils/validation.js": {
+    "bytes": 2981,
+    "sha256": "cba14a217648965c50b48b3b9c44d651c5d5e118bde4aec5cd1e5054a8c6bada"
+  },
+  "services/interview/package.json": {
+    "bytes": 461,
+    "sha256": "5657095412fd787c7f8bf3c081543b26db712436ddec9df9f987434678b927ae"
+  },
+  "services/learn/package.json": {
+    "bytes": 520,
+    "sha256": "31a83bf927eafc0385f328c9540d14b66750d537cfebfc610735874c042dfef6"
+  },
+  "tests/guards/study-room.test.js": {
+    "bytes": 22699,
+    "sha256": "932dfe382f81ebb69e4ec82cad3836b6a49cad58b0093d9db192cc3febf28992"
+  }
+}

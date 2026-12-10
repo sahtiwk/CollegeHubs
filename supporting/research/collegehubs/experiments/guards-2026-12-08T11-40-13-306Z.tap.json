@@ -1,0 +1,5 @@
+{
+  "exitCode": 0,
+  "endedUtc": "2026-12-08T11:40:25.234Z",
+  "command": "node --test --test-reporter=tap tests/guards/study-room.test.js"
+}

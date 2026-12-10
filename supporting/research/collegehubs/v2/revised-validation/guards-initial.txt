@@ -1,0 +1,20 @@
+▶ G4: durable rooms, deadline fences, privacy and recovery
+  ✔ host-only waiting cancellation is replayable, retained and awards nothing (250.2449ms)
+  ✔ start versus cancel has exactly one winner and cannot change a running room (131.2208ms)
+  ✔ waiting-only joins, host start, immutable deadline and creation replay (140.4358ms)
+  ✔ revision CAS, private drafts, early freeze, atomic single close (330.2794ms)
+  ✔ concurrent joins enforce eight slots; foreign/missing-Hub and nonparticipant reads fail (285.5625ms)
+  ✔ two tabs cannot overwrite an acknowledged revision; validation and DB timestamp bounds (119.6103ms)
+  ✔ save stalled across the deadline rolls back; competing close seals the earlier ack (2494.7181ms)
+  ✔ failed close rolls back the room marker and every solution before retry (77.0313ms)
+  ✔ socket privacy, process-kill recovery, startup and one-second due scanner (5082.0694ms)
+✔ G4: durable rooms, deadline fences, privacy and recovery (10841.3251ms)
+✔ G4: monotonic room countdown ignores wall-clock skew and rejects foreign snapshots (4.6788ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11338.7182

@@ -1,0 +1,482 @@
+[
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "insert",
+    "requestId": 6,
+    "collection": "studyrooms",
+    "monoMs": 1258.4008
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "insert",
+    "requestId": 6,
+    "durationMs": 5,
+    "monoMs": 1263.0721
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "update",
+    "requestId": 7,
+    "collection": "studyrooms",
+    "monoMs": 1264.1857
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "update",
+    "requestId": 7,
+    "durationMs": 3,
+    "monoMs": 1267.0218
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 8,
+    "collection": "studyrooms",
+    "monoMs": 1271.1499
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 8,
+    "durationMs": 2,
+    "monoMs": 1272.9726
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "find",
+    "requestId": 9,
+    "collection": "studyrooms",
+    "monoMs": 1280.0287
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 9,
+    "durationMs": 1,
+    "monoMs": 1281.3019
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 10,
+    "collection": "studyrooms",
+    "monoMs": 1287.5904
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 10,
+    "durationMs": 2,
+    "monoMs": 1289.083
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 12,
+    "collection": "studyrooms",
+    "monoMs": 2980.0866
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 12,
+    "durationMs": 1,
+    "monoMs": 2981.5505
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "find",
+    "requestId": 13,
+    "collection": "studyrooms",
+    "monoMs": 2982.7085
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 13,
+    "durationMs": 2,
+    "monoMs": 2983.9227
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 14,
+    "collection": "studyrooms",
+    "monoMs": 2984.7455
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 14,
+    "durationMs": 1,
+    "monoMs": 2985.7479
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "abortTransaction",
+    "requestId": 15,
+    "collection": null,
+    "monoMs": 2986.5051
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "abortTransaction",
+    "requestId": 15,
+    "durationMs": 1,
+    "monoMs": 2987.3901
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "started",
+    "name": "find",
+    "requestId": 16,
+    "collection": "studyrooms",
+    "monoMs": 2988.4276
+  },
+  {
+    "trialId": "C-READ-1",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 16,
+    "durationMs": 1,
+    "monoMs": 2989.4079
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "insert",
+    "requestId": 17,
+    "collection": "studyrooms",
+    "monoMs": 2991.5001
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "insert",
+    "requestId": 17,
+    "durationMs": 5,
+    "monoMs": 2996.4983
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "update",
+    "requestId": 18,
+    "collection": "studyrooms",
+    "monoMs": 2997.0208
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "update",
+    "requestId": 18,
+    "durationMs": 3,
+    "monoMs": 2999.8716
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 19,
+    "collection": "studyrooms",
+    "monoMs": 3000.4608
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 19,
+    "durationMs": 2,
+    "monoMs": 3001.8584
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "find",
+    "requestId": 20,
+    "collection": "studyrooms",
+    "monoMs": 3002.6959
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 20,
+    "durationMs": 1,
+    "monoMs": 3003.7052
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 21,
+    "collection": "studyrooms",
+    "monoMs": 3004.5625
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 21,
+    "durationMs": 1,
+    "monoMs": 3005.5752
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 22,
+    "collection": "studyrooms",
+    "monoMs": 4703.1937
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 22,
+    "durationMs": 1,
+    "monoMs": 4704.6979
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "find",
+    "requestId": 23,
+    "collection": "studyrooms",
+    "monoMs": 4705.5781
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 23,
+    "durationMs": 1,
+    "monoMs": 4706.6414
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 24,
+    "collection": "studyrooms",
+    "monoMs": 4707.0866
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 24,
+    "durationMs": 1,
+    "monoMs": 4708.0495
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "abortTransaction",
+    "requestId": 25,
+    "collection": null,
+    "monoMs": 4708.3249
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "abortTransaction",
+    "requestId": 25,
+    "durationMs": 1,
+    "monoMs": 4709.1407
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "started",
+    "name": "find",
+    "requestId": 26,
+    "collection": "studyrooms",
+    "monoMs": 4709.9955
+  },
+  {
+    "trialId": "C-READ-2",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 26,
+    "durationMs": 1,
+    "monoMs": 4710.9477
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "insert",
+    "requestId": 27,
+    "collection": "studyrooms",
+    "monoMs": 4712.7196
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "insert",
+    "requestId": 27,
+    "durationMs": 6,
+    "monoMs": 4718.0836
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "update",
+    "requestId": 28,
+    "collection": "studyrooms",
+    "monoMs": 4718.5202
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "update",
+    "requestId": 28,
+    "durationMs": 3,
+    "monoMs": 4721.459
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 29,
+    "collection": "studyrooms",
+    "monoMs": 4722.3206
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 29,
+    "durationMs": 1,
+    "monoMs": 4723.5272
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "find",
+    "requestId": 30,
+    "collection": "studyrooms",
+    "monoMs": 4724.2984
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 30,
+    "durationMs": 1,
+    "monoMs": 4725.3706
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 31,
+    "collection": "studyrooms",
+    "monoMs": 4726.1855
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 31,
+    "durationMs": 1,
+    "monoMs": 4727.109
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 32,
+    "collection": "studyrooms",
+    "monoMs": 6431.473
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 32,
+    "durationMs": 2,
+    "monoMs": 6432.8903
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "find",
+    "requestId": 33,
+    "collection": "studyrooms",
+    "monoMs": 6433.5897
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 33,
+    "durationMs": 1,
+    "monoMs": 6434.6286
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "aggregate",
+    "requestId": 34,
+    "collection": "studyrooms",
+    "monoMs": 6435.0155
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "aggregate",
+    "requestId": 34,
+    "durationMs": 1,
+    "monoMs": 6435.9811
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "abortTransaction",
+    "requestId": 35,
+    "collection": null,
+    "monoMs": 6436.2303
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "abortTransaction",
+    "requestId": 35,
+    "durationMs": 1,
+    "monoMs": 6437.1401
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "started",
+    "name": "find",
+    "requestId": 36,
+    "collection": "studyrooms",
+    "monoMs": 6437.979
+  },
+  {
+    "trialId": "C-READ-3",
+    "kind": "succeeded",
+    "name": "find",
+    "requestId": 36,
+    "durationMs": 1,
+    "monoMs": 6439.0477
+  }
+]

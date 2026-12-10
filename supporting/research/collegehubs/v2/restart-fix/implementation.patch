@@ -1,0 +1,239 @@
+diff --git a/docs/study-rooms.md b/docs/study-rooms.md
+index 007cd0c..7aa3d02 100644
+--- a/docs/study-rooms.md
++++ b/docs/study-rooms.md
+@@ -71,7 +71,7 @@ After closure, sealed solutions appear in two columns on wider screens. At 900px
+ 
+ At atomic close, a solution qualifies only if it contains non-whitespace source, a positive acknowledged revision and a saved timestamp. The same close transaction stores `awardEventId = core:study.completed:<solutionId>:v1` and `awardStatus=pending`. Empty solutions remain `ineligible`. The unique Hub/room/user solution plus a stable native business key prevents a second award for the same participant and room. The event occurrence uses the immutable room deadline, not delayed close processing time; server sleep across a calendar day cannot move the participation into a later day.
+ 
+-A bounded reconciler (50 pending solutions per pass) creates the native fact and changes the solution status in one transaction. Due scans, startup scans, authorized own-solution reads and authorized post-close comparison reads retry pending work. An interrupted write or scorer failure leaves the saved solution pending; it never rolls back already sealed work or fabricates an awarded balance. The UI distinguishes pending completion records from inactive scoring.
++A dedicated background worker processes up to ten pending solutions per pass. It creates the native fact and updates the solution status in one transaction. It advances past a failed row, revisits pending rows on the next sweep, and backs off between passes after failures. An interrupted write or scorer failure leaves the saved solution pending. After essential database initialization, the HTTP listener, deadline scanner and award worker can progress independently. Authorized room reads can still close overdue rooms, and return the current award status without waiting for award processing.
+ 
+ Live composition stores `rules_inactive` facts and does not award Aura. An internal transaction-only scorer seam is exercised by G3 fixtures; it is not exposed to HTTP or environment toggles. P6 must choose prospective activation/rules and explicit reconciliation policy for inactive historical facts. There is no automatic retroactive award. `settled` indicates the native scorer returned the matching durable receipt. Peer reviews do not earn Aura.
+ 
+diff --git a/services/core/index.js b/services/core/index.js
+index 66d5d4c..252fc99 100644
+--- a/services/core/index.js
++++ b/services/core/index.js
+@@ -30,17 +30,18 @@ async function start() {
+   if (require('./config/modules').moduleConfig().enabled.includes('learn')) await require('./services/nativeAuraService').activate(require('./config/auraRules.learn.v1.json'));
+   if (require('./config/modules').moduleConfig().enabled.includes('learn')) await require('./services/nativeAuraService').activate(require('./config/auraRules.learn.v2.json'));
+   if (require('./config/modules').moduleConfig().enabled.includes('learn')) await require('./services/nativeAuraService').activate(require('./config/auraRules.learn.paths.v1.json'));
+-  const stopDeadlines = await require('./services/studyDeadlineService').start(event => app.locals.publishStudy?.(event));
+   const capture = require('./services/verificationMail').capability().mode === 'local-capture';
+   const server = app.listen(process.env.PORT || 5000, capture ? '127.0.0.1' : undefined, () => console.log('Core API listening'));
+   const io = require('./realtime').attachRealtime(server, app);
++  const stopDeadlines = require('./services/studyDeadlineService').start(event => app.locals.publishStudy?.(event));
++  const stopStudyAwards = require('./services/studyFactService').start();
+   const stopReconciliation = require('./services/reconciliationCoordinator').createCoordinator().start();
+   const stopCalendar = require('./services/googleCalendarSync').startWorker();
+   server.on('error', async () => {
+     console.error('Core API listener failed');
+     stopReconciliation();
+     stopCalendar();
+-    await stopDeadlines();
++    await Promise.all([stopDeadlines(), stopStudyAwards()]);
+     await mongoose.disconnect();
+     process.exitCode = 1;
+   });
+@@ -49,7 +50,7 @@ async function start() {
+     stopCalendar();
+     const timeout = setTimeout(() => process.exit(1), 10000);
+     timeout.unref();
+-    await stopDeadlines();
++    await Promise.all([stopDeadlines(), stopStudyAwards()]);
+     io.close(async () => {
+       await mongoose.disconnect();
+       clearTimeout(timeout);
+diff --git a/services/core/services/nativeFactService.js b/services/core/services/nativeFactService.js
+index 141f925..10764f7 100644
+--- a/services/core/services/nativeFactService.js
++++ b/services/core/services/nativeFactService.js
+@@ -3,11 +3,14 @@ const mongoose = require('mongoose');
+ const NativeFact = require('../models/NativeFact');
+ const hash = value => createHash('sha256').update(value).digest('hex');
+ const { dayKey: day } = require('@collegehubs/contracts/day-policy.cjs');
+-async function transaction(work) {
++async function transaction(work, { timeoutMS } = {}) {
++  const started = performance.now();
+   // First-insert semantic-key races retry the whole domain transaction.
+   for (let attempt = 0; attempt < 5; attempt++) {
+-    try { return await mongoose.connection.transaction(work, { readConcern: { level: 'snapshot' }, writeConcern: { w: 'majority' }, maxCommitTimeMS: 5000 }); }
+-    catch (error) { if (error.code !== 11000 || attempt === 4) throw error; }
++    const remaining = timeoutMS === undefined ? undefined : Math.floor(timeoutMS - (performance.now() - started));
++    const timing = remaining === undefined ? { maxCommitTimeMS: 5000 } : { timeoutMS: Math.max(1, remaining) };
++    try { return await mongoose.connection.transaction(work, { readConcern: { level: 'snapshot' }, writeConcern: { w: 'majority' }, ...timing }); }
++    catch (error) { if (error.code !== 11000 || attempt === 4 || (timeoutMS !== undefined && performance.now() - started >= timeoutMS)) throw error; }
+   }
+ }
+ async function record({ message, type, userId = message.authorId, occurredAt = message.createdAt }, session, applyNativeFact = null) {
+diff --git a/services/core/services/studyDeadlineService.js b/services/core/services/studyDeadlineService.js
+index fe49152..abb182f 100644
+--- a/services/core/services/studyDeadlineService.js
++++ b/services/core/services/studyDeadlineService.js
+@@ -12,18 +12,16 @@ async function scan(publish = async () => {}) {
+       if (result) { closed++; await publish(result); }
+     } catch { console.error('Study room closure unavailable; a later scan will retry'); }
+   }
+-  await require('./studyFactService').reconcile();
+   return { examined: rows.length, closed };
+ }
+-async function start(publish) {
++function start(publish) {
+   let stopped = false, running = null;
+   const tick = () => {
+     if (stopped || running) return running;
+     running = scan(publish).catch(() => console.error('Study deadline recovery unavailable; next scan will retry')).finally(() => { running = null; });
+     return running;
+   };
+-  // Startup recovery precedes accepting requests; larger backlogs continue in bounded ticks.
+-  await tick();
++  void tick();
+   const timer = setInterval(tick, 1000); timer.unref();
+   return async () => { stopped = true; clearInterval(timer); await running; };
+ }
+diff --git a/services/core/services/studyFactService.js b/services/core/services/studyFactService.js
+index 1e3c957..b0194de 100644
+--- a/services/core/services/studyFactService.js
++++ b/services/core/services/studyFactService.js
+@@ -1,21 +1,61 @@
+ const Solution = require('../models/StudySolution');
+ const Room = require('../models/StudyRoom');
+ const native = require('./nativeFactService');
+-async function reconcile(filter = {}, { applyNativeFact = null } = {}) {
+-  // Internal bounded recovery only; callers construct all filters from authorized storage.
+-  const rows = await Solution.find({ ...filter, awardStatus: 'pending', sealedAt: { $ne: null } }).sort({ sealedAt: 1 }).limit(50).select('_id').lean();
+-  for (const row of rows) {
++const BATCH_SIZE = 10;
++const TRANSACTION_TIMEOUT_MS = 1500;
++
++async function settle(id) {
++  await native.transaction(async session => {
++    const solution = await Solution.findOne({ _id: id, awardStatus: 'pending' }).session(session);
++    if (!solution) return;
++    const room = await Room.findOne({ _id: solution.roomId, hubId: solution.hubId, status: 'review', participantIds: solution.userId }).session(session);
++    if (!room || !solution.source.trim() || !solution.savedAt || solution.revision < 1) throw new Error('Study completion invariant failed');
++    const fact = await native.record({
++      message: { _id: solution._id, hubId: solution.hubId, authorId: solution.userId },
++      type: 'study.completed',
++      occurredAt: room.endAt,
++    }, session);
++    if (fact.eventId !== solution.awardEventId) throw new Error('Study event identity mismatch');
++    solution.awardStatus = fact.status;
++    await solution.save({ session });
++  }, { timeoutMS: TRANSACTION_TIMEOUT_MS });
++}
++
++function start() {
++  let stopped = false, timer, running, cursor = null, failures = 0;
++  const schedule = delay => {
++    timer = setTimeout(() => { running = tick(); }, delay);
++    timer.unref();
++  };
++  async function tick() {
++    let retry = false;
+     try {
+-      await native.transaction(async session => {
+-        const solution = await Solution.findOne({ _id: row._id, awardStatus: 'pending' }).session(session);
+-        if (!solution) return;
+-        const room = await Room.findOne({ _id: solution.roomId, hubId: solution.hubId, status: 'review', participantIds: solution.userId }).session(session);
+-        if (!room || !solution.source.trim() || !solution.savedAt || solution.revision < 1) throw new Error('Study completion invariant failed');
+-        const fact = await native.record({ message: { _id: solution._id, hubId: solution.hubId, authorId: solution.userId }, type: 'study.completed', occurredAt: room.endAt }, session, applyNativeFact);
+-        if (fact.eventId !== solution.awardEventId) throw new Error('Study event identity mismatch');
+-        solution.awardStatus = fact.status; await solution.save({ session });
+-      });
+-    } catch { /* Saved result remains pending; subsequent due/startup/owned-read retries it. */ }
++      const filter = { awardStatus: 'pending', sealedAt: { $ne: null } };
++      if (cursor) filter._id = { $gt: cursor };
++      const rows = await Solution.find(filter).sort({ _id: 1 }).limit(BATCH_SIZE).select('_id').maxTimeMS(2000).lean();
++      if (!rows.length && cursor) {
++        cursor = null;
++        return;
++      }
++      for (const row of rows) {
++        if (stopped) break;
++        cursor = row._id;
++        try { await settle(row._id); }
++        catch { retry = true; } // Keep durable pending work and advance to later rows.
++      }
++    } catch { retry = true; }
++    finally {
++      if (retry && !failures) console.error('Study award processing deferred; pending records will be retried');
++      failures = retry ? Math.min(4, failures + 1) : 0;
++      if (!stopped) schedule(Math.min(10000, 1000 * 2 ** failures));
++    }
+   }
++  schedule(0);
++  return async () => {
++    stopped = true;
++    clearTimeout(timer);
++    await running;
++  };
+ }
+-module.exports = { reconcile };
++
++module.exports = { start };
+diff --git a/services/core/services/studyService.js b/services/core/services/studyService.js
+index dc430d7..c264ebd 100644
+--- a/services/core/services/studyService.js
++++ b/services/core/services/studyService.js
+@@ -4,7 +4,6 @@ const Room = require('../models/StudyRoom');
+ const Solution = require('../models/StudySolution');
+ const PeerReview = require('../models/PeerReview');
+ const User = require('../models/User');
+-const facts = require('./studyFactService');
+ const Problem = require('../models/Problem');
+ const messages = require('./messageService');
+ const { accessError } = require('./hubAccess');
+@@ -203,7 +202,6 @@ async function closeDue(id) {
+ async function snapshot(claims, id) {
+   const { context } = await authorized(claims, id);
+   await closeDue(id); // Owned reads recover overdue work even between scans.
+-  await facts.reconcile({ hubId: context.hubId, roomId: id, userId: context.userId });
+   return transaction(async session => {
+     const [room] = await Room.aggregate([{ $match: { _id: new mongoose.Types.ObjectId(id), hubId: new mongoose.Types.ObjectId(context.hubId) } }, { $addFields: { serverNow: '$$NOW' } }]).session(session);
+     const own = await Solution.findOne({ hubId: context.hubId, roomId: id, userId: context.userId }).session(session).lean();
+@@ -218,7 +216,6 @@ async function snapshot(claims, id) {
+ async function submissions(claims, id) {
+   const result = await snapshot(claims, id);
+   if (result.room.status !== 'review') fail(409, 'STUDY_PRIVATE', 'Peer solutions are private until the room closes');
+-  await facts.reconcile({ hubId: result.room.hubId, roomId: id });
+   const rows = await Solution.find({ hubId: result.room.hubId, roomId: id, userId: { $in: result.room.participantIds }, sealedAt: { $ne: null } }).sort({ userId: 1 }).limit(8).lean();
+   return { room: result.room, items: rows.map(solutionDto), serverNow: result.serverNow };
+ }
+diff --git a/tests/guards/study-room.test.js b/tests/guards/study-room.test.js
+index 0ec360f..f37d99b 100644
+--- a/tests/guards/study-room.test.js
++++ b/tests/guards/study-room.test.js
+@@ -120,7 +120,16 @@ test('G4: durable rooms, deadline fences, privacy and recovery', async t => {
+       await assert.rejects(study.reviews(claims[2], id), { status: 404 });
+       assert.equal((await study.reviews(claims[1], id)).items[0].body, body.body);
+       assert.equal(await m.PeerReview.countDocuments({ roomId: id }), 1);
+-      const fact = await m.NativeFact.findOne({ sourceId: solutionId });
++      assert.equal((await m.StudySolution.findById(solutionId)).awardStatus, 'pending');
++      const stopAwards = require('../../services/core/services/studyFactService').start();
++      let fact;
++      try {
++        const until = Date.now() + 5000;
++        while (!(fact = await m.NativeFact.findOne({ sourceId: solutionId })) && Date.now() < until) {
++          await new Promise(resolve => setTimeout(resolve, 25));
++        }
++      } finally { await stopAwards(); }
++      assert.ok(fact, 'Background worker recorded the pending solution');
+       assert.equal(fact.type, 'study.completed'); assert.equal(fact.status, 'rules_inactive');
+       assert.equal(await m.NativeFact.countDocuments({ type: 'study.completed', sourceId: { $in: solutions.items.map(row => row._id) } }), 1);
+ 
+@@ -247,10 +256,10 @@ test('G4: durable rooms, deadline fences, privacy and recovery', async t => {
+         await kill(); peerSocket.close();
+         await m.StudyRoom.updateOne({ _id: id }, { $set: { endAt: new Date(0) } });
+         base = await launch();
+-        const recovered = await m.StudyRoom.findById(id);
+-        assert.equal(recovered.status, 'review', 'Startup closes overdue rooms before listening'); assert.equal(recovered.closeCount, 1);
+         peerSocket = await socket(base, users[1]);
+-        assert.equal((await ack(peerSocket, 'study:sync', { roomId: id })).ownSolution.source, source);
++        const recovered = await ack(peerSocket, 'study:sync', { roomId: id });
++        assert.equal(recovered.ownSolution.source, source);
++        assert.equal(recovered.room.status, 'review'); assert.equal(recovered.room.closeCount, 1);
+         const next = await active();
+         await ack(peerSocket, 'study:sync', { roomId: next.room._id });
+         const closedEvent = once(peerSocket, 'study:closed');

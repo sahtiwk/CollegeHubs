@@ -1,0 +1,134 @@
+{
+  "run": "2026-12-09T05-30-53-023Z",
+  "rawSha256": "e7fc4bbde9672f5215a7c652942f3d757ee2193c3c7bdbde2ee470f47d078a44",
+  "completion": null,
+  "actualCounts": {
+    "scannerTrials": 5,
+    "responseLossTrials": 0,
+    "authorizationRows": 0
+  },
+  "expectedCounts": {
+    "scannerTrials": 12,
+    "responseLossTrials": 30,
+    "authorizationRows": 192
+  },
+  "recordedChecks": 10,
+  "recordedFailedChecks": [],
+  "scanner": [
+    {
+      "scenario": "scanner_backlog",
+      "count": 1,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 1,
+        "min": 42,
+        "median": 42,
+        "max": 42
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 1,
+        "min": 97,
+        "median": 97,
+        "max": 97
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 100,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 100,
+        "min": 962,
+        "median": 1622.5,
+        "max": 2232
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 100,
+        "min": 1017,
+        "median": 1656.0,
+        "max": 2256
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 125,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 658,
+        "median": 1400,
+        "max": 2906
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 685,
+        "median": 1441,
+        "max": 2925
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 1,
+      "repeat": 2,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 1,
+        "min": 579,
+        "median": 579,
+        "max": 579
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 1,
+        "min": 606,
+        "median": 606,
+        "max": 606
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 100,
+      "repeat": 2,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 100,
+        "min": 464,
+        "median": 974.0,
+        "max": 1537
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 100,
+        "min": 492,
+        "median": 993.0,
+        "max": 1561
+      }
+    }
+  ],
+  "responseLoss": [],
+  "authorizationPassed": 0,
+  "independentAnalysisIssues": [
+    "scannerTrials: expected 12, observed 5",
+    "responseLossTrials: expected 30, observed 0",
+    "authorizationRows: expected 192, observed 0",
+    "Run lacks completed marker"
+  ],
+  "limits": [
+    "Synthetic local fixture and minimal actual Core composition; no browser UI measurement.",
+    "Scanner hashes are captured boolean comparisons; source text is not in observation rows and is not independently rehashed here.",
+    "Socket matrix records do not include entire responses; passing members rely partly on capture-time room and transport validation.",
+    "Revocation outcomes are retained in raw observations and recorded checks; finite cases do not prove exhaustive access control.",
+    "First-observation delays are upper bounds, including polling and startup left-censoring; closedAt is not commit visibility time."
+  ]
+}

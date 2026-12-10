@@ -1,0 +1,84 @@
+{
+  "trials": [
+    {
+      "trialId": "R-WRITE-1",
+      "checks": {
+        "firstAccepted": true,
+        "firstBeforeDeadline": true,
+        "secondAfterDeadline": true,
+        "timeAdvanced": true,
+        "refusedWithExpectedCode": true,
+        "expectedInTransactionFence": true,
+        "abortedFenceNotPersisted": true,
+        "expectedCommandShape": true
+      }
+    },
+    {
+      "trialId": "R-WRITE-2",
+      "checks": {
+        "firstAccepted": true,
+        "firstBeforeDeadline": true,
+        "secondAfterDeadline": true,
+        "timeAdvanced": true,
+        "refusedWithExpectedCode": true,
+        "expectedInTransactionFence": true,
+        "abortedFenceNotPersisted": true,
+        "expectedCommandShape": true
+      }
+    },
+    {
+      "trialId": "R-WRITE-3",
+      "checks": {
+        "firstAccepted": true,
+        "firstBeforeDeadline": true,
+        "secondAfterDeadline": true,
+        "timeAdvanced": true,
+        "refusedWithExpectedCode": true,
+        "expectedInTransactionFence": true,
+        "abortedFenceNotPersisted": true,
+        "expectedCommandShape": true
+      }
+    },
+    {
+      "trialId": "C-READ-1",
+      "checks": {
+        "firstAccepted": true,
+        "firstBeforeDeadline": true,
+        "secondAfterDeadline": true,
+        "timeAdvanced": true,
+        "refusedWithExpectedCode": true,
+        "expectedInTransactionFence": true,
+        "abortedFenceNotPersisted": true,
+        "expectedCommandShape": true
+      }
+    },
+    {
+      "trialId": "C-READ-2",
+      "checks": {
+        "firstAccepted": true,
+        "firstBeforeDeadline": true,
+        "secondAfterDeadline": true,
+        "timeAdvanced": true,
+        "refusedWithExpectedCode": true,
+        "expectedInTransactionFence": true,
+        "abortedFenceNotPersisted": true,
+        "expectedCommandShape": true
+      }
+    },
+    {
+      "trialId": "C-READ-3",
+      "checks": {
+        "firstAccepted": true,
+        "firstBeforeDeadline": true,
+        "secondAfterDeadline": true,
+        "timeAdvanced": true,
+        "refusedWithExpectedCode": true,
+        "expectedInTransactionFence": true,
+        "abortedFenceNotPersisted": true,
+        "expectedCommandShape": true
+      }
+    }
+  ],
+  "issues": [],
+  "scope": "Six database-time prerequisite probes only; not correctness, contention or closure comparison."
+}

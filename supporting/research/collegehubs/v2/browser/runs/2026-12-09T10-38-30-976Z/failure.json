@@ -1,0 +1,5 @@
+{
+  "name": "AssertionError",
+  "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ null\n- {\n-   revision: 1,\n-   sourceHash: '22847a1a87ed72d6257f7a9f107938f0348a23d397c47b7c85123f71a7d79cf8',\n-   status: 200\n- }\n",
+  "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ null\n- {\n-   revision: 1,\n-   sourceHash: '22847a1a87ed72d6257f7a9f107938f0348a23d397c47b7c85123f71a7d79cf8',\n-   status: 200\n- }\n\n    at trial (C:\\socialstream\\research\\collegehubs\\v2\\browser\\run.cjs:49:10)\n    at async C:\\socialstream\\research\\collegehubs\\v2\\browser\\run.cjs:105:97"
+}

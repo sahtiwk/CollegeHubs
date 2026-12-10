@@ -1,0 +1,86 @@
+{
+  "sweepRun": "research\\collegehubs\\v2\\boundary\\sweep-runs\\2026-12-09T15-57-56-643Z",
+  "trials": 30,
+  "accepted": 21,
+  "conditions": [
+    {
+      "position": "after_final_check",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "errors": {}
+    },
+    {
+      "position": "after_final_check",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 3,
+      "errors": {}
+    },
+    {
+      "position": "after_first_check",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "errors": {}
+    },
+    {
+      "position": "after_first_check",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 0,
+      "errors": {
+        "STUDY_CLOSED": 3
+      }
+    },
+    {
+      "position": "after_solution_update",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "errors": {}
+    },
+    {
+      "position": "after_solution_update",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 0,
+      "errors": {
+        "STUDY_CLOSED": 3
+      }
+    },
+    {
+      "position": "after_transaction_complete",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "errors": {}
+    },
+    {
+      "position": "after_transaction_complete",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 3,
+      "errors": {}
+    },
+    {
+      "position": "before_first_check",
+      "delayMs": 0,
+      "trials": 3,
+      "accepted": 3,
+      "errors": {}
+    },
+    {
+      "position": "before_first_check",
+      "delayMs": 650,
+      "trials": 3,
+      "accepted": 0,
+      "errors": {
+        "STUDY_CLOSED": 3
+      }
+    }
+  ],
+  "issues": [],
+  "sourceDrift": [],
+  "rawSha256": "adc0d201046cd3b6851dfac4330e846d26f3822f54b85f2e6d73e42313a562e9"
+}

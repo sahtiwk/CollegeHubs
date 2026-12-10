@@ -1,0 +1,24 @@
+{
+  "summary": [
+    {
+      "arm": "R-WRITE",
+      "guardPasses": 11,
+      "verifiedGuardProcesses": 4,
+      "trials": 24,
+      "completedSchedules": 21,
+      "blockedSchedules": 3,
+      "observerSnapshots": 756
+    },
+    {
+      "arm": "C-READ",
+      "guardPasses": 11,
+      "verifiedGuardProcesses": 4,
+      "trials": 24,
+      "completedSchedules": 24,
+      "blockedSchedules": 0,
+      "observerSnapshots": 227
+    }
+  ],
+  "issues": [],
+  "scope": "Additional artifact, returned-content and hook-order audit; no new workload execution."
+}

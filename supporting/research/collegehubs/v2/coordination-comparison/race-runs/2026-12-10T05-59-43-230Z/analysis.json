@@ -1,0 +1,298 @@
+{
+  "trials": [
+    {
+      "trialId": "R-WRITE-C1-1",
+      "scenario": "C1",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "R-WRITE-C2-1",
+      "scenario": "C2",
+      "scheduleReached": false,
+      "snapshots": 196
+    },
+    {
+      "trialId": "R-WRITE-C3-1",
+      "scenario": "C3",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "R-WRITE-C4-1",
+      "scenario": "C4",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "R-WRITE-C5-1",
+      "scenario": "C5",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "R-WRITE-C6-1",
+      "scenario": "C6",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "R-WRITE-C7-1",
+      "scenario": "C7",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "R-WRITE-C8-1",
+      "scenario": "C8",
+      "scheduleReached": true,
+      "snapshots": 4
+    },
+    {
+      "trialId": "R-WRITE-C1-2",
+      "scenario": "C1",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "R-WRITE-C2-2",
+      "scenario": "C2",
+      "scheduleReached": false,
+      "snapshots": 196
+    },
+    {
+      "trialId": "R-WRITE-C3-2",
+      "scenario": "C3",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "R-WRITE-C4-2",
+      "scenario": "C4",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "R-WRITE-C5-2",
+      "scenario": "C5",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "R-WRITE-C6-2",
+      "scenario": "C6",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "R-WRITE-C7-2",
+      "scenario": "C7",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "R-WRITE-C8-2",
+      "scenario": "C8",
+      "scheduleReached": true,
+      "snapshots": 4
+    },
+    {
+      "trialId": "R-WRITE-C1-3",
+      "scenario": "C1",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "R-WRITE-C2-3",
+      "scenario": "C2",
+      "scheduleReached": false,
+      "snapshots": 194
+    },
+    {
+      "trialId": "R-WRITE-C3-3",
+      "scenario": "C3",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "R-WRITE-C4-3",
+      "scenario": "C4",
+      "scheduleReached": true,
+      "snapshots": 24
+    },
+    {
+      "trialId": "R-WRITE-C5-3",
+      "scenario": "C5",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "R-WRITE-C6-3",
+      "scenario": "C6",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "R-WRITE-C7-3",
+      "scenario": "C7",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "R-WRITE-C8-3",
+      "scenario": "C8",
+      "scheduleReached": true,
+      "snapshots": 4
+    },
+    {
+      "trialId": "C-READ-C1-1",
+      "scenario": "C1",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "C-READ-C2-1",
+      "scenario": "C2",
+      "scheduleReached": true,
+      "snapshots": 19
+    },
+    {
+      "trialId": "C-READ-C3-1",
+      "scenario": "C3",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "C-READ-C4-1",
+      "scenario": "C4",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "C-READ-C5-1",
+      "scenario": "C5",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "C-READ-C6-1",
+      "scenario": "C6",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "C-READ-C7-1",
+      "scenario": "C7",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "C-READ-C8-1",
+      "scenario": "C8",
+      "scheduleReached": true,
+      "snapshots": 4
+    },
+    {
+      "trialId": "C-READ-C1-2",
+      "scenario": "C1",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "C-READ-C2-2",
+      "scenario": "C2",
+      "scheduleReached": true,
+      "snapshots": 22
+    },
+    {
+      "trialId": "C-READ-C3-2",
+      "scenario": "C3",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "C-READ-C4-2",
+      "scenario": "C4",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "C-READ-C5-2",
+      "scenario": "C5",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "C-READ-C6-2",
+      "scenario": "C6",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "C-READ-C7-2",
+      "scenario": "C7",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "C-READ-C8-2",
+      "scenario": "C8",
+      "scheduleReached": true,
+      "snapshots": 4
+    },
+    {
+      "trialId": "C-READ-C1-3",
+      "scenario": "C1",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "C-READ-C2-3",
+      "scenario": "C2",
+      "scheduleReached": true,
+      "snapshots": 21
+    },
+    {
+      "trialId": "C-READ-C3-3",
+      "scenario": "C3",
+      "scheduleReached": true,
+      "snapshots": 22
+    },
+    {
+      "trialId": "C-READ-C4-3",
+      "scenario": "C4",
+      "scheduleReached": true,
+      "snapshots": 23
+    },
+    {
+      "trialId": "C-READ-C5-3",
+      "scenario": "C5",
+      "scheduleReached": true,
+      "snapshots": 2
+    },
+    {
+      "trialId": "C-READ-C6-3",
+      "scenario": "C6",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "C-READ-C7-3",
+      "scenario": "C7",
+      "scheduleReached": true,
+      "snapshots": 1
+    },
+    {
+      "trialId": "C-READ-C8-3",
+      "scenario": "C8",
+      "scheduleReached": true,
+      "snapshots": 4
+    }
+  ],
+  "issues": [],
+  "limits": [
+    "Service-level save/closure races; C8 uses actual HTTP response destruction after a successful service call.",
+    "Snapshot polling observes sampled states, not all interleavings.",
+    "Blocked C2 ordering is not counted as a completed forced schedule."
+  ]
+}

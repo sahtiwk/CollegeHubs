@@ -1,0 +1,27 @@
+{
+  "arms": [
+    "R-WRITE",
+    "C-READ"
+  ],
+  "repetitions": 3,
+  "scenarios": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+  ],
+  "hashes": {
+    "races.cjs": "dcb876fec30cb89f0820d235df8cd0e510ba27250043326ea31ae9e977daae2d",
+    "run-races.cjs": "4d3bb105836a2d22bf4e5e5a076ab2235972b5be6975a43a55a55293f10af63c",
+    "variant.cjs": "7a1cbe7bbeb5d99953eb2cbbdeb799786211920769a423896aa8e3e4c06748eb",
+    "analyze-races.py": "aca433b6701f795e45b54d965b8136d2f871107c1de089585607ab532c9d8667",
+    "GUARD_AND_RACE_NOTES.md": "0411d3c5c18cc25b7ab1a280987d98d63d7555212799c1a37ce23250ce4cade4",
+    "PROTOCOL.md": "d77ae509f2fb1b21f55f5c3860a1104202e3351d068c4284f4ed248dbc16cfe9",
+    "DESIGN.md": "45908f42b172f0011572fee9f10fcf0b4e8c69a449266fde7e9d0c5d2b39a51c",
+    "source-lock.json": "f3be6b6c577861130e01caf7d34f2ed798b712eefc218a92202024ff27dc13c8"
+  }
+}

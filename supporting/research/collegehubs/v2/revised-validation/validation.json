@@ -1,0 +1,210 @@
+{
+  "boundaryRun": "research/collegehubs/v2/boundary/runs/2026-12-09T15-59-03-980Z",
+  "recoveryRun": "research/collegehubs/v2/recovery/runs/2026-12-09T16-06-26-713Z",
+  "sweepAnalysis": "research/collegehubs/v2/revised-validation/sweep-analysis.json",
+  "boundary": {
+    "rooms": 34,
+    "sealedSolutions": 272,
+    "editing": {
+      "requests": 600,
+      "successful_responses": 600,
+      "exact_acknowledgements": 600,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 600,
+        "min": 39.58799999999974,
+        "median": 329.66915000000245,
+        "p95_nearest_rank": 439.4181000000008,
+        "max": 480.8165000000008
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    },
+    "offsets": {
+      "-2000": {
+        "requests": 24,
+        "successful_responses": 24,
+        "exact_acknowledgements": 24,
+        "errors": {},
+        "all_response_duration_ms": {
+          "n": 24,
+          "min": 68.99049999999988,
+          "median": 92.1820000000007,
+          "p95_nearest_rank": 109.5292000000045,
+          "max": 110.19419999999809
+        },
+        "dispatch_offset_estimate_ms": {
+          "n": 24,
+          "min": -1999.893310546875,
+          "median": -1986.1484375,
+          "p95_nearest_rank": -1981.698486328125,
+          "max": -1981.388916015625
+        },
+        "clock_sample_rtt_ms": {
+          "n": 24,
+          "min": 0.5827999999892199,
+          "median": 0.7165999999997439,
+          "p95_nearest_rank": 0.823099999994156,
+          "max": 0.823099999994156
+        }
+      },
+      "-1000": {
+        "requests": 24,
+        "successful_responses": 24,
+        "exact_acknowledgements": 24,
+        "errors": {},
+        "all_response_duration_ms": {
+          "n": 24,
+          "min": 55.97499999999127,
+          "median": 86.61924999999974,
+          "p95_nearest_rank": 124.00659999999334,
+          "max": 127.77679999999236
+        },
+        "dispatch_offset_estimate_ms": {
+          "n": 24,
+          "min": -998.60498046875,
+          "median": -994.7701416015625,
+          "p95_nearest_rank": -989.212646484375,
+          "max": -988.853271484375
+        },
+        "clock_sample_rtt_ms": {
+          "n": 24,
+          "min": 0.47810000000026776,
+          "median": 0.7044000000023516,
+          "p95_nearest_rank": 0.8049000000028173,
+          "max": 0.8049000000028173
+        }
+      },
+      "-500": {
+        "requests": 24,
+        "successful_responses": 24,
+        "exact_acknowledgements": 24,
+        "errors": {},
+        "all_response_duration_ms": {
+          "n": 24,
+          "min": 65.43419999998878,
+          "median": 131.02194999999483,
+          "p95_nearest_rank": 175.90649999999732,
+          "max": 181.9114999999947
+        },
+        "dispatch_offset_estimate_ms": {
+          "n": 24,
+          "min": -499.40966796875,
+          "median": -493.9344482421875,
+          "p95_nearest_rank": -484.39306640625,
+          "max": -484.01220703125
+        },
+        "clock_sample_rtt_ms": {
+          "n": 24,
+          "min": 0.5993999999991502,
+          "median": 0.609599999996135,
+          "p95_nearest_rank": 0.6652000000030966,
+          "max": 0.6652000000030966
+        }
+      },
+      "-250": {
+        "requests": 24,
+        "successful_responses": 24,
+        "exact_acknowledgements": 24,
+        "errors": {},
+        "all_response_duration_ms": {
+          "n": 24,
+          "min": 65.7618000000075,
+          "median": 102.83239999999932,
+          "p95_nearest_rank": 154.19229999999516,
+          "max": 156.77939999999944
+        },
+        "dispatch_offset_estimate_ms": {
+          "n": 24,
+          "min": -242.567138671875,
+          "median": -238.53173828125,
+          "p95_nearest_rank": -235.112060546875,
+          "max": -234.7275390625
+        },
+        "clock_sample_rtt_ms": {
+          "n": 24,
+          "min": 0.3780000000115251,
+          "median": 0.7685000000055879,
+          "p95_nearest_rank": 0.7991999999940163,
+          "max": 0.7991999999940163
+        }
+      },
+      "-100": {
+        "requests": 24,
+        "successful_responses": 15,
+        "exact_acknowledgements": 15,
+        "errors": {
+          "STUDY_CLOSED": 9
+        },
+        "all_response_duration_ms": {
+          "n": 24,
+          "min": 64.71140000000014,
+          "median": 87.33100000000559,
+          "p95_nearest_rank": 123.94610000000102,
+          "max": 127.68429999999353
+        },
+        "dispatch_offset_estimate_ms": {
+          "n": 24,
+          "min": -97.797119140625,
+          "median": -83.7293701171875,
+          "p95_nearest_rank": -81.140625,
+          "max": -80.76025390625
+        },
+        "clock_sample_rtt_ms": {
+          "n": 24,
+          "min": 0.45130000000062864,
+          "median": 0.7059000000008382,
+          "p95_nearest_rank": 0.7510000000038417,
+          "max": 0.7510000000038417
+        }
+      },
+      "100": {
+        "requests": 24,
+        "successful_responses": 0,
+        "exact_acknowledgements": 0,
+        "errors": {
+          "STUDY_CLOSED": 24
+        },
+        "all_response_duration_ms": {
+          "n": 24,
+          "min": 28.312200000000303,
+          "median": 30.883649999996123,
+          "p95_nearest_rank": 38.554899999988265,
+          "max": 39.593699999997625
+        },
+        "dispatch_offset_estimate_ms": {
+          "n": 24,
+          "min": 104.464111328125,
+          "median": 109.5802001953125,
+          "p95_nearest_rank": 116.603271484375,
+          "max": 116.877685546875
+        },
+        "clock_sample_rtt_ms": {
+          "n": 24,
+          "min": 0.6820999999908963,
+          "median": 0.6933999999964726,
+          "p95_nearest_rank": 0.7458000000042375,
+          "max": 0.7458000000042375
+        }
+      }
+    },
+    "violations": [],
+    "ambiguous": []
+  },
+  "recovery": {
+    "counts": {
+      "scannerTrials": 12,
+      "responseLossTrials": 30,
+      "authorizationRows": 192
+    },
+    "recordedChecks": 258,
+    "failedChecks": [],
+    "issues": []
+  },
+  "guardExitCode": 0,
+  "sourceDrift": []
+}

@@ -1,0 +1,5 @@
+{
+  "name": "Error",
+  "message": "page.evaluate: CanceledError: Sign-in changed\n    at http://127.0.0.1:5188/src/api.js:56:27\n    at Axios.request (http://127.0.0.1:5188/node_modules/.vite/deps/axios.js?v=b5957ae7:3340:43)\n    at async eval (eval at evaluate (:290:30), <anonymous>:1:11)\n    at async <anonymous>:316:30",
+  "stack": "page.evaluate: CanceledError: Sign-in changed\n    at http://127.0.0.1:5188/src/api.js:56:27\n    at Axios.request (http://127.0.0.1:5188/node_modules/.vite/deps/axios.js?v=b5957ae7:3340:43)\n    at async eval (eval at evaluate (:290:30), <anonymous>:1:11)\n    at async <anonymous>:316:30\n    at C:\\socialstream\\research\\collegehubs\\v2\\browser\\run.cjs:101:41"
+}

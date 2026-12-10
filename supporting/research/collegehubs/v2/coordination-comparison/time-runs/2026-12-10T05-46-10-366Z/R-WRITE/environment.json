@@ -1,0 +1,25 @@
+{
+  "arm": "R-WRITE",
+  "node": "v24.12.0",
+  "mongoose": "8.24.4",
+  "mongodbDriver": "6.20.0",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+  "platform": "win32",
+  "osRelease": "10.0.26300",
+  "originalSha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a",
+  "variantSha256": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a",
+  "instrumentedSha256": "9bbd2685381a87589207655e9397ec5f776e0db9d4b66e17ded9e10781760f0c",
+  "transactionOptions": {
+    "readConcern": {
+      "level": "snapshot"
+    },
+    "writeConcern": {
+      "w": "majority"
+    },
+    "maxCommitTimeMS": 5000
+  },
+  "maxPoolSize": 100,
+  "minPoolSize": 0,
+  "command": "node time-probe.cjs R-WRITE RUN_DIRECTORY",
+  "scope": "Actual generated deadline function, explicit snapshot transactions, abort after probe; not full save or guard suite."
+}

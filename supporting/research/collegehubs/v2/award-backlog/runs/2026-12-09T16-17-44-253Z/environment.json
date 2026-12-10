@@ -1,0 +1,17 @@
+{
+  "node": "v24.12.0",
+  "platform": "win32",
+  "mongo": "7.0.14",
+  "sourceHashes": {
+    "services/core/index.js": "380a9288511b47e5b4299e6bed5c21dd00f2db5a276364d2b7fdc72b8f34a972",
+    "services/core/services/studyFactService.js": "e41c0aa973567ecbf963fbd614949f4aa927e469b99d21490cc923fabc58d7bc",
+    "services/core/services/studyDeadlineService.js": "ff1d402aae4f2b65a92f0513e77b7115bbab042bf12b6e98fbdb57e1f12a547c",
+    "services/core/services/studyService.js": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a",
+    "services/core/services/nativeFactService.js": "1144023423a836db2b91a2e8ac503b1119a36ff932a88311ff0c4988e5d67bc1",
+    "services/core/services/nativeAuraService.js": "458016ea60632d8325cce9867a6a34f456cdd251aafdbe6e68e9807ee45e3d6b",
+    "services/core/config/auraRules.v1.json": "35e8073eedbdc6a99727d388719b7a619c7b8f6dece0d4ad7ee6159d7acbb91a",
+    "package-lock.json": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "harnessSha256": "dccdeb9108c17240f56aa6ca04eb11ab5e7295e32c64fb71265082a7f3b25768",
+  "protocolSha256": "ceef94795a9e6fdd394f46b8cdabe76cb665f831b5fbb5bee85ddfbc5a8df26a"
+}

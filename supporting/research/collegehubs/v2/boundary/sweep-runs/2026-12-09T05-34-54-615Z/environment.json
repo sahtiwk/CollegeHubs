@@ -1,0 +1,13 @@
+{
+  "startedUtc": "2026-12-09T05:34:54.621Z",
+  "node": "v24.12.0",
+  "platform": "win32",
+  "release": "10.0.26300",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+  "sourceSha256": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a",
+  "instrumentedSha256": "f5d2a4d45db1f1116000ea3e18a801602a02a34815bb1e36388a8e507f02743e",
+  "harnessSha256": "8bf76e8a68495990590aae8c5f922fb7fe373a841adbf1bf63064ef475bd01a1",
+  "lockfileSha256": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1",
+  "seed": 20261209,
+  "command": "node research/collegehubs/v2/boundary/sweep.cjs"
+}

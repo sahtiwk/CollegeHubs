@@ -1,0 +1,91 @@
+{
+  "hashComparisons": 181,
+  "issues": [],
+  "runs": [
+    {
+      "run": "boundary/runs/2026-12-08T16-49-35-475Z",
+      "completed": false,
+      "failure": "MongoServerSelectionError: connect EACCES 127.0.0.1:49732\n    at Topology.selectServer (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\node_modules\\mongodb\\lib\\sdam\\topology.js:327:38)\n    at async Topology._connect (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\node_modules\\mongodb\\lib\\sdam\\topology.js:200:28)\n    at async Topology.connect (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\node_modules\\mongodb\\lib\\sdam\\topology.js:152:13)\n    at async topologyConnect (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\node_modules\\mongodb\\lib\\mongo_client.js:264:17)\n    at async MongoClient._connect (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\node_modules\\mongodb\\lib\\mongo_client.js:277:13)\n    at async MongoClient.connect (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\node_modules\\mongodb\\lib\\mongo_client.js:202:13)\n    at async MongoClient.connect (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\node_modules\\mongodb\\lib\\mongo_client.js:446:16)\n    at async MongoMemoryReplSet._initReplSet (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\lib\\MongoMemoryReplSet.js:425:21)\n    at async MongoMemoryReplSet.start (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\lib\\MongoMemoryReplSet.js:231:9)\n    at async MongoMemoryReplSet.create (C:\\socialstream\\node_modules\\mongodb-memory-server-core\\lib\\MongoMemoryReplSet.js:65:9)",
+      "provenanceIssues": []
+    },
+    {
+      "run": "boundary/runs/2026-12-08T16-50-35-145Z",
+      "completed": true,
+      "failure": null,
+      "provenanceIssues": []
+    },
+    {
+      "run": "boundary/sweep-runs/2026-12-09T05-34-54-615Z",
+      "completed": true,
+      "failure": null,
+      "provenanceIssues": []
+    },
+    {
+      "run": "browser/runs/2026-12-09T05-36-33-682Z",
+      "completed": false,
+      "failure": "locator.waitFor: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: 'Make room for your next idea.' }) to be visible\u001b[22m\n",
+      "provenanceIssues": []
+    },
+    {
+      "run": "browser/runs/2026-12-09T10-37-03-583Z",
+      "completed": false,
+      "failure": "page.evaluate: CanceledError: Sign-in changed\n    at http://127.0.0.1:5188/src/api.js:56:27\n    at Axios.request (http://127.0.0.1:5188/node_modules/.vite/deps/axios.js?v=b5957ae7:3340:43)\n    at async eval (eval at evaluate (:290:30), <anonymous>:1:11)\n    at async <anonymous>:316:30",
+      "provenanceIssues": []
+    },
+    {
+      "run": "browser/runs/2026-12-09T10-37-39-409Z",
+      "completed": false,
+      "failure": "locator.selectOption: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Language', { exact: true })\u001b[22m\n",
+      "provenanceIssues": []
+    },
+    {
+      "run": "browser/runs/2026-12-09T10-38-30-976Z",
+      "completed": false,
+      "failure": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n+ null\n- {\n-   revision: 1,\n-   sourceHash: '22847a1a87ed72d6257f7a9f107938f0348a23d397c47b7c85123f71a7d79cf8',\n-   status: 200\n- }\n",
+      "provenanceIssues": []
+    },
+    {
+      "run": "browser/runs/2026-12-09T10-39-11-696Z",
+      "completed": true,
+      "failure": null,
+      "provenanceIssues": []
+    },
+    {
+      "run": "profiling/runs/2026-12-09T05-28-55-134Z",
+      "completed": true,
+      "failure": null,
+      "provenanceIssues": []
+    },
+    {
+      "run": "recovery/runs/2026-12-09T05-30-53-023Z",
+      "completed": false,
+      "failure": "Child startup timeout",
+      "provenanceIssues": []
+    },
+    {
+      "run": "recovery/runs/2026-12-09T05-33-03-431Z",
+      "completed": false,
+      "failure": "Child startup timeout",
+      "provenanceIssues": []
+    },
+    {
+      "run": "recovery/runs/2026-12-09T05-37-46-307Z",
+      "completed": false,
+      "failure": "Child startup timeout",
+      "provenanceIssues": []
+    },
+    {
+      "run": "recovery/runs/2026-12-09T10-35-18-476Z",
+      "completed": true,
+      "failure": null,
+      "provenanceIssues": []
+    },
+    {
+      "run": "replay-validation/2026-12-09T10-42-15-767Z",
+      "completed": true,
+      "failure": null,
+      "provenanceIssues": []
+    }
+  ],
+  "scope": "Compared captured hash fields with archived harness/protocol and current corresponding sources. Does not certify experimental correctness."
+}

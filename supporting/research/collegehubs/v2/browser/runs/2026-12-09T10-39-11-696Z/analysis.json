@@ -1,0 +1,16 @@
+{
+  "run": "2026-12-09T10-39-11-696Z",
+  "trials": 9,
+  "counts": {
+    "retry": 3,
+    "closure_sync": 3,
+    "new_revision": 3
+  },
+  "issues": [],
+  "rawSha256": "44cc2c73ab6bb08d66be0143ac109d49abd27f17f51ae5e8568e15821ef7b7c6",
+  "limitations": [
+    "Actual UI with controlled HTTP response and repair-GET suppression; synthetic users, no usability study.",
+    "Vite development server, not production bundle; development reloads may occur.",
+    "Screenshots and UI assertions supplement persisted-state hash checks."
+  ]
+}

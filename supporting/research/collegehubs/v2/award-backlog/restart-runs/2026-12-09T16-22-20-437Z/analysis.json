@@ -1,0 +1,66 @@
+{
+  "trials": 6,
+  "summary": {
+    "baseline": {
+      "listenerMs": {
+        "min": 86820,
+        "median": 87623,
+        "max": 87998
+      },
+      "httpReadyMs": {
+        "min": 87014,
+        "median": 87693,
+        "max": 88103
+      },
+      "snapshotMs": {
+        "min": 87326,
+        "median": 87779,
+        "max": 88199
+      },
+      "overdueClosedMs": {
+        "min": 1073,
+        "median": 1139,
+        "max": 1254
+      },
+      "awardSettledMs": {
+        "min": 86067,
+        "median": 87331,
+        "max": 87728
+      },
+      "snapshotAwardStates": {
+        "settled": 3
+      }
+    },
+    "revised": {
+      "listenerMs": {
+        "min": 909,
+        "median": 1018,
+        "max": 1101
+      },
+      "httpReadyMs": {
+        "min": 929,
+        "median": 1062,
+        "max": 1116
+      },
+      "snapshotMs": {
+        "min": 994,
+        "median": 1103,
+        "max": 1228
+      },
+      "overdueClosedMs": {
+        "min": 1010,
+        "median": 1093,
+        "max": 1214
+      },
+      "awardSettledMs": {
+        "min": 86896,
+        "median": 87131,
+        "max": 88134
+      },
+      "snapshotAwardStates": {
+        "pending": 3
+      }
+    }
+  },
+  "issues": []
+}

@@ -1,0 +1,896 @@
+{
+  "run": "2026-12-09T15-59-03-980Z",
+  "observationsSha256": "96d3b4dcf93076572c2aea324d84f5a874b5081a27d0489d302546d97f067d72",
+  "eventsSha256": "1ea90aadd1d830dc76673edd5c21959fe5a3b307ed840d60a14612c417462537",
+  "protocolSha256": "2615ce9231d99ae58e28b2c794e781452eb914bdee04e31cd05eebb22b29ed1e",
+  "completed_rooms": 34,
+  "verified_solutions": 272,
+  "phase_counts": {
+    "editing": {
+      "requests": 600,
+      "successful_responses": 600,
+      "exact_acknowledgements": 600,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 600,
+        "min": 39.58799999999974,
+        "median": 329.66915000000245,
+        "p95_nearest_rank": 439.4181000000008,
+        "max": 480.8165000000008
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    },
+    "editing_after_close": {
+      "requests": 120,
+      "successful_responses": 120,
+      "exact_acknowledgements": 120,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 120,
+        "min": 9.643199999998615,
+        "median": 14.904249999999593,
+        "p95_nearest_rank": 25.094499999999243,
+        "max": 33.46249999999782
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    },
+    "natural_after_close": {
+      "requests": 8,
+      "successful_responses": 8,
+      "exact_acknowledgements": 8,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 8,
+        "min": 13.380599999974947,
+        "median": 15.657399999996414,
+        "p95_nearest_rank": 23.04939999995986,
+        "max": 23.04939999995986
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    },
+    "natural_final": {
+      "requests": 8,
+      "successful_responses": 5,
+      "exact_acknowledgements": 5,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "all_response_duration_ms": {
+        "n": 8,
+        "min": 11.463399999949615,
+        "median": 34.886599999998,
+        "p95_nearest_rank": 36.09789999999339,
+        "max": 36.09789999999339
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 8,
+        "min": -1997.4638671875,
+        "median": -164.194580078125,
+        "p95_nearest_rank": 265.356201171875,
+        "max": 265.356201171875
+      },
+      "clock_sample_rtt_ms": {
+        "n": 8,
+        "min": 0.9231000000145286,
+        "median": 0.9231000000145286,
+        "p95_nearest_rank": 0.9231000000145286,
+        "max": 0.9231000000145286
+      }
+    },
+    "natural_initial": {
+      "requests": 8,
+      "successful_responses": 8,
+      "exact_acknowledgements": 8,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 8,
+        "min": 50.734399999986636,
+        "median": 75.11490000000049,
+        "p95_nearest_rank": 91.91719999999623,
+        "max": 91.91719999999623
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    },
+    "natural_middle": {
+      "requests": 8,
+      "successful_responses": 8,
+      "exact_acknowledgements": 8,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 8,
+        "min": 78.65830000001006,
+        "median": 140.71025000000373,
+        "p95_nearest_rank": 167.24579999997513,
+        "max": 167.24579999997513
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    },
+    "offset_after_close": {
+      "requests": 144,
+      "successful_responses": 144,
+      "exact_acknowledgements": 144,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 144,
+        "min": 8.750699999996868,
+        "median": 17.597750000000815,
+        "p95_nearest_rank": 26.316399999996065,
+        "max": 32.520999999993364
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    },
+    "offset_final": {
+      "requests": 144,
+      "successful_responses": 111,
+      "exact_acknowledgements": 111,
+      "errors": {
+        "STUDY_CLOSED": 33
+      },
+      "all_response_duration_ms": {
+        "n": 144,
+        "min": 28.312200000000303,
+        "median": 89.22805000000153,
+        "p95_nearest_rank": 158.29730000000563,
+        "max": 181.9114999999947
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 144,
+        "min": -1999.893310546875,
+        "median": -363.2896728515625,
+        "p95_nearest_rank": 114.224609375,
+        "max": 116.877685546875
+      },
+      "clock_sample_rtt_ms": {
+        "n": 144,
+        "min": 0.3780000000115251,
+        "median": 0.6988999999994121,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    },
+    "offset_initial": {
+      "requests": 144,
+      "successful_responses": 144,
+      "exact_acknowledgements": 144,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 144,
+        "min": 36.27069999999367,
+        "median": 76.53110000000015,
+        "p95_nearest_rank": 114.05989999999292,
+        "max": 167.22509999999602
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    }
+  },
+  "offset_cohorts": {
+    "-2000": {
+      "requests": 24,
+      "successful_responses": 24,
+      "exact_acknowledgements": 24,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 24,
+        "min": 68.99049999999988,
+        "median": 92.1820000000007,
+        "p95_nearest_rank": 109.5292000000045,
+        "max": 110.19419999999809
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 24,
+        "min": -1999.893310546875,
+        "median": -1986.1484375,
+        "p95_nearest_rank": -1981.698486328125,
+        "max": -1981.388916015625
+      },
+      "clock_sample_rtt_ms": {
+        "n": 24,
+        "min": 0.5827999999892199,
+        "median": 0.7165999999997439,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    },
+    "-1000": {
+      "requests": 24,
+      "successful_responses": 24,
+      "exact_acknowledgements": 24,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 24,
+        "min": 55.97499999999127,
+        "median": 86.61924999999974,
+        "p95_nearest_rank": 124.00659999999334,
+        "max": 127.77679999999236
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 24,
+        "min": -998.60498046875,
+        "median": -994.7701416015625,
+        "p95_nearest_rank": -989.212646484375,
+        "max": -988.853271484375
+      },
+      "clock_sample_rtt_ms": {
+        "n": 24,
+        "min": 0.47810000000026776,
+        "median": 0.7044000000023516,
+        "p95_nearest_rank": 0.8049000000028173,
+        "max": 0.8049000000028173
+      }
+    },
+    "-500": {
+      "requests": 24,
+      "successful_responses": 24,
+      "exact_acknowledgements": 24,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 24,
+        "min": 65.43419999998878,
+        "median": 131.02194999999483,
+        "p95_nearest_rank": 175.90649999999732,
+        "max": 181.9114999999947
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 24,
+        "min": -499.40966796875,
+        "median": -493.9344482421875,
+        "p95_nearest_rank": -484.39306640625,
+        "max": -484.01220703125
+      },
+      "clock_sample_rtt_ms": {
+        "n": 24,
+        "min": 0.5993999999991502,
+        "median": 0.609599999996135,
+        "p95_nearest_rank": 0.6652000000030966,
+        "max": 0.6652000000030966
+      }
+    },
+    "-250": {
+      "requests": 24,
+      "successful_responses": 24,
+      "exact_acknowledgements": 24,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 24,
+        "min": 65.7618000000075,
+        "median": 102.83239999999932,
+        "p95_nearest_rank": 154.19229999999516,
+        "max": 156.77939999999944
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 24,
+        "min": -242.567138671875,
+        "median": -238.53173828125,
+        "p95_nearest_rank": -235.112060546875,
+        "max": -234.7275390625
+      },
+      "clock_sample_rtt_ms": {
+        "n": 24,
+        "min": 0.3780000000115251,
+        "median": 0.7685000000055879,
+        "p95_nearest_rank": 0.7991999999940163,
+        "max": 0.7991999999940163
+      }
+    },
+    "-100": {
+      "requests": 24,
+      "successful_responses": 15,
+      "exact_acknowledgements": 15,
+      "errors": {
+        "STUDY_CLOSED": 9
+      },
+      "all_response_duration_ms": {
+        "n": 24,
+        "min": 64.71140000000014,
+        "median": 87.33100000000559,
+        "p95_nearest_rank": 123.94610000000102,
+        "max": 127.68429999999353
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 24,
+        "min": -97.797119140625,
+        "median": -83.7293701171875,
+        "p95_nearest_rank": -81.140625,
+        "max": -80.76025390625
+      },
+      "clock_sample_rtt_ms": {
+        "n": 24,
+        "min": 0.45130000000062864,
+        "median": 0.7059000000008382,
+        "p95_nearest_rank": 0.7510000000038417,
+        "max": 0.7510000000038417
+      }
+    },
+    "100": {
+      "requests": 24,
+      "successful_responses": 0,
+      "exact_acknowledgements": 0,
+      "errors": {
+        "STUDY_CLOSED": 24
+      },
+      "all_response_duration_ms": {
+        "n": 24,
+        "min": 28.312200000000303,
+        "median": 30.883649999996123,
+        "p95_nearest_rank": 38.554899999988265,
+        "max": 39.593699999997625
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 24,
+        "min": 104.464111328125,
+        "median": 109.5802001953125,
+        "p95_nearest_rank": 116.603271484375,
+        "max": 116.877685546875
+      },
+      "clock_sample_rtt_ms": {
+        "n": 24,
+        "min": 0.6820999999908963,
+        "median": 0.6933999999964726,
+        "p95_nearest_rank": 0.7458000000042375,
+        "max": 0.7458000000042375
+      }
+    }
+  },
+  "offset_launch_rank": {
+    "0": {
+      "requests": 18,
+      "successful_responses": 15,
+      "exact_acknowledgements": 15,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "all_response_duration_ms": {
+        "n": 18,
+        "min": 31.019099999997707,
+        "median": 69.52964999999676,
+        "p95_nearest_rank": 115.28079999999318,
+        "max": 115.28079999999318
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 18,
+        "min": -1998.96923828125,
+        "median": -365.375732421875,
+        "p95_nearest_rank": 114.224609375,
+        "max": 114.224609375
+      },
+      "clock_sample_rtt_ms": {
+        "n": 18,
+        "min": 0.3780000000115251,
+        "median": 0.6988999999994121,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    },
+    "1": {
+      "requests": 18,
+      "successful_responses": 15,
+      "exact_acknowledgements": 15,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "all_response_duration_ms": {
+        "n": 18,
+        "min": 30.26469999999972,
+        "median": 84.21020000000863,
+        "p95_nearest_rank": 133.9994999999908,
+        "max": 133.9994999999908
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 18,
+        "min": -1998.456298828125,
+        "median": -364.1524658203125,
+        "p95_nearest_rank": 114.984375,
+        "max": 114.984375
+      },
+      "clock_sample_rtt_ms": {
+        "n": 18,
+        "min": 0.3780000000115251,
+        "median": 0.6988999999994121,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    },
+    "2": {
+      "requests": 18,
+      "successful_responses": 13,
+      "exact_acknowledgements": 13,
+      "errors": {
+        "STUDY_CLOSED": 5
+      },
+      "all_response_duration_ms": {
+        "n": 18,
+        "min": 29.930899999999383,
+        "median": 94.46029999999882,
+        "p95_nearest_rank": 174.34939999999915,
+        "max": 174.34939999999915
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 18,
+        "min": -1997.994384765625,
+        "median": -363.5657958984375,
+        "p95_nearest_rank": 115.285888671875,
+        "max": 115.285888671875
+      },
+      "clock_sample_rtt_ms": {
+        "n": 18,
+        "min": 0.3780000000115251,
+        "median": 0.6988999999994121,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    },
+    "3": {
+      "requests": 18,
+      "successful_responses": 12,
+      "exact_acknowledgements": 12,
+      "errors": {
+        "STUDY_CLOSED": 6
+      },
+      "all_response_duration_ms": {
+        "n": 18,
+        "min": 29.64259999999922,
+        "median": 94.49669999999605,
+        "p95_nearest_rank": 167.91830000000482,
+        "max": 167.91830000000482
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 18,
+        "min": -1997.61279296875,
+        "median": -363.03759765625,
+        "p95_nearest_rank": 115.53515625,
+        "max": 115.53515625
+      },
+      "clock_sample_rtt_ms": {
+        "n": 18,
+        "min": 0.3780000000115251,
+        "median": 0.6988999999994121,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    },
+    "4": {
+      "requests": 18,
+      "successful_responses": 14,
+      "exact_acknowledgements": 14,
+      "errors": {
+        "STUDY_CLOSED": 4
+      },
+      "all_response_duration_ms": {
+        "n": 18,
+        "min": 29.375,
+        "median": 91.37920000000304,
+        "p95_nearest_rank": 163.44740000000456,
+        "max": 163.44740000000456
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 18,
+        "min": -1996.987060546875,
+        "median": -362.5968017578125,
+        "p95_nearest_rank": 115.970703125,
+        "max": 115.970703125
+      },
+      "clock_sample_rtt_ms": {
+        "n": 18,
+        "min": 0.3780000000115251,
+        "median": 0.6988999999994121,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    },
+    "5": {
+      "requests": 18,
+      "successful_responses": 14,
+      "exact_acknowledgements": 14,
+      "errors": {
+        "STUDY_CLOSED": 4
+      },
+      "all_response_duration_ms": {
+        "n": 18,
+        "min": 29.092400000001362,
+        "median": 90.30689999999959,
+        "p95_nearest_rank": 181.9114999999947,
+        "max": 181.9114999999947
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 18,
+        "min": -1996.39501953125,
+        "median": -362.1650390625,
+        "p95_nearest_rank": 116.169921875,
+        "max": 116.169921875
+      },
+      "clock_sample_rtt_ms": {
+        "n": 18,
+        "min": 0.3780000000115251,
+        "median": 0.6988999999994121,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    },
+    "6": {
+      "requests": 18,
+      "successful_responses": 15,
+      "exact_acknowledgements": 15,
+      "errors": {
+        "STUDY_CLOSED": 3
+      },
+      "all_response_duration_ms": {
+        "n": 18,
+        "min": 28.734400000001187,
+        "median": 92.35439999999653,
+        "p95_nearest_rank": 163.58800000000338,
+        "max": 163.58800000000338
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 18,
+        "min": -1995.919677734375,
+        "median": -361.7672119140625,
+        "p95_nearest_rank": 116.603271484375,
+        "max": 116.603271484375
+      },
+      "clock_sample_rtt_ms": {
+        "n": 18,
+        "min": 0.3780000000115251,
+        "median": 0.6988999999994121,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    },
+    "7": {
+      "requests": 18,
+      "successful_responses": 13,
+      "exact_acknowledgements": 13,
+      "errors": {
+        "STUDY_CLOSED": 5
+      },
+      "all_response_duration_ms": {
+        "n": 18,
+        "min": 28.312200000000303,
+        "median": 89.70605000000432,
+        "p95_nearest_rank": 175.90649999999732,
+        "max": 175.90649999999732
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 18,
+        "min": -1999.893310546875,
+        "median": -361.35302734375,
+        "p95_nearest_rank": 116.877685546875,
+        "max": 116.877685546875
+      },
+      "clock_sample_rtt_ms": {
+        "n": 18,
+        "min": 0.3780000000115251,
+        "median": 0.6988999999994121,
+        "p95_nearest_rank": 0.823099999994156,
+        "max": 0.823099999994156
+      }
+    }
+  },
+  "editing_payloads": {
+    "128": {
+      "requests": 200,
+      "successful_responses": 200,
+      "exact_acknowledgements": 200,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 200,
+        "min": 68.78680000000168,
+        "median": 323.3967499999999,
+        "p95_nearest_rank": 412.2469000000019,
+        "max": 443.0727999999999
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    },
+    "1024": {
+      "requests": 200,
+      "successful_responses": 200,
+      "exact_acknowledgements": 200,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 200,
+        "min": 39.58799999999974,
+        "median": 333.0451499999999,
+        "p95_nearest_rank": 457.48389999999927,
+        "max": 480.8165000000008
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    },
+    "8192": {
+      "requests": 200,
+      "successful_responses": 200,
+      "exact_acknowledgements": 200,
+      "errors": {},
+      "all_response_duration_ms": {
+        "n": 200,
+        "min": 53.72309999999561,
+        "median": 328.90520000000015,
+        "p95_nearest_rank": 432.051300000001,
+        "max": 458.1194000000014
+      },
+      "dispatch_offset_estimate_ms": {
+        "n": 0
+      },
+      "clock_sample_rtt_ms": {
+        "n": 0
+      }
+    }
+  },
+  "natural_session": {
+    "roomId": "6b197b4c713ee321999c0161",
+    "initialStartAt": "2026-12-09T16:01:16.384Z",
+    "initialDeadline": "2026-12-09T16:06:16.384Z",
+    "finalStartAt": "2026-12-09T16:01:16.384Z",
+    "finalDeadline": "2026-12-09T16:06:16.384Z",
+    "unchanged": true,
+    "fixture_deadline_mutations": 0
+  },
+  "natural_final_attempts": [
+    {
+      "operationId": "3514d01e-3e98-4521-a60f-f157cca31f50",
+      "roomId": "6b197b4c713ee321999c0161",
+      "userId": "6b197b4c713ee321999c014e",
+      "userIndex": 2,
+      "label": "natural-five-minute",
+      "kind": "save",
+      "payloadBytes": 8192,
+      "phase": "natural_final",
+      "launchRank": 4,
+      "plannedOffsetMs": -2000,
+      "estimatedDispatchOffsetMs": -1997.4638671875,
+      "clockSampleRttMs": 0.9231000000145286,
+      "inputRevision": 3,
+      "expectedRevision": 2,
+      "inputHash": "8acff42d10f40d3c4ec98bb003dd768588c377001d2d6bb279bb8e08066aef45",
+      "invokedMonoMs": 431150.2432,
+      "invokedUtc": "2026-12-09T16:06:14.386Z",
+      "deadline": "2026-12-09T16:06:16.384Z",
+      "ok": true,
+      "returnedRevision": 3,
+      "returnedHash": "8acff42d10f40d3c4ec98bb003dd768588c377001d2d6bb279bb8e08066aef45",
+      "returnedSavedAt": "2026-12-09T16:06:14.401Z",
+      "exactAcknowledgement": true,
+      "durationMs": 36.09789999999339,
+      "completedMonoMs": 431186.3421
+    },
+    {
+      "operationId": "8acad17b-1e9f-4ffb-877a-f333cdb3b608",
+      "roomId": "6b197b4c713ee321999c0161",
+      "userId": "6b197b4c713ee321999c0158",
+      "userIndex": 7,
+      "label": "natural-five-minute",
+      "kind": "save",
+      "payloadBytes": 8192,
+      "phase": "natural_final",
+      "launchRank": 5,
+      "plannedOffsetMs": -1000,
+      "estimatedDispatchOffsetMs": -998.920654296875,
+      "clockSampleRttMs": 0.9231000000145286,
+      "inputRevision": 3,
+      "expectedRevision": 2,
+      "inputHash": "2fc893a62e120a5a13c9d2d4cd14489ca1a189e2e3c918989f2c6f04eacd9f58",
+      "invokedMonoMs": 432148.7537,
+      "invokedUtc": "2026-12-09T16:06:15.385Z",
+      "deadline": "2026-12-09T16:06:16.384Z",
+      "ok": true,
+      "returnedRevision": 3,
+      "returnedHash": "2fc893a62e120a5a13c9d2d4cd14489ca1a189e2e3c918989f2c6f04eacd9f58",
+      "returnedSavedAt": "2026-12-09T16:06:15.397Z",
+      "exactAcknowledgement": true,
+      "durationMs": 35.3916999999783,
+      "completedMonoMs": 432184.1459
+    },
+    {
+      "operationId": "41605f28-5261-4110-b223-4116202e70b2",
+      "roomId": "6b197b4c713ee321999c0161",
+      "userId": "6b197b4c713ee321999c014a",
+      "userIndex": 0,
+      "label": "natural-five-minute",
+      "kind": "save",
+      "payloadBytes": 8192,
+      "phase": "natural_final",
+      "launchRank": 0,
+      "plannedOffsetMs": -500,
+      "estimatedDispatchOffsetMs": -485.720458984375,
+      "clockSampleRttMs": 0.9231000000145286,
+      "inputRevision": 3,
+      "expectedRevision": 2,
+      "inputHash": "a2be3bc7edee387fcf3ecb77d306d9b802a0fa940bfca5b0d08e8b3992229175",
+      "invokedMonoMs": 432661.9543,
+      "invokedUtc": "2026-12-09T16:06:15.898Z",
+      "deadline": "2026-12-09T16:06:16.384Z",
+      "ok": true,
+      "returnedRevision": 3,
+      "returnedHash": "a2be3bc7edee387fcf3ecb77d306d9b802a0fa940bfca5b0d08e8b3992229175",
+      "returnedSavedAt": "2026-12-09T16:06:15.910Z",
+      "exactAcknowledgement": true,
+      "durationMs": 34.381500000017695,
+      "completedMonoMs": 432696.3367
+    },
+    {
+      "operationId": "9ef13c5e-3333-4491-b91a-9f2d67c64a2e",
+      "roomId": "6b197b4c713ee321999c0161",
+      "userId": "6b197b4c713ee321999c014c",
+      "userIndex": 1,
+      "label": "natural-five-minute",
+      "kind": "save",
+      "payloadBytes": 8192,
+      "phase": "natural_final",
+      "launchRank": 2,
+      "plannedOffsetMs": -250,
+      "estimatedDispatchOffsetMs": -234.9072265625,
+      "clockSampleRttMs": 0.9231000000145286,
+      "inputRevision": 3,
+      "expectedRevision": 2,
+      "inputHash": "47b9d9aab1f227867f9469167b471255c609ff7aab6939d6b17776a19c50383b",
+      "invokedMonoMs": 432912.7826,
+      "invokedUtc": "2026-12-09T16:06:16.149Z",
+      "deadline": "2026-12-09T16:06:16.384Z",
+      "ok": true,
+      "returnedRevision": 3,
+      "returnedHash": "47b9d9aab1f227867f9469167b471255c609ff7aab6939d6b17776a19c50383b",
+      "returnedSavedAt": "2026-12-09T16:06:16.161Z",
+      "exactAcknowledgement": true,
+      "durationMs": 35.772100000001956,
+      "completedMonoMs": 432948.5552
+    },
+    {
+      "operationId": "2b5b6008-8e18-42a6-9e4d-cb4c4c06e744",
+      "roomId": "6b197b4c713ee321999c0161",
+      "userId": "6b197b4c713ee321999c0150",
+      "userIndex": 3,
+      "label": "natural-five-minute",
+      "kind": "save",
+      "payloadBytes": 8192,
+      "phase": "natural_final",
+      "launchRank": 6,
+      "plannedOffsetMs": -100,
+      "estimatedDispatchOffsetMs": -93.48193359375,
+      "clockSampleRttMs": 0.9231000000145286,
+      "inputRevision": 3,
+      "expectedRevision": 2,
+      "inputHash": "011036f4e50eea40ad71840e44c5c27f7defa8624e6a61d93eda425f758f15f8",
+      "invokedMonoMs": 433054.1916,
+      "invokedUtc": "2026-12-09T16:06:16.290Z",
+      "deadline": "2026-12-09T16:06:16.384Z",
+      "ok": true,
+      "returnedRevision": 3,
+      "returnedHash": "011036f4e50eea40ad71840e44c5c27f7defa8624e6a61d93eda425f758f15f8",
+      "returnedSavedAt": "2026-12-09T16:06:16.304Z",
+      "exactAcknowledgement": true,
+      "durationMs": 35.66109999996843,
+      "completedMonoMs": 433089.8534
+    },
+    {
+      "operationId": "5c80c071-f213-48c4-a44b-6623ede86bbc",
+      "roomId": "6b197b4c713ee321999c0161",
+      "userId": "6b197b4c713ee321999c0156",
+      "userIndex": 6,
+      "label": "natural-five-minute",
+      "kind": "save",
+      "payloadBytes": 8192,
+      "phase": "natural_final",
+      "launchRank": 3,
+      "plannedOffsetMs": 0,
+      "estimatedDispatchOffsetMs": 14.931396484375,
+      "clockSampleRttMs": 0.9231000000145286,
+      "inputRevision": 3,
+      "expectedRevision": 2,
+      "inputHash": "8746f006ed027c831d9ce0d2f1de7136140b0b72c79f9718773d56e8c8180de0",
+      "invokedMonoMs": 433162.6031,
+      "invokedUtc": "2026-12-09T16:06:16.399Z",
+      "deadline": "2026-12-09T16:06:16.384Z",
+      "ok": false,
+      "code": "STUDY_CLOSED",
+      "status": 409,
+      "message": "The room deadline has passed",
+      "durationMs": 11.464800000016112,
+      "completedMonoMs": 433174.0708
+    },
+    {
+      "operationId": "34d50c46-35dc-4de6-9acc-d1dbd707b4b7",
+      "roomId": "6b197b4c713ee321999c0161",
+      "userId": "6b197b4c713ee321999c0154",
+      "userIndex": 5,
+      "label": "natural-five-minute",
+      "kind": "save",
+      "payloadBytes": 8192,
+      "phase": "natural_final",
+      "launchRank": 7,
+      "plannedOffsetMs": 100,
+      "estimatedDispatchOffsetMs": 108.336669921875,
+      "clockSampleRttMs": 0.9231000000145286,
+      "inputRevision": 3,
+      "expectedRevision": 2,
+      "inputHash": "0d2fcabe9de5b2531873fe4d02b9f592dc36262be84dccfc91552da5528a41bf",
+      "invokedMonoMs": 433256.0078,
+      "invokedUtc": "2026-12-09T16:06:16.492Z",
+      "deadline": "2026-12-09T16:06:16.384Z",
+      "ok": false,
+      "code": "STUDY_CLOSED",
+      "status": 409,
+      "message": "The room deadline has passed",
+      "durationMs": 12.339799999957904,
+      "completedMonoMs": 433268.3482
+    },
+    {
+      "operationId": "8548a712-83fd-4d1b-94d9-f3a9509b591d",
+      "roomId": "6b197b4c713ee321999c0161",
+      "userId": "6b197b4c713ee321999c0152",
+      "userIndex": 4,
+      "label": "natural-five-minute",
+      "kind": "save",
+      "payloadBytes": 8192,
+      "phase": "natural_final",
+      "launchRank": 1,
+      "plannedOffsetMs": 250,
+      "estimatedDispatchOffsetMs": 265.356201171875,
+      "clockSampleRttMs": 0.9231000000145286,
+      "inputRevision": 3,
+      "expectedRevision": 2,
+      "inputHash": "c9c02e0d75741c0e5ad666366c914440766e6d3da324ad03c6a7d67e92f6aaea",
+      "invokedMonoMs": 433413.0275,
+      "invokedUtc": "2026-12-09T16:06:16.649Z",
+      "deadline": "2026-12-09T16:06:16.384Z",
+      "ok": false,
+      "code": "STUDY_CLOSED",
+      "status": 409,
+      "message": "The room deadline has passed",
+      "durationMs": 11.463399999949615,
+      "completedMonoMs": 433424.4916
+    }
+  ],
+  "transaction_attempts": 5630,
+  "transaction_completion_hooks": 876,
+  "invariant_violations": [],
+  "ambiguous_outcomes": [],
+  "limitations": [
+    "Instrumented service-level calls, not browser/network traffic.",
+    "Dispatch offset is a database-clock sample estimate with recorded RTT; no exact resolved MongoDB fence timestamp.",
+    "Three offset cohorts per condition and one natural session cannot establish statistical fairness or general failure probability.",
+    "Direct closure used for final inspection; periodic scanner measured separately."
+  ]
+}

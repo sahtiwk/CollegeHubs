@@ -1,0 +1,1262 @@
+[
+  {
+    "scenario": "workload",
+    "warmup": true,
+    "roomCount": 1,
+    "repeat": 0,
+    "clients": 8,
+    "successes": 8,
+    "failures": [],
+    "latencyMs": {
+      "n": 8,
+      "mean": 116.67302500000008,
+      "p50": 120.09130000000027,
+      "p95": 142.30320000000006,
+      "min": 78.22540000000004,
+      "max": 142.30320000000006
+    },
+    "batchMs": 142.6477000000002,
+    "closureMs": {
+      "n": 1,
+      "mean": 9.6242000000002,
+      "p50": 9.6242000000002,
+      "p95": 9.6242000000002,
+      "min": 9.6242000000002,
+      "max": 9.6242000000002
+    },
+    "closureBatchMs": 9.648299999999836
+  },
+  {
+    "scenario": "workload",
+    "warmup": false,
+    "roomCount": 1,
+    "repeat": 1,
+    "clients": 8,
+    "successes": 8,
+    "failures": [],
+    "latencyMs": {
+      "n": 8,
+      "mean": 89.88920000000002,
+      "p50": 90.4326000000001,
+      "p95": 107.52469999999994,
+      "min": 62.33130000000028,
+      "max": 107.52469999999994
+    },
+    "batchMs": 107.5898000000002,
+    "closureMs": {
+      "n": 1,
+      "mean": 9.841300000000047,
+      "p50": 9.841300000000047,
+      "p95": 9.841300000000047,
+      "min": 9.841300000000047,
+      "max": 9.841300000000047
+    },
+    "closureBatchMs": 9.847800000000007
+  },
+  {
+    "scenario": "workload",
+    "warmup": false,
+    "roomCount": 4,
+    "repeat": 1,
+    "clients": 32,
+    "successes": 32,
+    "failures": [],
+    "latencyMs": {
+      "n": 32,
+      "mean": 373.53248124999993,
+      "p50": 354.7052999999996,
+      "p95": 487.1623999999997,
+      "min": 236.39269999999988,
+      "max": 489.9866999999999
+    },
+    "batchMs": 490.1341000000002,
+    "closureMs": {
+      "n": 4,
+      "mean": 22.144574999999918,
+      "p50": 22.127899999999954,
+      "p95": 22.223099999999704,
+      "min": 22.05269999999973,
+      "max": 22.223099999999704
+    },
+    "closureBatchMs": 22.231500000000324
+  },
+  {
+    "scenario": "workload",
+    "warmup": false,
+    "roomCount": 16,
+    "repeat": 1,
+    "clients": 128,
+    "successes": 128,
+    "failures": [],
+    "latencyMs": {
+      "n": 128,
+      "mean": 1396.6559539062505,
+      "p50": 1440.2703999999994,
+      "p95": 1708.9148000000005,
+      "min": 846.7919000000002,
+      "max": 1714.9840999999997
+    },
+    "batchMs": 1715.1317,
+    "closureMs": {
+      "n": 16,
+      "mean": 55.47663124999997,
+      "p50": 55.58259999999973,
+      "p95": 55.80609999999979,
+      "min": 53.623600000000806,
+      "max": 55.80609999999979
+    },
+    "closureBatchMs": 55.83090000000084
+  },
+  {
+    "scenario": "workload",
+    "warmup": false,
+    "roomCount": 16,
+    "repeat": 2,
+    "clients": 128,
+    "successes": 128,
+    "failures": [],
+    "latencyMs": {
+      "n": 128,
+      "mean": 1434.2712117187496,
+      "p50": 1509.5056000000004,
+      "p95": 1749.2955000000002,
+      "min": 829.5537999999997,
+      "max": 1751.2865000000002
+    },
+    "batchMs": 1751.390300000001,
+    "closureMs": {
+      "n": 16,
+      "mean": 44.02995624999994,
+      "p50": 43.95629999999983,
+      "p95": 44.31079999999929,
+      "min": 43.7531999999992,
+      "max": 44.31079999999929
+    },
+    "closureBatchMs": 44.33289999999943
+  },
+  {
+    "scenario": "workload",
+    "warmup": false,
+    "roomCount": 1,
+    "repeat": 2,
+    "clients": 8,
+    "successes": 8,
+    "failures": [],
+    "latencyMs": {
+      "n": 8,
+      "mean": 87.85743750000006,
+      "p50": 85.14350000000013,
+      "p95": 103.73309999999947,
+      "min": 66.14710000000014,
+      "max": 103.73309999999947
+    },
+    "batchMs": 103.8211999999985,
+    "closureMs": {
+      "n": 1,
+      "mean": 7.841699999999037,
+      "p50": 7.841699999999037,
+      "p95": 7.841699999999037,
+      "min": 7.841699999999037,
+      "max": 7.841699999999037
+    },
+    "closureBatchMs": 7.845100000000457
+  },
+  {
+    "scenario": "workload",
+    "warmup": false,
+    "roomCount": 4,
+    "repeat": 2,
+    "clients": 32,
+    "successes": 32,
+    "failures": [],
+    "latencyMs": {
+      "n": 32,
+      "mean": 325.81056249999995,
+      "p50": 339.9262999999992,
+      "p95": 395.52210000000014,
+      "min": 216.25520000000142,
+      "max": 397.3042000000005
+    },
+    "batchMs": 397.3757999999998,
+    "closureMs": {
+      "n": 4,
+      "mean": 11.790799999999308,
+      "p50": 11.77100000000064,
+      "p95": 11.83809999999903,
+      "min": 11.743499999998676,
+      "max": 11.83809999999903
+    },
+    "closureBatchMs": 11.853399999999965
+  },
+  {
+    "scenario": "workload",
+    "warmup": false,
+    "roomCount": 4,
+    "repeat": 3,
+    "clients": 32,
+    "successes": 32,
+    "failures": [],
+    "latencyMs": {
+      "n": 32,
+      "mean": 287.69626875000006,
+      "p50": 298.40750000000116,
+      "p95": 352.78069999999934,
+      "min": 180.02289999999994,
+      "max": 352.8767999999982
+    },
+    "batchMs": 352.9131000000016,
+    "closureMs": {
+      "n": 4,
+      "mean": 13.085275000001275,
+      "p50": 13.07220000000234,
+      "p95": 13.137900000001537,
+      "min": 13.01810000000114,
+      "max": 13.137900000001537
+    },
+    "closureBatchMs": 13.149499999999534
+  },
+  {
+    "scenario": "workload",
+    "warmup": false,
+    "roomCount": 16,
+    "repeat": 3,
+    "clients": 128,
+    "successes": 128,
+    "failures": [],
+    "latencyMs": {
+      "n": 128,
+      "mean": 1054.81344765625,
+      "p50": 1092.2760000000017,
+      "p95": 1298.8630000000012,
+      "min": 635.0578999999998,
+      "max": 1299.160899999999
+    },
+    "batchMs": 1299.3014999999978,
+    "closureMs": {
+      "n": 16,
+      "mean": 40.200468750000255,
+      "p50": 40.17859999999928,
+      "p95": 40.45309999999881,
+      "min": 39.91740000000209,
+      "max": 40.45309999999881
+    },
+    "closureBatchMs": 40.47599999999875
+  },
+  {
+    "scenario": "workload",
+    "warmup": false,
+    "roomCount": 1,
+    "repeat": 3,
+    "clients": 8,
+    "successes": 8,
+    "failures": [],
+    "latencyMs": {
+      "n": 8,
+      "mean": 60.48340000000053,
+      "p50": 57.56210000000283,
+      "p95": 77.28389999999854,
+      "min": 41.945199999998295,
+      "max": 77.28389999999854
+    },
+    "batchMs": 77.33959999999934,
+    "closureMs": {
+      "n": 1,
+      "mean": 8.48909999999887,
+      "p50": 8.48909999999887,
+      "p95": 8.48909999999887,
+      "min": 8.48909999999887,
+      "max": 8.48909999999887
+    },
+    "closureBatchMs": 8.493399999999383
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 1,
+    "roomId": "6b17a423909eea4b7022b754",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 29.47309999999925,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 14.780699999999342,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 1,
+    "roomId": "6b17a423909eea4b7022b7b3",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 17.681799999998475,
+        "returnedSource": "tab-b"
+      },
+      {
+        "ok": true,
+        "ms": 24.011399999999412,
+        "returnedSource": "tab-b"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-b"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 1,
+    "roomId": "6b17a423909eea4b7022b820",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 675.1931000000004,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:00.215Z",
+    "deadline": "2026-12-08T06:31:00.037Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 1,
+    "roomId": "6b17a424909eea4b7022b871",
+    "injected": 1,
+    "accepted": true,
+    "ms": 696.4788000000008,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:01.024Z",
+    "deadline": "2026-12-08T06:31:00.857Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 1,
+    "roomId": "6b17a425909eea4b7022b8d3",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 1,
+    "roomId": "6b17a425909eea4b7022b91f",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 2,
+    "roomId": "6b17a425909eea4b7022b968",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 22.36119999999937,
+        "returnedSource": "tab-b"
+      },
+      {
+        "ok": true,
+        "ms": 30.234199999998964,
+        "returnedSource": "tab-b"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-b"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 2,
+    "roomId": "6b17a425909eea4b7022b9d5",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 17.38000000000102,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 9.912199999998847,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 2,
+    "roomId": "6b17a425909eea4b7022ba34",
+    "injected": 1,
+    "accepted": true,
+    "ms": 688.0557000000008,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:02.175Z",
+    "deadline": "2026-12-08T06:31:02.001Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 2,
+    "roomId": "6b17a426909eea4b7022ba96",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 666.1291999999994,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:02.921Z",
+    "deadline": "2026-12-08T06:31:02.754Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 2,
+    "roomId": "6b17a426909eea4b7022bae7",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 2,
+    "roomId": "6b17a427909eea4b7022bb30",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 3,
+    "roomId": "6b17a427909eea4b7022bb7c",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 19.15940000000046,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 11.024499999999534,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 3,
+    "roomId": "6b17a427909eea4b7022bbdb",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 42.000599999999395,
+        "returnedSource": "tab-b"
+      },
+      {
+        "ok": true,
+        "ms": 50.33729999999923,
+        "returnedSource": "tab-b"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-b"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 3,
+    "roomId": "6b17a427909eea4b7022bc48",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 667.8639000000003,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:04.040Z",
+    "deadline": "2026-12-08T06:31:03.870Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 3,
+    "roomId": "6b17a428909eea4b7022bc99",
+    "injected": 1,
+    "accepted": true,
+    "ms": 728.5507999999973,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:04.803Z",
+    "deadline": "2026-12-08T06:31:04.614Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 3,
+    "roomId": "6b17a428909eea4b7022bcfb",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 3,
+    "roomId": "6b17a429909eea4b7022bd47",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 4,
+    "roomId": "6b17a429909eea4b7022bd90",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 34.4871000000021,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": true,
+        "ms": 28.567199999997683,
+        "returnedSource": "tab-a"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 4,
+    "roomId": "6b17a429909eea4b7022bdfd",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 19.42989999999918,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 10.6875,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 4,
+    "roomId": "6b17a429909eea4b7022be5c",
+    "injected": 1,
+    "accepted": true,
+    "ms": 710.1794999999984,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:06.047Z",
+    "deadline": "2026-12-08T06:31:05.872Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 4,
+    "roomId": "6b17a42a909eea4b7022bebe",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 665.2453999999998,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:06.853Z",
+    "deadline": "2026-12-08T06:31:06.684Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 4,
+    "roomId": "6b17a42a909eea4b7022bf0f",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 4,
+    "roomId": "6b17a42a909eea4b7022bf58",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 5,
+    "roomId": "6b17a42b909eea4b7022bfa4",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 29.093800000002375,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 16.207399999999325,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 5,
+    "roomId": "6b17a42b909eea4b7022c005",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 25.818200000001525,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": true,
+        "ms": 20.77010000000155,
+        "returnedSource": "tab-a"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 5,
+    "roomId": "6b17a42b909eea4b7022c072",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 665.2335000000021,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:08.013Z",
+    "deadline": "2026-12-08T06:31:07.845Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 5,
+    "roomId": "6b17a42c909eea4b7022c0c3",
+    "injected": 1,
+    "accepted": true,
+    "ms": 748.5992000000006,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:08.794Z",
+    "deadline": "2026-12-08T06:31:08.601Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 5,
+    "roomId": "6b17a42c909eea4b7022c125",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 5,
+    "roomId": "6b17a42c909eea4b7022c171",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 6,
+    "roomId": "6b17a42d909eea4b7022c1ba",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 33.78559999999925,
+        "returnedSource": "tab-b"
+      },
+      {
+        "ok": true,
+        "ms": 36.65899999999965,
+        "returnedSource": "tab-b"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-b"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 6,
+    "roomId": "6b17a42d909eea4b7022c227",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 21.333299999998417,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 8.146499999998923,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 6,
+    "roomId": "6b17a42d909eea4b7022c286",
+    "injected": 1,
+    "accepted": true,
+    "ms": 725.1580000000031,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:10.079Z",
+    "deadline": "2026-12-08T06:31:09.886Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 6,
+    "roomId": "6b17a42e909eea4b7022c2e8",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 669.5387000000046,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:10.913Z",
+    "deadline": "2026-12-08T06:31:10.741Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 6,
+    "roomId": "6b17a42e909eea4b7022c339",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 6,
+    "roomId": "6b17a42f909eea4b7022c382",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 7,
+    "roomId": "6b17a42f909eea4b7022c3ce",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 32.86470000000554,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 18.524100000002363,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 7,
+    "roomId": "6b17a42f909eea4b7022c42d",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 59.22589999999764,
+        "returnedSource": "tab-b"
+      },
+      {
+        "ok": true,
+        "ms": 71.44450000000506,
+        "returnedSource": "tab-b"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-b"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 7,
+    "roomId": "6b17a42f909eea4b7022c49c",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 686.9890000000014,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:12.319Z",
+    "deadline": "2026-12-08T06:31:12.127Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 7,
+    "roomId": "6b17a430909eea4b7022c4ed",
+    "injected": 1,
+    "accepted": true,
+    "ms": 724.2084999999934,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:13.090Z",
+    "deadline": "2026-12-08T06:31:12.891Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 7,
+    "roomId": "6b17a431909eea4b7022c54f",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 7,
+    "roomId": "6b17a431909eea4b7022c59b",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 8,
+    "roomId": "6b17a431909eea4b7022c5e4",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 36.8781999999992,
+        "returnedSource": "tab-b"
+      },
+      {
+        "ok": true,
+        "ms": 42.4094000000041,
+        "returnedSource": "tab-b"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-b"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 8,
+    "roomId": "6b17a431909eea4b7022c651",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 21.71889999999985,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 10.057000000000698,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 8,
+    "roomId": "6b17a431909eea4b7022c6b0",
+    "injected": 1,
+    "accepted": true,
+    "ms": 727.9400999999998,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:14.201Z",
+    "deadline": "2026-12-08T06:31:14.013Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 8,
+    "roomId": "6b17a432909eea4b7022c712",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 663.5409,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:15.035Z",
+    "deadline": "2026-12-08T06:31:14.868Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 8,
+    "roomId": "6b17a433909eea4b7022c763",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 8,
+    "roomId": "6b17a433909eea4b7022c7ac",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 9,
+    "roomId": "6b17a433909eea4b7022c7f8",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 37.54789999999775,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 25.893700000000536,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 9,
+    "roomId": "6b17a433909eea4b7022c857",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 18.401400000002468,
+        "returnedSource": "tab-b"
+      },
+      {
+        "ok": true,
+        "ms": 25.39429999999993,
+        "returnedSource": "tab-b"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-b"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 9,
+    "roomId": "6b17a433909eea4b7022c8c4",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 661.8917999999976,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:16.179Z",
+    "deadline": "2026-12-08T06:31:16.014Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 9,
+    "roomId": "6b17a434909eea4b7022c915",
+    "injected": 1,
+    "accepted": true,
+    "ms": 691.4614000000001,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:16.925Z",
+    "deadline": "2026-12-08T06:31:16.749Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 9,
+    "roomId": "6b17a434909eea4b7022c977",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 9,
+    "roomId": "6b17a435909eea4b7022c9c3",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "without_revision_cas",
+    "repeat": 10,
+    "roomId": "6b17a435909eea4b7022ca0c",
+    "accepted": 2,
+    "results": [
+      {
+        "ok": true,
+        "ms": 24.81079999999929,
+        "returnedSource": "tab-b"
+      },
+      {
+        "ok": true,
+        "ms": 30.55739999999787,
+        "returnedSource": "tab-b"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-b"
+  },
+  {
+    "scenario": "revision_race",
+    "variant": "full",
+    "repeat": 10,
+    "roomId": "6b17a435909eea4b7022ca79",
+    "accepted": 1,
+    "results": [
+      {
+        "ok": true,
+        "ms": 15.734799999998359,
+        "returnedSource": "tab-a"
+      },
+      {
+        "ok": false,
+        "ms": 7.031500000004598,
+        "code": "DRAFT_CONFLICT",
+        "status": 409,
+        "message": "Reload the acknowledged draft; this revision is stale or frozen"
+      }
+    ],
+    "finalRevision": 1,
+    "finalSource": "tab-a"
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "without_final_fence",
+    "repeat": 10,
+    "roomId": "6b17a435909eea4b7022cad8",
+    "injected": 1,
+    "accepted": true,
+    "ms": 733.9710999999952,
+    "finalRevision": 1,
+    "finalSource": "delayed-draft",
+    "sealedAt": "2026-12-08T06:31:17.957Z",
+    "deadline": "2026-12-08T06:31:17.766Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "deadline_crossing",
+    "variant": "full",
+    "repeat": 10,
+    "roomId": "6b17a436909eea4b7022cb3a",
+    "injected": 1,
+    "accepted": false,
+    "code": "STUDY_CLOSED",
+    "ms": 679.9479999999967,
+    "finalRevision": 0,
+    "finalSource": "",
+    "sealedAt": "2026-12-08T06:31:18.785Z",
+    "deadline": "2026-12-08T06:31:18.602Z",
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "without_close_transaction",
+    "repeat": 10,
+    "roomId": "6b17a436909eea4b7022cb8b",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "review",
+    "sealedAfterFailure": 1,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 1,
+    "closeCount": 1
+  },
+  {
+    "scenario": "closure_interruption",
+    "variant": "full",
+    "repeat": 10,
+    "roomId": "6b17a436909eea4b7022cbd4",
+    "injected": true,
+    "error": "research-injected-interruption",
+    "statusAfterFailure": "active",
+    "sealedAfterFailure": 0,
+    "statusAfterRetry": "review",
+    "sealedAfterRetry": 2,
+    "closeCount": 1
+  }
+]

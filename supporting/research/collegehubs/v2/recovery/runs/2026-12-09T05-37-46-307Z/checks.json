@@ -1,0 +1,74 @@
+[
+  {
+    "label": "timer-ready-before-deadline-1-1",
+    "passed": true,
+    "count": 1,
+    "repeat": 1
+  },
+  {
+    "label": "scanner-1-1",
+    "passed": true,
+    "count": 1,
+    "repeat": 1
+  },
+  {
+    "label": "timer-ready-before-deadline-100-1",
+    "passed": true,
+    "count": 100,
+    "repeat": 1
+  },
+  {
+    "label": "scanner-100-1",
+    "passed": true,
+    "count": 100,
+    "repeat": 1
+  },
+  {
+    "label": "timer-ready-before-deadline-125-1",
+    "passed": true,
+    "count": 125,
+    "repeat": 1
+  },
+  {
+    "label": "scanner-125-1",
+    "passed": true,
+    "count": 125,
+    "repeat": 1
+  },
+  {
+    "label": "timer-ready-before-deadline-1-2",
+    "passed": true,
+    "count": 1,
+    "repeat": 2
+  },
+  {
+    "label": "scanner-1-2",
+    "passed": true,
+    "count": 1,
+    "repeat": 2
+  },
+  {
+    "label": "timer-ready-before-deadline-100-2",
+    "passed": true,
+    "count": 100,
+    "repeat": 2
+  },
+  {
+    "label": "scanner-100-2",
+    "passed": true,
+    "count": 100,
+    "repeat": 2
+  },
+  {
+    "label": "timer-ready-before-deadline-125-2",
+    "passed": true,
+    "count": 125,
+    "repeat": 2
+  },
+  {
+    "label": "scanner-125-2",
+    "passed": true,
+    "count": 125,
+    "repeat": 2
+  }
+]

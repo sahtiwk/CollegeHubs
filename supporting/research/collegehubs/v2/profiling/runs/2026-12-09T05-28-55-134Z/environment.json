@@ -1,0 +1,21 @@
+{
+  "startedUtc": "2026-12-09T05:28:55.136Z",
+  "node": "v24.12.0",
+  "platform": "win32",
+  "osRelease": "10.0.26300",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13450HX",
+  "logicalCpus": 16,
+  "memoryBytes": 16763609088,
+  "gitHead": "2358a9056ab8c25203645540264b0d4feeccdd34",
+  "gitStatus": "?? .hallmark/.gitignore\n?? .hallmark/salt\n?? output/\n?? research/\n?? tmp/",
+  "sourceHashes": {
+    "package.json": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24",
+    "package-lock.json": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1",
+    "services/core/services/studyService.js": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a",
+    "services/core/services/nativeFactService.js": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960",
+    "services/core/services/studyFactService.js": "0c189d1a09d08917b1342beaf1124920aea1ac44324a4b22a2cff8acf3270625"
+  },
+  "harnessHash": "ddc9f9fc15dc7705bb99d85b8ea5b7010cdc4cd2cb4c0cf273a4f9d8062b4204",
+  "protocolHash": "a8c8dd20b61a16188ec96b2c4720d54366979df59a99248a2d45169eb94ba7dc",
+  "command": "node research/collegehubs/v2/profiling/run.cjs"
+}

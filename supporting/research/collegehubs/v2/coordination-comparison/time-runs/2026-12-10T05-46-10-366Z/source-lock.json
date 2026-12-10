@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-10",
+  "status": "specification only; no comparator implementation or results",
+  "control": "R-WRITE, current revised working-tree source",
+  "candidate": "C-READ, research-only replacement of room write checks with read checks",
+  "sourceSha256": {
+    "services/core/services/studyService.js": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a",
+    "services/core/services/nativeFactService.js": "1144023423a836db2b91a2e8ac503b1119a36ff932a88311ff0c4988e5d67bc1",
+    "services/core/services/studyFactService.js": "e41c0aa973567ecbf963fbd614949f4aa927e469b99d21490cc923fabc58d7bc",
+    "services/core/services/studyDeadlineService.js": "ff1d402aae4f2b65a92f0513e77b7115bbab042bf12b6e98fbdb57e1f12a547c",
+    "services/core/models/StudyRoom.js": "a7ed67b47ad6d1c100128f83e38678332c89929d34e6c15fde7e4eee0f7fb8aa",
+    "services/core/models/StudySolution.js": "1678f924260a0e4644f29f09d680da097c0aa0f14b82c2e4a003b218c91eeb27",
+    "services/core/index.js": "380a9288511b47e5b4299e6bed5c21dd00f2db5a276364d2b7fdc72b8f34a972",
+    "tests/guards/study-room.test.js": "932dfe382f81ebb69e4ec82cad3836b6a49cad58b0093d9db192cc3febf28992",
+    "package.json": "95511e9064a6d9b0e88339a33801be9c080309b6293e57c31d9d6aa3d084cf24",
+    "package-lock.json": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "specificationSha256": {
+    "DESIGN.md": "45908f42b172f0011572fee9f10fcf0b4e8c69a449266fde7e9d0c5d2b39a51c",
+    "PROTOCOL.md": "d77ae509f2fb1b21f55f5c3860a1104202e3351d068c4284f4ed248dbc16cfe9"
+  }
+}

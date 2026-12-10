@@ -1,0 +1,154 @@
+{
+  "run": "2026-12-09T05-37-46-307Z",
+  "rawSha256": "dc2a40b9fd81d99d343436264f805d580bce7f0d000c939ddf507de06ada12ea",
+  "completion": null,
+  "actualCounts": {
+    "scannerTrials": 6,
+    "responseLossTrials": 0,
+    "authorizationRows": 0
+  },
+  "expectedCounts": {
+    "scannerTrials": 12,
+    "responseLossTrials": 30,
+    "authorizationRows": 192
+  },
+  "recordedChecks": 12,
+  "recordedFailedChecks": [],
+  "scanner": [
+    {
+      "scenario": "scanner_backlog",
+      "count": 1,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 1,
+        "min": 68,
+        "median": 68,
+        "max": 68
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 1,
+        "min": 138,
+        "median": 138,
+        "max": 138
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 100,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 100,
+        "min": 193,
+        "median": 989.5,
+        "max": 1627
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 100,
+        "min": 237,
+        "median": 1026.5,
+        "max": 1655
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 125,
+      "repeat": 1,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 777,
+        "median": 1504,
+        "max": 3061
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 820,
+        "median": 1539,
+        "max": 3084
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 1,
+      "repeat": 2,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 1,
+        "min": 500,
+        "median": 500,
+        "max": 500
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 1,
+        "min": 541,
+        "median": 541,
+        "max": 541
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 100,
+      "repeat": 2,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 100,
+        "min": 649,
+        "median": 1359.5,
+        "max": 1965
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 100,
+        "min": 677,
+        "median": 1392.0,
+        "max": 1986
+      }
+    },
+    {
+      "scenario": "scanner_backlog",
+      "count": 125,
+      "repeat": 2,
+      "outcomePassed": true,
+      "timingPreconditionPassed": true,
+      "observedAtReady": 0,
+      "transitionTimestampDelayMs": {
+        "n": 125,
+        "min": 718,
+        "median": 1569,
+        "max": 2993
+      },
+      "firstObservedVisibilityUpperBoundMs": {
+        "n": 125,
+        "min": 762,
+        "median": 1589,
+        "max": 3026
+      }
+    }
+  ],
+  "responseLoss": [],
+  "authorizationPassed": 0,
+  "independentAnalysisIssues": [
+    "scannerTrials: expected 12, observed 6",
+    "responseLossTrials: expected 30, observed 0",
+    "authorizationRows: expected 192, observed 0",
+    "Run lacks completed marker"
+  ],
+  "limits": [
+    "Synthetic local fixture and minimal actual Core composition; no browser UI measurement.",
+    "Scanner hashes are captured boolean comparisons; source text is not in observation rows and is not independently rehashed here.",
+    "Socket matrix records do not include entire responses; passing members rely partly on capture-time room and transport validation.",
+    "Revocation outcomes are retained in raw observations and recorded checks; finite cases do not prove exhaustive access control.",
+    "First-observation delays are upper bounds, including polling and startup left-censoring; closedAt is not commit visibility time."
+  ]
+}

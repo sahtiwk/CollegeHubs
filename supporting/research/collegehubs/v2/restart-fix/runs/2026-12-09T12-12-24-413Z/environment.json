@@ -1,0 +1,22 @@
+{
+  "node": "v24.12.0",
+  "platform": "win32",
+  "mongo": "7.0.14",
+  "lifetimeSeconds": 12,
+  "baseline": {
+    "services/core/index.js": "743ba6ea8a71dc32416f53eb2a7bbea3efef6fa1c1f38a868de7572893778917",
+    "services/core/services/studyDeadlineService.js": "a6218b73ae126e7ffbd47f80df58e9cb32d3dbc8592eb4c18fe3027a5668e7f5",
+    "services/core/services/studyFactService.js": "0c189d1a09d08917b1342beaf1124920aea1ac44324a4b22a2cff8acf3270625",
+    "services/core/services/studyService.js": "de268db957baa06cc6038ff63c37361163426b0f970b7f171d56081106e9522a",
+    "services/core/services/nativeFactService.js": "9bf128d06658c5a1f727b6a99b2344975dbdfde7c1c1fe62c74921f5e6ae6960",
+    "package-lock.json": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  },
+  "revised": {
+    "services/core/index.js": "380a9288511b47e5b4299e6bed5c21dd00f2db5a276364d2b7fdc72b8f34a972",
+    "services/core/services/studyDeadlineService.js": "ff1d402aae4f2b65a92f0513e77b7115bbab042bf12b6e98fbdb57e1f12a547c",
+    "services/core/services/studyFactService.js": "e41c0aa973567ecbf963fbd614949f4aa927e469b99d21490cc923fabc58d7bc",
+    "services/core/services/studyService.js": "e3c21aa162891511e4d0138f5966f83f46166fb17fffe60f1c2407ff1274cb7a",
+    "services/core/services/nativeFactService.js": "1144023423a836db2b91a2e8ac503b1119a36ff932a88311ff0c4988e5d67bc1",
+    "package-lock.json": "1be2b3118579ee0633d089148b182d681568864cd41623fed4699c252dd976c1"
+  }
+}

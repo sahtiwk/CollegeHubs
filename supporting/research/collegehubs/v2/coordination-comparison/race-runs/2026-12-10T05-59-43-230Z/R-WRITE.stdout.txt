@@ -1,0 +1,24 @@
+R-WRITE-C1-1 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+R-WRITE-C2-1 blocked schedule {"saving":"STUDY_CLOSED","closing":"ok","finalClose":"ok"}
+R-WRITE-C3-1 schedule reached {"saving":"STUDY_CLOSED","closing":"ok","finalClose":"ok"}
+R-WRITE-C4-1 schedule reached {"saving":"ok","closing":"ok","finalClose":"ok"}
+R-WRITE-C5-1 schedule reached {"closing":"ok","saving":"STUDY_CLOSED","reading":"ok","finalClose":"ok"}
+R-WRITE-C6-1 schedule reached {"interrupted":"controlled closure interruption","recovery":"ok","finalClose":"ok"}
+R-WRITE-C7-1 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+R-WRITE-C8-1 schedule reached {"suppressedCommit":"ok","older":"ok","newer":"ok","closing":"ok","latestReplay":"ok","supersededReplay":"DRAFT_CONFLICT","finalClose":"ok"}
+R-WRITE-C1-2 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+R-WRITE-C2-2 blocked schedule {"saving":"STUDY_CLOSED","closing":"ok","finalClose":"ok"}
+R-WRITE-C3-2 schedule reached {"saving":"STUDY_CLOSED","closing":"ok","finalClose":"ok"}
+R-WRITE-C4-2 schedule reached {"saving":"ok","closing":"ok","finalClose":"ok"}
+R-WRITE-C5-2 schedule reached {"closing":"ok","saving":"STUDY_CLOSED","reading":"ok","finalClose":"ok"}
+R-WRITE-C6-2 schedule reached {"interrupted":"controlled closure interruption","recovery":"ok","finalClose":"ok"}
+R-WRITE-C7-2 schedule reached {"a":"DRAFT_CONFLICT","b":"ok","finalClose":"ok"}
+R-WRITE-C8-2 schedule reached {"suppressedCommit":"ok","older":"ok","newer":"ok","closing":"ok","latestReplay":"ok","supersededReplay":"DRAFT_CONFLICT","finalClose":"ok"}
+R-WRITE-C1-3 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+R-WRITE-C2-3 blocked schedule {"saving":"STUDY_CLOSED","closing":"ok","finalClose":"ok"}
+R-WRITE-C3-3 schedule reached {"saving":"STUDY_CLOSED","closing":"ok","finalClose":"ok"}
+R-WRITE-C4-3 schedule reached {"saving":"ok","closing":"ok","finalClose":"ok"}
+R-WRITE-C5-3 schedule reached {"closing":"ok","saving":"STUDY_CLOSED","reading":"ok","finalClose":"ok"}
+R-WRITE-C6-3 schedule reached {"interrupted":"controlled closure interruption","recovery":"ok","finalClose":"ok"}
+R-WRITE-C7-3 schedule reached {"a":"ok","b":"DRAFT_CONFLICT","finalClose":"ok"}
+R-WRITE-C8-3 schedule reached {"suppressedCommit":"ok","older":"ok","newer":"ok","closing":"ok","latestReplay":"ok","supersededReplay":"DRAFT_CONFLICT","finalClose":"ok"}

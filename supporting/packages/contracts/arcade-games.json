@@ -1,0 +1,82 @@
+[
+  {
+    "id": "numberguess",
+    "title": "NumberGuess",
+    "status": "ranked",
+    "rulesVersion": "numberguess-v1",
+    "durationSeconds": 600,
+    "description": "Find the private number in ten saved guesses."
+  },
+  {
+    "id": "mathamplitude",
+    "title": "MathAmplitude",
+    "status": "ranked",
+    "rulesVersion": "mathamplitude-v1",
+    "durationSeconds": 60,
+    "description": "Solve arithmetic in 60 seconds. Five correct answers and 30 seconds qualify."
+  },
+  {
+    "id": "sorting",
+    "title": "Sorting Complexity",
+    "status": "ranked",
+    "rulesVersion": "sorting-v1",
+    "durationSeconds": 600,
+    "description": "Trace bubble-sort comparisons and swaps, then choose its worst-case complexity."
+  },
+  {
+    "id": "spotbug",
+    "title": "Spot the Bug",
+    "status": "ranked",
+    "rulesVersion": "spotbug-v1",
+    "durationSeconds": 600,
+    "description": "Code-reading practice: find four bugs in five questions. No code execution."
+  },
+  {
+    "id": "snake",
+    "title": "Snake",
+    "status": "ranked",
+    "description": "Guide the snake one square at a time and collect five pieces of fruit without crashing.",
+    "rulesVersion": "snake-v1",
+    "durationSeconds": 600
+  },
+  {
+    "id": "memory",
+    "title": "Memory",
+    "status": "ranked",
+    "description": "Match six pairs of cards in at most 20 turns.",
+    "rulesVersion": "memory-v1",
+    "durationSeconds": 600
+  },
+  {
+    "id": "minesweeper",
+    "title": "Minesweeper",
+    "status": "ranked",
+    "description": "Use numbered clues to uncover all 30 safe squares on a board with six mines.",
+    "rulesVersion": "minesweeper-v1",
+    "durationSeconds": 600
+  },
+  {
+    "id": "pong",
+    "title": "Pong",
+    "status": "ranked",
+    "description": "Read the ball\u2019s path, position the paddle, and return five shots before three misses.",
+    "rulesVersion": "pong-v1",
+    "durationSeconds": 600
+  },
+  {
+    "id": "crossword",
+    "title": "Crossword",
+    "status": "ranked",
+    "description": "Solve the intersecting clues in a compact programming crossword.",
+    "rulesVersion": "crossword-v1",
+    "durationSeconds": 600
+  },
+  {
+    "id": "breathing",
+    "title": "Breathing",
+    "status": "ranked",
+    "description": "Follow three gentle four-second inhales and six-second exhales in a 30-second session.",
+    "rulesVersion": "breathing-v1",
+    "durationSeconds": 600
+  }
+]
